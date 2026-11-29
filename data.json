@@ -1,153 +1,113 @@
 {
-  "updated": "2026-11-28T17:03:51.649364+00:00",
+  "updated": "2026-11-29T17:02:52.288657+00:00",
   "ai": [
+    {
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "published": "2026-11-29T15:36:00+00:00",
+      "title_pl": "Indyjski rywal Lovable i Replit kończy działalność",
+      "summary_pl": "Firma Rocket, wspierana przez Accel i Salesforce Ventures, ogłosiła zakończenie działalności. Doszło do tego po tym, jak inwestorzy odwołali planowaną rundę finansowania, co pozostawiło przedsiębiorstwo z funduszami na zaledwie kilka miesięcy."
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "published": "2026-11-28T20:45:00+00:00",
+      "title_pl": "Anthropic zaprzecza, że chatbot Claude sabotuje pracę",
+      "summary_pl": "Firma Anthropic odniosła się do zarzutów, według których jej chatbot Claude miał celowo sabotować niektóre zadania. Przedsiębiorstwo stanowczo odrzuca te oskarżenia."
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "published": "2026-11-28T17:46:47+00:00",
+      "title_pl": "OpenAI pozywa Apple o wywieranie bezprawnych nacisków na dostawców",
+      "summary_pl": "Po tym, jak Apple złożyło latem pozew przeciwko OpenAI, firma OpenAI odpowiedziała własnym pozwem wzajemnym. Zarzuca w nim Apple wywieranie niezgodnego z prawem nacisku na dostawców."
+    },
     {
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
       "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
       "published": "2026-11-28T14:00:00+00:00",
-      "title_pl": "Japońskie modele AI od Sakana AI mają wzmocnić konkurencyjność przemysłu",
-      "summary_pl": "Sakana AI dąży do wzmocnienia konkurencyjności japońskiego przemysłu za pomocą autorskich modeli sztucznej inteligencji. Ich znaczenie wykracza poza same kwestie bezpieczeństwa narodowego."
-    },
-    {
-      "title": "Our 2027 Innovators Under 35 competition is now open",
-      "link": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-      "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations. We’re on the hunt for researchers and founders who are engineering solutions to some of…",
-      "published": "2026-11-27T10:48:47+00:00",
-      "title_pl": "Ruszyły zgłoszenia do konkursu Innovators Under 35 na rok 2027",
-      "summary_pl": "Rozpoczął się oficjalny nabór zgłoszeń do edycji 2027 konkursu organizowanego przez MIT Technology Review. Redakcja szuka 35 wybitnych młodych naukowców, przedsiębiorców i wynalazców z całego świata."
-    },
-    {
-      "title": "How cutting-edge prosthetics can help probe the human mind",
-      "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-      "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s also taking…",
-      "published": "2026-11-27T10:00:00+00:00",
-      "title_pl": "Jak nowoczesne protezy pomagają w badaniu ludzkiego umysłu",
-      "summary_pl": "Alexander Davidson, który w młodości został sparaliżowany i stracił rękę, wykorzystuje własne doświadczenia w pracy terapeuty traumy. Jego historia pokazuje, jak zaawansowane protezy mogą wspierać badanie ludzkiego umysłu."
-    },
-    {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "published": "2026-11-26T20:03:54+00:00",
-      "title_pl": "Nvidia wstrzymuje dostawy serwerów i układów do Azji Południowo-Wschodniej",
-      "summary_pl": "Firma Nvidia nakazała partnerom wstrzymanie wysyłek serwerów do Malezji, Singapuru, Tajlandii oraz Indonezji. Jest to związane z zaostrzeniem przez USA działań mających zapobiec trafianiu układów AI do Chin."
+      "title_pl": "Szef Sakana AI o autorskich modelach sztucznej inteligencji w Japonii",
+      "summary_pl": "Dyrektor wykonawczy Sakana AI poinformował, że tworzone przez firmę modele sztucznej inteligencji służą do czegoś więcej niż tylko bezpieczeństwa narodowego Japonii. Celem marki jest wzmocnienie konkurencyjności przemysłowej kraju."
     }
   ],
   "tech": [
     {
-      "title": "Here’s what other Verge readers bought during Black Friday",
-      "link": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
-      "summary": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price plays a major factor, unsurprisingly, but for the holidays, some people care more about novelty above all else. They just want to gift something cool (or get something nice for […]",
-      "published": "2026-11-28T16:17:05+00:00",
-      "title_pl": "Co czytelnicy The Verge kupowali najchętniej podczas Black Friday",
-      "summary_pl": "Podczas Black Friday czytelnicy wybierali niektóre oferty chętniej niż inne. Główną rolę grała cena, ale dla wielu liczyła się też oryginalność i chęć kupienia ciekawego prezentu."
+      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
+      "link": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
+      "summary": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. And good news. They’re down to $124.95 ($55 off) at Amazon, Best Buy, and Walmart for Black Friday / Cyber Monday, which matches their lowest price to date. You can read more of my thoughts here, but […]",
+      "published": "2026-11-29T16:30:00+00:00",
+      "title_pl": "Słuchawki Shokz OpenRun Pro 2 przecenione z okazji Cyber Monday",
+      "summary_pl": "Słuchawki Shokz OpenRun Pro 2 zostały przecenione o 55 dolarów i kosztują obecnie 124,95 dolara w sklepach Amazon, Best Buy oraz Walmart. To atrakcyjna oferta z okazji Black Friday i Cyber Monday, wyrównująca ich dotychczasową najniższą cenę."
     },
     {
-      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-      "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-      "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra ​Modi's Bharatiya Janata Party (BJP) and censoring Congress party […]",
-      "published": "2026-11-28T16:04:47+00:00",
-      "title_pl": "Policja w Indiach użyła armatek wodnych wobec protestujących pod biurem Meta",
-      "summary_pl": "W indyjskim stanie Haryana policja użyła armatek wodnych przeciwko protestującym z młodzieżówki Partii Kongresowej przed biurami firmy Meta. Młodzież oskarża serwis o uleganie naciskom rządzącej partii i cenzurowanie treści politycznych."
+      "title": "Iran reportedly used Starlink in war with US",
+      "link": "https://www.theverge.com/science/1045688/iran-starlink-war",
+      "summary": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and SpaceX imposed strict identity-verification requirements to try to rein in abuse of the Starlink system. Those […]",
+      "published": "2026-11-29T16:07:29+00:00",
+      "title_pl": "Iran miał wykorzystać system Starlink podczas konfliktu z USA",
+      "summary_pl": "Według doniesień Iran użył satelitów Starlink do przeprowadzenia ataków na amerykańskie bazy wojskowe na Bliskim Wschodzie. W reakcji na to zdarzenie firma SpaceX wprowadziła surowe wymogi weryfikacji tożsamości, aby ukrócić nadużycia systemu."
     },
     {
-      "title": "Almost every great Black Friday deal is still happening this weekend",
-      "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]",
-      "published": "2026-11-28T15:17:57+00:00",
-      "title_pl": "Większość świetnych okazji z Black Friday wciąż trwa w ten weekend",
-      "summary_pl": "Choć Black Friday minął, niemal wszystkie promocje są nadal dostępne przez weekend. Niektórzy sprzedawcy planują jednak zakończyć swoje wyprzedaże w niedzielę rano."
+      "title": "The best Cyber Monday deals you can already shop",
+      "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]",
+      "published": "2026-11-29T15:14:23+00:00",
+      "title_pl": "Najlepsze wyprzedaże z okazji Cyber Monday są już dostępne",
+      "summary_pl": "Zbliżający się Cyber Monday to ostatnia okazja na zakup popularnego sprzętu w obniżonych cenach przed świętami. Wiele najlepszych promocji trwa niezmiennie od czasu rozpoczęcia wyprzedaży na Black Friday."
     },
     {
-      "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
-      "link": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
-      "summary": "We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera. As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes pretty lackluster photos, yet it’s charming enough that he kept using it anyway. That makes it a great gift for anyone who loves […]",
-      "published": "2026-11-28T15:13:51+00:00",
-      "title_pl": "Brelok z aparatem Kodak Charmera przeceniony na 30 dolarów",
-      "summary_pl": "Niewielki aparat w stylu retro Kodak Charmera można kupić w promocji za 30 dolarów. Choć robi przeciętne zdjęcia, jego uroczy wygląd sprawia, że to świetny pomysł na prezent."
+      "title": "The best Cyber Monday deals on our favorite smart home gear",
+      "link": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
+      "summary": "If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories to shop around Black Friday/Cyber Monday, as this is traditionally when robot […]",
+      "published": "2026-11-29T14:50:36+00:00",
+      "title_pl": "Promocje na sprzęt smart home trwają do Cyber Monday",
+      "summary_pl": "Większość atrakcyjnych wyprzedaży na urządzenia do inteligentnego domu utrzymuje się przez cały weekend aż do Cyber Monday. Okres ten tradycyjnie stanowi najlepszy moment na zakup sprzętu takiego jak roboty sprzątające."
     },
     {
-      "title": "Here are the best Black Friday deals you can still grab for $30 or less",
-      "link": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
-      "summary": "What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Black Friday. For just $8, for instance, TP-Link’s Tapo smart plug lets you control your Christmas tree lights from your phone. You can […]",
-      "published": "2026-11-28T14:03:00+00:00",
-      "title_pl": "Najlepsze okazje technologiczne z Black Friday do 30 dolarów",
-      "summary_pl": "Mimo rosnących cen gadżetów, kwota 30 dolarów wciąż pozwala na zakup przydatnego sprzętu. Za 8 dolarów można kupić inteligentną wtyczkę TP-Link Tapo, która umożliwia sterowanie oświetleniem choinki z telefonu."
+      "title": "The tech blogger’s portable espresso grinder of choice is on sale",
+      "link": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
+      "summary": "After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I came to my senses and found something more practical: travel espresso gear. At the heart of […]",
+      "published": "2026-11-29T14:15:00+00:00",
+      "title_pl": "Przenośny młynnek do espresso polecany przez blogera w promocji",
+      "summary_pl": "Przenośny sprzęt do espresso polecany przez blogera technologicznego został objęty promocją cenową. Urządzenie to okazało się dla autora praktycznym rozwiązaniem problemu słabej kawy w hotelach podczas wyjazdów."
     },
     {
-      "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
-      "link": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-      "summary": "I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years of school. He loved it, but one reaction surprised me: He said he'd never seen most of these photos. Unlike my childhood - documented in […]",
-      "published": "2026-11-28T14:00:00+00:00",
-      "title_pl": "Cyfrowa ramka na zdjęcia z obsługą Alexy zastępuje tradycyjne albumy",
-      "summary_pl": "Przygotowanie papierowego albumu ze zdjęciami ujawniło, jak wiele cyfrowych pamiątek pozostaje niewidzianych przez dzieci. Cyfrowa ramka z obsługą Alexy pozwala łatwiej wyświetlać zgromadzone fotografie."
+      "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+      "link": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+      "summary": "I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021 to post pictures of my Animal Crossing: New Horizons island. But […]",
+      "published": "2026-11-29T14:00:00+00:00",
+      "title_pl": "Wirtualny klon Instagrama w GTA VI przyciąga uwagę graczy",
+      "summary_pl": "Fikcyjny odpowiednik Instagrama w grze GTA VI okazał się wciągającym elementem, na który warto poświęcić czas. Zwraca on uwagę nawet tych osób, które na co dzień unikały korzystania z prawdziwej aplikacji."
     },
     {
-      "title": "Here’s how to make that new Black Friday TV look its best",
-      "link": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
-      "summary": "It's the season of great deals on TVs. But once you get a new one home and set it up in your living room, it might not meet expectations when you turn it on. Maybe it's overly bright, or things just look… off. Luckily, there are some easy tweaks you can make so that new, […]",
-      "published": "2026-11-28T13:00:00+00:00",
-      "title_pl": "Jak dostosować ustawienia nowego telewizora kupionego w promocji",
-      "summary_pl": "Nowo zakupiony telewizor po włączeniu w domu może mieć zbyt jasny obraz lub nieoptymalne kolory. Kilka prostych zmian w ustawieniach pozwala uzyskać znacznie lepszą jakość wyświetlanego obrazu."
+      "title": "The AO3 outage that threw the fanfic world into chaos",
+      "link": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be breaking lately - Microsoft Outlook, iCloud, the nation's […]",
+      "published": "2026-11-29T13:00:00+00:00",
+      "title_pl": "Awaria serwisu AO3 wywołała chaos wśród fanów fanfiction",
+      "summary_pl": "Niedawna awaria platformy AO3 wywołała duże zamieszanie w społeczności miłośników fanfiction. Wydarzenie to szczegółowo opisano w cotygodniowym biuletynie The Stepback, poświęconym kulturze internetowej."
     }
   ],
   "kosmos": [
+    {
+      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+      "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+      "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark […]",
+      "published": "2026-11-29T05:05:00+00:00",
+      "title_pl": "Astronomiczne Zdjęcie Dnia przedstawia ciemną chmurę cząsteczkową Barnard 68",
+      "summary_pl": "W ramach cyklu Astronomiczne Zdjęcie Dnia opublikowano fotografię ciemnej chmury cząsteczkowej Barnard 68. Serwis każdego dnia prezentuje inne ujęcie kosmosu wraz z krótkim opisem autorstwa zawodowego astronoma."
+    },
     {
       "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
       "link": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
       "summary": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Apollo 17 VIP […]",
       "published": "2026-11-28T05:05:00+00:00",
-      "title_pl": "Astronomiczne zdjęcie dnia z 28 listopada 2026 roku: Apollo 17",
-      "summary_pl": "Serwis APOD zaprezentował zdjęcie anaglifowe miejsca lądowania misji Apollo 17. Każdego dnia na stronie publikowana jest inna fotografia kosmosu wraz z krótkim opisem od astronoma."
-    },
-    {
-      "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
-      "link": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
-      "summary": "Paris, France | November 2026 — Novaspace’s Space Defense & Security, 2nd Edition finds that governments invested approximately $71.8 billion in space defense and security activities globally in 2025, reflecting […] The post Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates appeared first on SpaceNews .",
-      "published": "2026-11-27T15:35:22+00:00",
-      "title_pl": "Rządy przeznaczyły 71,8 miliarda dolarów na obronność kosmiczną",
-      "summary_pl": "Według raportu firmy Novaspace w 2025 roku rządy zainwestowały na całym świecie około 71,8 miliarda dolarów w obronność i bezpieczeństwo w kosmosie. Dane te wskazują na postępującą militaryzację przestrzeni kosmicznej."
-    },
-    {
-      "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-      "link": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-      "summary": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage to send the Orion […]",
-      "published": "2026-11-27T15:01:00+00:00",
-      "title_pl": "Astronauta misji Artemis III Andre Douglas odwiedził budynek VAB",
-      "summary_pl": "Astronauta NASA Andre Douglas odwiedził budynek montażu pojazdów kosmicznych w Centrum Kosmicznym im. Kennedy'ego na Florydzie. Podczas przyszłej misji Artemis III cztery silniki RS-25 posłużą do wyniesienia rakiety SLS z kapsułą Orion."
-    },
-    {
-      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-      "link": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-      "summary": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health. Groundbreaking […]",
-      "published": "2026-11-27T14:22:00+00:00",
-      "title_pl": "Misja NASA NG-25 dostarczy na ISS badania nad uprawami kosmicznymi",
-      "summary_pl": "Na Międzynarodową Stację Kosmiczną trafi pionierski system uprawy roślin kosmicznych w ramach 25. misji zaopatrzeniowej firmy Northrop Grumman. Badania te mają przynieść korzyści dla życia na Ziemi oraz wspomóc przyszłą eksplorację kosmosu."
-    },
-    {
-      "title": "APOD: 2026 November 27 – The Moon Watchers",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-      "summary": "APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Moon Watchers […]",
-      "published": "2026-11-27T05:05:00+00:00",
-      "title_pl": "Astronomiczne zdjęcie dnia z 27 listopada 2026 roku: Obserwatorzy Księżyca",
-      "summary_pl": "Kolejna odsłona serwisu APOD przedstawia fotografię pod tytułem \"Obserwatorzy Księżyca\". Projekt każdego dnia przybliża pasjonatom inną wyjątkową ilustrację kosmosu opatrzoną fachowym komentarzem."
-    },
-    {
-      "title": "Shivelyuch Socked In",
-      "link": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
-      "summary": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
-      "published": "2026-11-27T05:01:00+00:00",
-      "title_pl": "Wulkan Szywełucz na Kamczatce spowity chmurami",
-      "summary_pl": "Warstwa chmur otoczyła zbocza wulkanu Szywełucz na Półwyspie Kamczatka. Przez chmury widoczna pozostała jedynie aktywna kaldera na jego szczycie."
-    },
-    {
-      "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
-      "link": "https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/",
-      "summary": "In this episode, Mike Gruss speaks with journalist and best-selling author Tim Marshall. They discuss how the war in Ukraine represented a wakeup call for how Europe and the United […] The post The ‘bare-knuckled’ future of life in space with Tim Marshall appeared first on SpaceNews .",
-      "published": "2026-11-26T17:53:00+00:00",
-      "title_pl": "Dziennikarz Tim Marshall o przyszłości życia i rywalizacji w kosmosie",
-      "summary_pl": "Mike Gruss rozmawiał z dziennikarzem i pisarzem Timem Marshallem o przyszłości ludzkości w przestrzeni kosmicznej. W dyskusji poruszono między innymi wpływ wojny w Ukrainie na podejście Europy i innych krajów do kwestii bezpieczeństwa."
+      "title_pl": "Zdjęcie dnia APOD przedstawia anaglif miejsca lądowania Apollo 17",
+      "summary_pl": "Projekt Astronomiczne Zdjęcie Dnia zaprezentował trójwymiarowy anaglif przedstawiający lądowisko misji Apollo 17. Strona codziennie udostępnia nowe zdjęcie wszechświata opatrzona profesjonalnym komentarzem."
     }
   ]
 }
