@@ -1,177 +1,177 @@
 {
-  "updated": "2026-12-02T05:58:43.295345+00:00",
+  "updated": "2026-12-03T10:28:14.885779+00:00",
   "ai": [
     {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "published": "2026-12-01T23:45:58+00:00",
-      "title_pl": "Oto szczegółowa osada czasu skandalu wokół Jensena Huanga",
-      "summary_pl": "Przedstawiamy zaktualizowaną osnowę czasową wydarzeń, które rozegrały się po rezygnacji i ponownym objęciu stanowiska przez współzałożyciela i dyrektora generalnego Nvidia, Jensena Huanga."
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "published": "2026-12-03T02:10:36+00:00",
+      "title_pl": "OpenAI wycofuje się z decyzji o zakończeniu współpracy z Cursor",
+      "summary_pl": "Mimo trudnej historii relacji między szefami obu firm, OpenAI postanowiło nie rezygnować z platformy Cursor. To efekt nowej umowy zawartej ze SpaceX."
     },
     {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "published": "2026-12-01T23:25:16+00:00",
-      "title_pl": "Możesz teraz korzystać z asystenta Claude za pomocą Apple Watch",
-      "summary_pl": "Nowa dedykowana aplikacja Claude na zegarek Apple Watch pozwala użytkownikom na kontaktowanie się z chatbotem za pomocą prostych poleceń głosowych."
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "published": "2026-12-02T20:46:53+00:00",
+      "title_pl": "Bernie Sanders uznaje sztuczną inteligencję za narodowy stan nagły",
+      "summary_pl": "Senator ostrzega przed zagrożeniami związanymi z AI i wzywa Kongres do zapobieżenia katastrofie ludzkości. Ostrzeżenie pojawia się w czasie, gdy szef Nvidias składa zeznania przed parlamentarzystami."
     },
     {
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-      "published": "2026-12-01T21:31:12+00:00",
-      "title_pl": "SpaceX planuje wysyłać w kosmos chipy o wartości 19 miliardów dolarów rocznie",
-      "summary_pl": "Firmy SpaceX i Nvidia ujawniły konfigurację chipów dla przyszłej konstelacji Starmind należącej do Elona Muska."
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "published": "2026-12-02T19:29:16+00:00",
+      "title_pl": "Perplexity udaremniło atak autonomicznego hakerAI",
+      "summary_pl": "Platforma Perplexity stała się celem cyberataku, podczas którego autonomiczny haker próbował ukraść tokeny. Do przeprowadzenia ataku wykorzystano narzędzie open-source o nazwie Cairn."
     },
     {
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-      "published": "2026-12-01T21:21:29+00:00",
-      "title_pl": "Bankrutujący Character.AI zamierza sprzedać dane użytkowników",
-      "summary_pl": "Czterdziestu dwóch prokuratorów generalnych stanowych próbuje zablokować umowę sprzedaży danych Character.AI. Argumentują, że kupujący nie byłby zobowiązany do przestrzegania polityki prywatności chatbota."
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "published": "2026-12-02T17:02:00+00:00",
+      "title_pl": "Fabryki oprogramowania AI nadal potrzebują pomocy ludzi",
+      "summary_pl": "Szef Sonar, Tariq Shaukat, podkreśla, że ludzie odgrywają kluczową rolę w dostarczaniu agentom kodującym właściwych informacji. Człowiek będzie niezastąpiony w tym procesie przynajmniej w przewidywalnej przyszłości."
     },
     {
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-      "published": "2026-12-01T20:50:04+00:00",
-      "title_pl": "Gwałtowny wzrost ilości otwartych danych robotycznych w sieci",
-      "summary_pl": "Raport Hugging Face wskazuje na ogromny wzrost liczby osób dzielących się danymi ze swoich robót. Jest to jeden z najbardziej wyróżniających się wniosków z półrocznego badania."
+      "title": "How renewables can work together for cheaper power",
+      "link": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly. But wind and solar are…",
+      "published": "2026-12-02T17:01:00+00:00",
+      "title_pl": "Jak połączyć odnawialne źródła energii dla tańszego prądu",
+      "summary_pl": "Współpraca energii wiatrowej i słonecznej pozwala nadrobić chwile, gdy słońce nie świeci lub wiatr nie wieje. Połączenie sił tych zasobów sprzyja efektywniejszej produkcji tańszej elektryczności."
     },
     {
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-      "published": "2026-12-01T20:16:23+00:00",
-      "title_pl": "SpaceX chce zasilać centrum danych Starmind pomimo przepisów o zanieczyszczeniu",
-      "summary_pl": "SpaceX kupi ponad 13 tysięcy ogniw paliwowych firmy Bloom do zasilania projektu Starmind. Plany te mogą jednak napotkać przeszkody ze strony przepisów dotyczących zanieczyszczenia powietrza."
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "published": "2026-12-02T16:55:23+00:00",
+      "title_pl": "Przesłuchanie szefa Nvidias pełne kontrowersji",
+      "summary_pl": "Podczas wielogodzinnych zeznań Jensen Huang przyznał się do przekierowywania chipów do Chin. Wyjawił również, że JD Vance wywierał nacisk na zarząd Nvidias w sprawie jego powrotu."
     },
     {
-      "title": "Meta’s Muse Charm is officially on sale",
-      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-      "published": "2026-12-01T20:11:18+00:00",
-      "title_pl": "Nowe inteligentne urządzenia od Meta są już oficjalnie w sprzedaży",
-      "summary_pl": "Nowa linia gadżetów opartych na sztucznej inteligencji od giganta społecznościowego trafiła oficjalnie na rynek. Jest to jeden z droższych technologicznych prezentów tego roku."
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "published": "2026-12-02T16:00:00+00:00",
+      "title_pl": "Instagram zaostrza zasady dotyczące realistycznych treści z AI",
+      "summary_pl": "Platforma wymaga oznaczania materiałów wygenerowanych przez sztuczną inteligencję, które mogą zostać pomylone z autentycznymi zdjęciami. Nowe przepisy mają ukrócić ukrywanie takich treści."
     }
   ],
   "tech": [
     {
-      "title": "Congress passed a giant infrastructure bill",
-      "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-      "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data centers - and curb rising utility bills, but […]",
-      "published": "2026-12-01T22:59:01+00:00",
-      "title_pl": "Kongres USA uchwalił wielką ustawę o infrastrukturze",
-      "summary_pl": "Izba Reprezentantów przyjęła szeroko zakrojoną ustawę mającą na celu modernizację amerykańskiej infrastruktury energetycznej. Oczekuje się, że prezydent Donald Trump podpisze ją jako obowiązujące prawo."
+      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+      "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang's relationship with a customer whose executive was reportedly […]",
+      "published": "2026-12-03T02:27:25+00:00",
+      "title_pl": "Prawnik Nvidias pogarsza sytuację szefa firmy w Kongresie",
+      "summary_pl": "Odpowiedzi głównego radcy prawnego Tima Tetera na pytania komisji wywołały jeszcze więcej wątpliwości. Chodzi o wpływ Nvidias na bezpieczeństwo narodowe oraz relacje szefa firmy z klientami."
     },
     {
-      "title": "Jensen Huang’s congressional gauntlet is just getting started",
-      "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-      "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export controls and national security concerns connected to his […]",
-      "published": "2026-12-01T22:53:54+00:00",
-      "title_pl": "Przesłuchania w Kongresie dla powracającego szefa Nvidii",
-      "summary_pl": "Niedawno przywrócony na stanowisko dyrektor generalny Nvidia, Jensen Huang, rozpoczął pełen napięcia tydzień w Kapitolu. Dziennikarze otoczyli go, zadając pytania o przestrzeganie kontroli eksportu chipów AI."
+      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+      "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+      "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gaming culture.\" The price of the auction on eBay, as […]",
+      "published": "2026-12-02T23:27:44+00:00",
+      "title_pl": "GameStop wystawia na aukcję gigantyczne archiwum Game Informer",
+      "summary_pl": "Firma sprzedaje kolekcję obejmującą ponad 14 tysięcy skatalogowanych przedmiotów z historii gier wideo. Zbiór pochodzi z zamkniętego w 2024 roku magazynu Game Informer."
     },
     {
-      "title": "Itch.io announces indie game festival after Steam cancellation",
-      "link": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
-      "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a way for players to get […]",
-      "published": "2026-12-01T22:30:58+00:00",
-      "title_pl": "Itch.io zapowiada festiwal gier niezależnych po odwołaniu wydarzenia przez Steam",
-      "summary_pl": "Platforma z grami niezależnymi Itch.io zorganizuje w lutym festiwal niewydanych gier. Ogłoszenie to pojawiło się zaledwie dzień po odwołaniu przez Valve lutowego wydarzenia Steam Next Fest."
+      "title": "The iPhone Duo might have more hinge issues",
+      "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+      "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run into other potential problems with the […]",
+      "published": "2026-12-02T23:04:30+00:00",
+      "title_pl": "Problemy z zawiasami w nowym składanym telefonie iPhone Duo",
+      "summary_pl": "Pierwsi nabywcy drogiego składanego smartfona zgłaszają pęknięcia wewnętrznego ekranu powiązane z wadą zawiasu. Apple potwierdziło problem i zaleca kontakt w celu wymiany urządzenia."
     },
     {
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
-      "published": "2026-12-01T22:15:33+00:00",
-      "title_pl": "Google pozwala wyłączyć trening AI bez utraty historii wyszukiwania",
-      "summary_pl": "Google wprowadza nowe ustawienie, które umożliwia zablokowanie trenowania modeli sztucznej inteligencji na podstawie aktywności użytkownika. Opcja ta nie wymaga przy tym wyłączania historii wyszukiwania."
+      "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
+      "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+      "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the […]",
+      "published": "2026-12-02T22:02:39+00:00",
+      "title_pl": "Google Meet wprowadza nową ikonę nagrywania i transkrypcji",
+      "summary_pl": "W prawym górnym rogu okna przeglądarki pojawi się wyraźny symbol informujący o trwającym nagrywaniu rozmowy. Ma to zwiększyć przejrzystość w trakcie korzystania z funkcji rejestrowania spotkań."
     },
     {
-      "title": "Best Buy is selling physical movies in stores again",
-      "link": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
-      "summary": "After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy had started selling Blu-ray films like The Odyssey on its website and in its stores, and Best Buy CEO Jason Bonfig […]",
-      "published": "2026-12-01T21:33:49+00:00",
-      "title_pl": "Best Buy znów sprzedaje filmy na nośnikach fizycznych w sklepach",
-      "summary_pl": "Po wycofaniu filmów fizycznych ze swoich placówek w 2024 roku, Best Buy znów oferuje je w sklepach stacjonarnych. Klienci mogą ponownie kupować produkcje na Blu-ray."
+      "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
+      "link": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
+      "summary": "Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles, bookmarks, cards, and other presents, even if you don’t consider yourself particularly creative. Right now, you can buy […]",
+      "published": "2026-12-02T21:00:00+00:00",
+      "title_pl": "Urządzenie do domowego rękodzieła Cricut Joy 2 w promocji",
+      "summary_pl": "Mała maszyna tnąca ułatwiająca tworzenie personalizowanych prezentów jest tańsza o 60 dolarów. W zestawie znajduje się komplet materiałów wystarczający na wykonanie aż 150 projektów."
     },
     {
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
-      "published": "2026-12-01T21:07:43+00:00",
-      "title_pl": "Anthropic i obawy wokół złamania standardów szyfrowania internetowego",
-      "summary_pl": "W świecie sztucznej inteligencji krążyły plotki o rzekomym złamaniu przez wewnętrzny model Anthropic 2048-bitowego standardu szyfrowania RSA. Standard ten jest kluczowy dla platform internetowych i finansów."
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
+      "published": "2026-12-02T19:01:43+00:00",
+      "title_pl": "Google zapowiada szybszy model głosowy Gemini 4",
+      "summary_pl": "Najnowsza wersja sztucznej inteligencji odpowiada trzykrotnie szybciej i potrafi mówić, zanim skończysz wypowiedź. Aktualizacja wprowadza też dla deweloperów opcję analizy obrazu z kamery na żywo."
     },
     {
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […]",
-      "published": "2026-12-01T20:45:10+00:00",
-      "title_pl": "Google planuje fundamentalną zmianę wyszukiwarki za pomocą sztucznej inteligencji",
-      "summary_pl": "Google zamierza przekształcić swoją wyszukiwarkę w osobistego agenta wiedzy. System ten ma znać zainteresowania użytkownika i podejmować działania w jego imieniu."
+      "title": "Xbox is cracking down on achievement stacking",
+      "link": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
+      "summary": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"Achievements are a record of what players have accomplished, and that record should mean something,\" Xbox CTO Scott Van Vliet […]",
+      "published": "2026-12-02T19:00:00+00:00",
+      "title_pl": "Xbox ogranicza tzw. achievement stacking w grach",
+      "summary_pl": "Microsoft wprowadza zmiany, które mają uniemożliwić graczom zdobywanie powtarzających się osiągnięć z różnych wersji tej samej gry. Firma chce, aby zdobywane punkty miały większe znaczenie."
     }
   ],
   "kosmos": [
     {
-      "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
-      "summary": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Curious […]",
-      "published": "2026-12-02T05:05:00+00:00",
-      "title_pl": "Astronomiczne Zdjęcie Dnia przedstawia zagadkową mgławicę Abell 35",
-      "summary_pl": "Codzienna rubrika astronomiczna prezentuje fascynujące zdjęcie kosmosu wraz z krótkim wyjaśnieniem napisanym przez profesjonalnego astronoma."
+      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+      "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]",
+      "published": "2026-12-03T07:56:43+00:00",
+      "title_pl": "Łazik Curiosity szykuje się do przerwy świątecznej",
+      "summary_pl": "Zespół badawczy planuje naukowe działania łazika na Marsie w trakcie nadchodzącego amerykańskiego Święta Dziękczynienia. Misja łączy odpoczynek załogi na Ziemi z dalszą eksploracją."
     },
     {
-      "title": "Shades of Autumn and Winter in Japan",
-      "link": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
-      "summary": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
-      "published": "2026-12-02T05:01:00+00:00",
-      "title_pl": "Barwy jesieni i zimy spotykają się w japońskich górach",
-      "summary_pl": "Wczesne opady śniegu pokryły szczyty górskie, których stoki wciąż zachowały jesienne kolory."
+      "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+      "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]",
+      "published": "2026-12-03T07:12:31+00:00",
+      "title_pl": "Łazik Curiosity bada warstwowe struktury marsjańskich wzgórz",
+      "summary_pl": "Większość czasu naukowego łazik poświęcił na fotografowanie wysokich, pasastych formacji skalnych. W ramach obserwacji wykonano pełną panoramę otoczenia."
     },
     {
-      "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-      "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-      "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit appeared first on SpaceNews .",
-      "published": "2026-12-02T04:08:48+00:00",
-      "title_pl": "Tyvak International kończy misję LIDE po udanych testach 5G w kosmosie",
-      "summary_pl": "Włoska firma Tyvak International pomyślnie zakończyła misję nanosatelitarną LIDE. W jej ramach zademonstrowano dwukierunkową komunikację 5G za pośrednictwem satelity na niskiej orbicie Ziemi."
+      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+      "summary": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon’s […]",
+      "published": "2026-12-03T05:05:00+00:00",
+      "title_pl": "Astronomiczne Zdjęcie Dnia przedstawia mgławicę Smocze Jajko",
+      "summary_pl": "Codzienna publikacja poświęcona kosmosowi prezentuje fascynujące zdjęcie wszechświata wraz z objaśnieniem profesjonalnego astronoma. Najnowszy wpis skupia się na obiekcie zwanym Smoczym Jajkiem."
     },
     {
-      "title": "NASA Launches Foundation Model to Support Medical Research",
-      "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-      "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
-      "published": "2026-12-01T20:00:48+00:00",
-      "title_pl": "NASA uruchamia model podstawowy wspierający badania medyczne",
-      "summary_pl": "Naukowcy z NASA stworzyli otwarty model uczenia maszynowego o nazwie BridgeRNA, przeszkolony na danych biologicznych. Narzędzie to ma wspierać badania poprawiające stan zdrowia w kosmosie i na Ziemi."
+      "title": "America’s First Homestead Claim",
+      "link": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+      "summary": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
+      "published": "2026-12-03T05:01:00+00:00",
+      "title_pl": "Pierwsze roszczenie ziemskie w Stanach Zjednoczonych",
+      "summary_pl": "Prostokątny układ sieci osadniczej na Wielkich Równinach w USA wynika częściowo z historycznej Ustawy o zasiedleniu ziemi z 1862 roku."
     },
     {
-      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-      "summary": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes […]",
-      "published": "2026-12-01T17:00:05+00:00",
-      "title_pl": "Wskazówki dla obserwatorów nieba od NASA na grudzień 2026",
-      "summary_pl": "W grudniu sonda Europa Clipper minie Ziemię, deszcz meteorów Geminidów rozświetli nocne niebo, a rok zakończy się wystąpieniem superksiężyca."
+      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
+      "link": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
+      "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […] The post Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy appeared first on SpaceNews .",
+      "published": "2026-12-03T02:00:00+00:00",
+      "title_pl": "Terran Orbital rozbudowuje naziemną sieć anten we Włoszech",
+      "summary_pl": "Spółka zależna Tyvak International zainstalowała nowe anteny obsługujące pasma S i X. Inwestycja zwiększyła możliwości operacyjne ziemskiej infrastruktury sieciowej."
     },
     {
-      "title": "Hubble Spots Sea of Stars",
-      "link": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-      "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations […]",
-      "published": "2026-12-01T16:13:32+00:00",
-      "title_pl": "Teleskop Hubble'a uchwycił niezwykłe morze gwiazd",
-      "summary_pl": "Nowe zdjęcie z Kosmicznego Teleskopu Hubble'a przedstawia gęsto zapakowany, sferyczny region gwiazd otaczający centrum galaktyki."
+      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+      "link": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+      "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission. The evening began with remarks from […]",
+      "published": "2026-12-02T20:22:56+00:00",
+      "title_pl": "Załoga Ekspedycji 74 podsumowuje misję na stacji kosmicznej",
+      "summary_pl": "Astronauta i kosmonauci spotkali się z rodzinami oraz pracownikami NASA, aby uczcić powrót z ISS. Podczas wydarzenia podziękowano zespołom na Ziemi za wsparcie w bezpiecznym przebiegu misji."
     },
     {
-      "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-      "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-      "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeared first on SpaceNews .",
-      "published": "2026-12-01T15:45:53+00:00",
-      "title_pl": "Badanie stron internetowych firm z branży kosmicznej na telefonach",
-      "summary_pl": "Osom Studio przeprowadziło badanie analizujące, co potencjalni klienci widzą na stronach internetowych 2593 firm z branży kosmicznej podczas przeglądania ich na urządzeniach mobilnych."
+      "title": "Approach Above Africa",
+      "link": "https://www.nasa.gov/image-article/approach-above-africa/",
+      "summary": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria’s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including […]",
+      "published": "2026-12-02T18:18:09+00:00",
+      "title_pl": "Statek towarowy Progress dociera do Międzynarodowej Stacji Kosmicznej",
+      "summary_pl": "Bezzałogowa kapsuła dostarczyła na stację około trzech ton żywności, paliwa i niezbędnych zapasów. Dokowanie odbyło się w sposób autonomiczny nad terytorium Algierii."
     }
   ]
 }
