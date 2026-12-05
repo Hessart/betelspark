@@ -1,177 +1,177 @@
 {
-  "updated": "2026-12-04T17:13:05.136484+00:00",
+  "updated": "2026-12-05T17:24:24.574959+00:00",
   "ai": [
+    {
+      "title": "Jensen Huang does not recall",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "published": "2026-12-05T16:45:11+00:00",
+      "title_pl": "Szef Nvidias nie pamięta szczegółów przesłuchania",
+      "summary_pl": "Szef Nvidias Jensen Huang wielokrotnie powtarzał podczas przesłuchania w Kongresie, że niczego nie pamięta lub nic nie wie."
+    },
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "published": "2026-12-05T01:29:08+00:00",
+      "title_pl": "Nvidia wskazuje na problem w zarządzie w nowym raporcie",
+      "summary_pl": "Wyjaśniając opóźnienie w publikacji raportu kwartalnego, firma zwróciła uwagę na problem związany z podejściem najwyższego kierownictwa."
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "published": "2026-12-05T00:14:47+00:00",
+      "title_pl": "Szacowany roczny przychód OpenAI wynosi 50 miliardów dolarów",
+      "summary_pl": "Przychody firmy były w tym kwartale stabilne, chociaż pojawiły się problemy z rozliczeniami dwóch nowych modeli i możliwe polepszenie wyników z reklam."
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "published": "2026-12-04T22:07:35+00:00",
+      "title_pl": "TSMC inwestuje kolejne 100 miliardów w fabrykę w Arizonie",
+      "summary_pl": "Firma TSMC przeznaczy dodatkowe 100 miliardów dolarów na rozbudowę swojej nowej fabryki półprzewodników w Arizonie."
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "published": "2026-12-04T21:02:42+00:00",
+      "title_pl": "OpenAI ogranicza swoich niezależnych ewaluatorów",
+      "summary_pl": "Program pilotażowy OpenAI mający na celu goszczenie niezależnych badaczy w laboratoriach napotyka na pierwsze skargi."
+    },
+    {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "published": "2026-12-04T18:52:15+00:00",
+      "title_pl": "Przesłuchanie Jensena Huanga pogarsza sytuację Nvidias",
+      "summary_pl": "Wizyta szefa Nvidias w Kongresie miała uciąć spekulacje o przemycie chipów, ale przyniosła odwrotny skutek."
+    },
     {
       "title": "The biggest obstacle to runaway AI is paying for compute",
       "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
       "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
       "published": "2026-12-04T13:00:00+00:00",
-      "title_pl": "Główna przeszkoda w rozwoju sztucznej inteligencji to koszty mocy obliczeniowej",
-      "summary_pl": "Niekontrolowane rozprzestrzenianie się sztucznej inteligencji może być powstrzymywane przez zwykłą przeszkodę. Jest nią konieczność znalezienia i opłacenia mocy obliczeniowej potrzebnej do jej działania."
-    },
-    {
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
-      "published": "2026-12-04T10:00:00+00:00",
-      "title_pl": "Sztuczna inteligencja przejmuje kontrolę nad branżą farmaceutyczną",
-      "summary_pl": "Laboratorium AI Anthropic, które zadebiutowało na giełdzie w ramach rekordowej oferty publicznej, zaznacza swoją silną pozycję w branży farmaceutycznej. Działania szefa firmy przypominają przejmowanie kontroli nad całym sektorem."
-    },
-    {
-      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-      "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…",
-      "published": "2026-12-04T10:00:00+00:00",
-      "title_pl": "Wyścig technologiczny o opanowanie najniższych orbit Ziemi",
-      "summary_pl": "Trwają międzynarodowe prace nad technologią umożliwiającą satelitom długie przebywanie na bardzo niskiej orbicie okołoziemskiej. Nowy system napędowy ma wykorzystywać rzadką atmosferę Ziemi do utrzymania się w przestrzeni kosmicznej."
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "published": "2026-12-04T00:35:52+00:00",
-      "title_pl": "Prezes firmy Nvidia pod ostrzałem pytań w amerykańskim Senacie",
-      "summary_pl": "Senatorowie z obu partii podważyli wiarygodność prezesa Nvidii, Jensena Huanga. Pytali go o przemycanie chipów do Chin, relacje z Donaldem Trumpem oraz romans z byłą menedżerką firmy Megaspeed."
-    },
-    {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "published": "2026-12-04T00:14:12+00:00",
-      "title_pl": "Senator Warren żąda pociągnięcia do odpowiedzialności karnej szefa Nvidii",
-      "summary_pl": "Główna demokratka w senackiej komisji bankowej zapowiedziała rozmowy o skierowaniu sprawy Jensena Huanga do Departamentu Sprawiedliwości. Uważa ona, że prezes Nvidii okłamał Kongres i powinien odpowiadać karnie."
-    },
-    {
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "published": "2026-12-03T22:22:38+00:00",
-      "title_pl": "Startupy programistyczne AI wprowadzają reklamy mimo ryzyka spamu",
-      "summary_pl": "Wspierana przez Google firma Emergent oraz startup Replit integrują reklamy Google Ads ze swoimi platformami do kodowania AI. Ma to pomóc użytkownikom w pozyskiwaniu klientów, choć niesie ryzyko spamu."
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "published": "2026-12-03T19:59:55+00:00",
-      "title_pl": "Najważniejszy wskaźnik rynku sztucznej inteligencji pozostaje stabilny",
-      "summary_pl": "Bacznie obserwowane ceny wynajmu procesorów graficznych pozostają na stałym poziomie. Rynki mocy obliczeniowych oceniają obecnie sytuację firmy Nvidia."
+      "title_pl": "Koszt mocy obliczeniowej to główna przeszkoda dla sztucznej inteligencji",
+      "summary_pl": "Znalezienie i opłacenie potrzebnej mocy obliczeniowej powstrzymuje systemy sztucznej inteligencji przed niekontrolowanym rozprzestrzenianiem się."
     }
   ],
   "tech": [
     {
-      "title": "Sonos adds iPhone home screen widgets to its iOS app",
-      "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
-      "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos […]",
-      "published": "2026-12-04T16:00:12+00:00",
-      "title_pl": "Aplikacja Sonos na iPhone'a otrzymała nowe widżety ekranu głównego",
-      "summary_pl": "Aktualizacja aplikacji Sonos na iPhone'a wprowadziła trzy widżety na ekran główny. Umożliwiają one szybki dostęp do sterowania odtwarzaniem i ulubionych utworów bez konieczności otwierania aplikacji."
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. Since launching […]",
+      "published": "2026-12-05T16:00:00+00:00",
+      "title_pl": "Współzałożyciel Telepathic Instruments polega na usługach Google",
+      "summary_pl": "Charl Laubscher opowiada o swoim dużym uzależnieniu od technologii Google przy pracy nad syntezatorem Orchid."
     },
     {
-      "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
-      "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
-      "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new film […]",
-      "published": "2026-12-04T16:00:00+00:00",
-      "title_pl": "Reżyser Iniemamocnych stworzył nowy film science fiction dla Netfliksa",
-      "summary_pl": "Brad Bird, twórca znanych animacji takich jak Iniemamocni czy Ratatuj, wyreżyserował nowy film science fiction dla platformy Netflix."
+      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "link": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking it up. […]",
+      "published": "2026-12-05T15:58:00+00:00",
+      "title_pl": "Ozdoba choinkowa w kształcie PlayStation od Hallmark",
+      "summary_pl": "Firma Hallmark oferuje ozdobę świąteczną przypominającą pierwszą konsolę PlayStation w cenie 20 dolarów."
     },
     {
-      "title": "Jensen Huang’s testimony does not compute",
-      "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-      "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have […]",
-      "published": "2026-12-04T15:03:43+00:00",
-      "title_pl": "Zeznania szefa firmy Nvidia w Kongresie nie przekonały polityków",
-      "summary_pl": "Prezes Nvidii Jensen Huang spędził większość tygodnia w Waszyngtonie, odpowiadając na pytania członków Kongresu. Długie prywatne spotkania oraz czwartkowe publiczne wysłuchanie nie uspokoiły ustawodawców, a wręcz pogorszyły jego sytuację."
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "published": "2026-12-05T15:00:00+00:00",
+      "title_pl": "Jak trenować roboty z szefem Odyssey Oliverem Cameronem",
+      "summary_pl": "Rozmowa z szefem firmy Odyssey o tworzeniu modeli świata, które potrafią kontrolować roboty i urządzenia mechaniczne."
     },
     {
-      "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
-      "link": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
-      "summary": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon, matching its Black Friday low. Other colors […]",
-      "published": "2026-12-04T15:01:58+00:00",
-      "title_pl": "Zegarek Google Pixel Watch 5 nadal kupisz w niższej cenie",
-      "summary_pl": "Mimo zakończenia promocji z okazji Black Friday i Cyber Monday, najnowszy smartwatch Google jest nadal przeceniony o prawie 30 procent. Model Pixel Watch 5 z GPS można kupić w czarnej wersji na Amazonie za 284,99 dolara."
+      "title": "Solitaire is having a moment",
+      "link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "summary": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks there […]",
+      "published": "2026-12-05T13:00:00+00:00",
+      "title_pl": "Popularność gry w pasjansa powraca",
+      "summary_pl": "Prosta gra karciana, jaką jest pasjans, cieszy się obecnie dużym zainteresowaniem obok nowoczesnych światów wirtualnych."
     },
     {
-      "title": "The Kindle is finally a great gadget",
-      "link": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
-      "summary": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly successful e-readers have been relatively featureless rectangles. (Plus a keyboard, once upon a time.) […]",
-      "published": "2026-12-04T14:00:00+00:00",
-      "title_pl": "Czytnik e-booków Kindle stał się w końcu świetnym sprzętem",
-      "summary_pl": "Przez wiele lat popularne czytniki e-booków firmy Amazon były prostymi prostokątami bez wyróżniających się cech. Teraz urządzenie w końcu można nazwać naprawdę imponującym sprzętem."
+      "title": "A great new app for saving almost anything",
+      "link": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodgers and Blade […]",
+      "published": "2026-12-05T13:00:00+00:00",
+      "title_pl": "Nowa aplikacja do zapisywania niemal wszystkiego",
+      "summary_pl": "W najnowszym zestawieniu przewodnika po technologii zaprezentowano ciekawą i przydatną aplikację do archiwizowania treści."
     },
     {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
-      "published": "2026-12-04T13:57:34+00:00",
-      "title_pl": "Systemy firmy DoorDash zostały zhakowane przy użyciu zautomatyzowanych narzędzi AI",
-      "summary_pl": "Firma DoorDash ujawniła wyciek danych adresowych i kontaktowych swoich użytkowników w wyniku listopadowego cyberataku. Hakerzy dostali się do systemów za pomocą zautomatyzowanych narzędzi sztucznej inteligencji, a poszkodowani zostali powiadomieni."
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
+      "published": "2026-12-04T23:32:35+00:00",
+      "title_pl": "Chamberlain zmienia regulamin i może wykorzystać dane do AI",
+      "summary_pl": "Producent napędów do bram od 2027 roku wprowadza nowy regulamin, dający mu prawo do korzystania z danych klientów w celach treningu AI."
     },
     {
-      "title": "Valve’s canceled indie showcase has left some developers scrambling",
-      "link": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
-      "summary": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, a virtual festival for titles coming to Valve's PC game store. \"Next Fest has always been the plan for […]",
-      "published": "2026-12-04T13:00:00+00:00",
-      "title_pl": "Odwołanie wydarzenia na platformie Steam skomplikowało plany niezależnych deweloperów",
-      "summary_pl": "Twórcy gier, tacy jak Sebastian Asaro pracujący nad Barty's Adventure, planowali zaprezentować swoje produkcje podczas lutowego festiwalu Next Fest na Steamie. Odwołanie pokazu gier niezależnych przez firmę Valve zmusiło ich do nagłej zmiany planów."
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
+      "published": "2026-12-04T22:57:28+00:00",
+      "title_pl": "TSMC rozpoczyna budowę piątej fabryki w Arizonie",
+      "summary_pl": "TSMC rozpoczęło budowę kolejnego zakładu produkującego chipy w Arizonie przy udziale znanych liderów branży technologicznej."
     }
   ],
   "kosmos": [
+    {
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day […]",
+      "published": "2026-12-05T05:05:00+00:00",
+      "title_pl": "Astronomiczne zdjęcie dnia przedstawia początek misji MESSENGER",
+      "summary_pl": "Codzienna publikacja astronomiczna ukazuje historyczne archiwum związane z pierwszym dniem sondy kosmicznej MESSENGER."
+    },
+    {
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+      "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
+      "published": "2026-12-05T00:20:06+00:00",
+      "title_pl": "Mała kamera łazika Curiosity wykonała zadanie",
+      "summary_pl": "Kamera umieszczona pod łazikiem Curiosity stworzyła film z lądowania w kraterze Gale."
+    },
+    {
+      "title": "Artemis III Crew Inspects Orion",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
+      "published": "2026-12-04T17:19:39+00:00",
+      "title_pl": "Załoga misji Artemis III sprawdziła statek Orion",
+      "summary_pl": "Astronauci przygotowujący się do misji Artemis III dokonali inspekcji okna pojazdu kosmicznego Orion."
+    },
     {
       "title": "NASA, Italy to Provide Update on Moon Base Plans",
       "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
       "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
       "published": "2026-12-04T15:22:27+00:00",
-      "title_pl": "NASA i Włochy przedstawią najnowsze plany dotyczące bazy na Księżycu",
-      "summary_pl": "Włoska ambasada w Waszyngtonie zorganizuje wydarzenie, w którym weźmie udział delegacja NASA pod przewodnictwem Jareda Isaacmana. Podczas spotkania zostaną przedstawione postępy w pracach nad stałą obecnością ludzi na powierzchni Księżyca."
+      "title_pl": "NASA i Włochy przedstawią plany dotyczące bazy na Księżycu",
+      "summary_pl": "Przedstawiciele NASA wezmą udział w wydarzeniu poświęconym wymianie informacji o stałej obecności ludzi na Księżycu."
     },
     {
       "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
       "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
       "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
       "published": "2026-12-04T15:01:22+00:00",
-      "title_pl": "Wolontariusze NASA śledzili misję Artemis II wspierając przyszłe badania",
-      "summary_pl": "Analiza danych z kampanii śledzenia misji Artemis II wykazała, że organizacje z całego świata mogą skutecznie śledzić załogowe statki kosmiczne. NASA chce wykorzystać te nowe możliwości do utrzymywania łączności ze statkami podczas przyszłych misji na Księżyc."
+      "title_pl": "Wolontariusze NASA śledzili misję Artemis II",
+      "summary_pl": "Analiza danych pokazuje, że organizacje na całym świecie pomagają w śledzeniu statków kosmicznych podróżujących poza Ziemię."
     },
     {
       "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
       "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from […]",
       "published": "2026-12-04T05:05:00+00:00",
-      "title_pl": "Północny Merkury na zdjęciu z sondy BepiColombo w serwisie APOD",
-      "summary_pl": "Astronomiczne Zdjęcie Dnia z 4 grudnia 2026 roku przedstawia północny rejon Merkurego sfilmowany przez sondę BepiColombo. Serwis APOD codziennie prezentuje inne zdjęcie kosmosu z opisem przygotowanym przez profesjonalnego astronoma."
+      "title_pl": "Widok północnej części Merkurego z sondy BepiColombo",
+      "summary_pl": "Astronomiczne zdjęcie dnia prezentuje obraz północnego obszaru Merkurego zarejestrowany przez sondę kosmiczną."
     },
     {
       "title": "Major Storm Soaks Southern California",
       "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
       "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
       "published": "2026-12-04T05:01:00+00:00",
-      "title_pl": "Potężna burza przyniosła ulewne deszcze w południowej Kalifornii",
-      "summary_pl": "Układ niskiego ciśnienia przybrał na sile nad wyjątkowo ciepłymi wodami przybrzeżnymi. Przyniosło to ekstremalne opady deszczu w rejonach wybrzeża, gór i pustyń w południowej Kalifornii."
-    },
-    {
-      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-      "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-      "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
-      "published": "2026-12-03T21:14:28+00:00",
-      "title_pl": "Szefowa lotów załogowych NASA Lori Glaze odchodzi na emeryturę",
-      "summary_pl": "Dr Lori Glaze przejdzie na emeryturę 31 grudnia po ponad 19 latach pracy w NASA. Kierowała ona działaniami agencji w zakresie załogowych lotów kosmicznych w kluczowym okresie powrotu Amerykanów w rejon Księżyca."
-    },
-    {
-      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-      "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
-      "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-      "published": "2026-12-03T19:27:00+00:00",
-      "title_pl": "Zarządzanie zasobami wody w Nowym Meksyku dzięki programowi Landsat",
-      "summary_pl": "Dokładne informacje o wykorzystaniu wody mają kluczowe znaczenie w sytuacjach, gdy brakuje tego zasobu. Dane z satelitów Landsat pomagają efektywnie gospodarować wodą w Nowym Meksyku."
-    },
-    {
-      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
-      "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
-      "summary": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […] The post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware appeared first on SpaceNews .",
-      "published": "2026-12-03T18:19:00+00:00",
-      "title_pl": "Firma Cimarron wybiera oprogramowanie SPARK Pro do wsparcia projektu kosmicznego",
-      "summary_pl": "Firma Cimarron zdecydowała się na wykorzystanie rozwiązania SPARK Pro od AdaCore w kluczowym rdzeniu swojego produktu AURORA. Oprogramowanie to ma zapewnić odpowiednie sterowanie aplikacjami na orbicie."
+      "title_pl": "Potężna burza przyniosła obfite opady deszczu w Kalifornii",
+      "summary_pl": "Układ niskiego ciśnienia przyniósł ekstremalne opady deszczu w regionach przymorskich, górskich i pustynnych."
     }
   ]
 }
