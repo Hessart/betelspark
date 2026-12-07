@@ -1,145 +1,177 @@
 {
-  "updated": "2026-12-06T17:20:42.662025+00:00",
+  "updated": "2026-12-07T22:02:42.885681+00:00",
   "ai": [
     {
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "published": "2026-12-06T16:32:36+00:00",
-      "title_pl": "Szef Pangram ostrzega: nasze narzędzie do wykrywania AI nie jest niezawodne",
-      "summary_pl": "Prezes startupu Pangram, Max Spero, uważa za błąd traktowanie firmowego narzędzia do wykrywania sztucznej inteligencji jako nieomylnego."
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "published": "2026-12-07T21:23:35+00:00",
+      "title_pl": "Tajne porozumienie Nvidias z Pekinem pomogło chińskim laboratoriom",
+      "summary_pl": "DeepSeek przyznało, że do wytrenowania zaawansowanego modelu w 2024 roku wykorzystało technologię objętą tajną umową między Nvidią a chińskim rządem."
     },
     {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "published": "2026-12-05T20:22:40+00:00",
-      "title_pl": "OpenAI i Anthropic uspokajają w sprawie nowych luk w kryptografii",
-      "summary_pl": "OpenAI i Anthropic wydały wspólne oświadczenie dotyczące ostatnich badań nad kryptografią. Wyjaśniły w nim, że nowo odkryte podatności nie stanowią bezpośredniego zagrożenia."
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "published": "2026-12-07T20:00:00+00:00",
+      "title_pl": "Suno tworzy nową wytwórnię muzyczną opartą na sztucznej inteligencji",
+      "summary_pl": "Nowa wytwórnia nie oznacza jednak, że w procesie tworzenia muzyki zrezygnowano z użycia sztucznej inteligencji lub ograniczono je do minimum."
     },
     {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "published": "2026-12-05T18:51:03+00:00",
-      "title_pl": "YouTube ogranicza wypłaty z subskrypcji dla muzyki tworzonej przez AI",
-      "summary_pl": "YouTube wstrzymuje wypłaty z subskrypcji dla utworów muzycznych wygenerowanych całkowicie przez sztuczną inteligencję. Platforma nie zdecydowała się jednak na ich pełne usunięcie ani całkowite zablokowanie zarabiania."
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
+      "published": "2026-12-07T18:28:21+00:00",
+      "title_pl": "Problem z komunikacją w kryptografii obnażony przez sztuczną inteligencję",
+      "summary_pl": "Kryptografia chroni wrażliwe dane, takie jak informacje bankowe czy sekretne państwowe, za pomocą skomplikowanej matematyki."
     },
     {
-      "title": "Jensen Huang does not recall",
-      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "published": "2026-12-05T16:45:11+00:00",
-      "title_pl": "Szef firmy Nvidia wielokrotnie zasłaniał się niepamięcią podczas przesłuchania",
-      "summary_pl": "Podczas zamkniętego przesłuchania w kongresie prezes Nvidii Jensen Huang aż 138 razy powiedział, że nie pamięta. Dodatkowo 122 razy oświadczył, że nie zna odpowiedzi na pytania."
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "published": "2026-12-07T15:47:33+00:00",
+      "title_pl": "OpenAI chce oddalenia pozwów dotyczących strzelaniny w szkole",
+      "summary_pl": "OpenAI wnosi o odrzucenie pozwów kilka dni po tym, jak sędzia federalny odrzucił wniosek o utajnienie fragmentów rozmów z ChatGPT."
     },
     {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "published": "2026-12-05T01:29:08+00:00",
-      "title_pl": "Nvidia obwinia swoje kierownictwo za opóźnienie raportu finansowego",
-      "summary_pl": "W nowym zgłoszeniu do komisji SEC firma Nvidia wyjaśniła opóźnienie swojego raportu kwartalnego problemami z własnym kierownictwem. W tym samym czasie wciąż trwa dochodzenie dotyczące szefa przedsiębiorstwa."
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "published": "2026-12-07T14:09:15+00:00",
+      "title_pl": "Tesla i SpaceX rezygnują z fuzji z powodu wyceny",
+      "summary_pl": "Tesla ogłosiła również, że rozwiąże specjalny komitet powołany do nadzorowania procesu fuzji."
     },
     {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "published": "2026-12-05T00:14:47+00:00",
-      "title_pl": "Roczne przychody OpenAI wynoszą około 50 miliardów dolarów",
-      "summary_pl": "Przychody OpenAI w ostatnim kwartale pozostały na tym samym poziomie, co miało związek z problemami z rozliczeniami dla dwóch nowych modeli. Firma informuje jednak, że jej zyski z reklam mogą ulegać poprawie."
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "published": "2026-12-07T14:00:00+00:00",
+      "title_pl": "Cohere aktualizuje otwarty model transkrypcji i wprowadza wersję nano",
+      "summary_pl": "Model transkrypcji od Cohere posiada tryb czyszczenia mowy, który idealnie sprawdza się podczas dyktowania."
     },
     {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "published": "2026-12-04T22:07:35+00:00",
-      "title_pl": "TSMC inwestuje dodatkowe 100 miliardów dolarów w fabrykę w Arizonie",
-      "summary_pl": "Firma TSMC wyda kolejne 100 miliardów dolarów na rozbudowę swojej fabryki chipów w Arizonie. Inwestycja wynika z ogromnego zapotrzebowania rynku na mikroprocesory."
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "published": "2026-12-07T13:00:00+00:00",
+      "title_pl": "QIZ Security pozyskuje 19 milionów dolarów na lepsze szyfrowanie",
+      "summary_pl": "Firma QIZ Security skupia się na wszechobecnym, lecz często pomijanym elemencie bezpieczeństwa online, jakim jest szyfrowanie."
     }
   ],
   "tech": [
     {
-      "title": "YouTube is demonetizing AI music",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
-      "published": "2026-12-06T16:21:15+00:00",
-      "title_pl": "YouTube odbiera możliwości zarabiania muzyce wygenerowanej przez sztuczną inteligencję",
-      "summary_pl": "YouTube pozbawia możliwości zarabiania muzykę stworzoną przez AI, idąc w ślady platform takich jak Tidal czy Deezer. Serwis wdraża też nowe narzędzie do wykrywania sztucznych głosów naśladujących prawdziwych artystów."
+      "title": "The Verge’s favorite holiday gifts that cost $50 or less",
+      "link": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
+      "summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to shop for - caught between affordable accessories and big-ticket items - there's plenty of gold […]",
+      "published": "2026-12-07T21:27:55+00:00",
+      "title_pl": "Najlepsze świąteczne prezenty w cenie do 50 dolarów",
+      "summary_pl": "Zestawienie idealnych i niedrogich upominków dla bliskich, gdy dysponujesz budżetem do 50 dolarów."
     },
     {
-      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
-      "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
-      "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, […]",
-      "published": "2026-12-06T14:00:00+00:00",
-      "title_pl": "Laptop 12 od Framework daje więcej radości z systemem Linux",
-      "summary_pl": "Framework Laptop 12 zachwyca modułowymi portami oraz łatwością naprawy i rozbudowy. Poczucie swobody może jednak ograniczać system Windows 11, który nachalnie promuje usługi Microsoftu."
+      "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
+      "link": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
+      "summary": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep schedule or adjusting any settings. This feature is rolling out as […]",
+      "published": "2026-12-07T21:06:34+00:00",
+      "title_pl": "Fitbit Edge automatycznie wyłącza ekran podczas snu",
+      "summary_pl": "Opaska wykrywa sen, wyłączając wyświetlacz, powiadomienia oraz funkcję wybudzania poprzez podniesienie nadgarstka."
     },
     {
-      "title": "There are too many yearly app recaps",
-      "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend didn't […]",
-      "published": "2026-12-06T13:00:00+00:00",
-      "title_pl": "Zjawisko rocznych podsumowań w aplikacjach stało się zbyt powszechne",
-      "summary_pl": "Cotygodniowy biuletyn The Stepback opisuje trend corocznych podsumowań aktywności użytkowników w aplikacjach. Choć moda ta kojarzy się głównie ze Spotify, zjawisko to znacznie się rozprzestrzeniło."
+      "title": "Amazon’s Echo Time is back down to its Black Friday price",
+      "link": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
+      "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once again down to its […]",
+      "published": "2026-12-07T20:22:14+00:00",
+      "title_pl": "Amazon obniża cenę głośnika Echo Time do poziomu z Black Friday",
+      "summary_pl": "Amazon przywrócił promocje na inteligentne głośniki i ekrany, przeceniając wybrane urządzenia Alexa nawet o 59 procent."
     },
     {
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
-      "published": "2026-12-05T22:46:47+00:00",
-      "title_pl": "Centrum sztuki na Brooklynie w ogniu krytyki po imprezie firmy Palantir",
-      "summary_pl": "Wspierająca artystów organizacja Pioneer Works musiała przeprosić za zorganizowanie imprezy świątecznej dla firmy Palantir. Wywołało to oburzenie twórców oraz zmusiło centrum do odwołania festiwalu literackiego."
+      "title": "Kindle books are getting author commentaries",
+      "link": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+      "summary": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover, The Silent Patient by Alex Michaelides, The Alchemist by Paulo Coelho, and The Seven Husbands of Evelyn Hugo […]",
+      "published": "2026-12-07T19:58:19+00:00",
+      "title_pl": "Książki w czytnikach Kindle zyskują komentarze autorów",
+      "summary_pl": "Nowa funkcja Author Notes w urządzeniach Kindle wyświetla komentarze autorów, takie jak ulubione cytaty czy inspiracje do scen."
     },
     {
-      "title": "Yo, one of the most pointless apps ever, is back",
-      "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but […]",
-      "published": "2026-12-05T20:55:57+00:00",
-      "title_pl": "Prosta aplikacja Yo powraca po dziesięciu latach od zamknięcia",
-      "summary_pl": "Stworzona w 2014 roku aplikacja Yo, która służyła wyłącznie do wysyłania słowa „yo” do znajomych, znów jest dostępna. Program powraca na rynek dokładnie dekadę po wyłączeniu."
+      "title": "The PlayStation 5 is back in stock",
+      "link": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
+      "summary": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock at Sony's PS Direct site for $599.99, its current MSRP, but it's currently out of stock. […]",
+      "published": "2026-12-07T19:04:46+00:00",
+      "title_pl": "Konsola PlayStation 5 ponownie dostępna w sprzedaży",
+      "summary_pl": "Wydanie gry GTA VI zmniejszyło dostępność konsol, jednak wersja cyfrowa powróciła do oficjalnego sklepu Sony w standardowej cenie."
     },
     {
-      "title": "Fortnite launches its ‘next era’ with a new way to play",
-      "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a […]",
-      "published": "2026-12-05T20:33:04+00:00",
-      "title_pl": "Fortnite wchodzi w nową erę z innowacyjną zasadą rozgrywki",
-      "summary_pl": "Firma Epic Games odświeża grę Fortnite w ramach nowej ery nazwanej Fortnite Infinite. Wygrana w meczu battle royale pozwoli graczą przenieść zdobyte wyposażenie bezpośrednio do kolejnego meczu na żywo."
+      "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
+      "link": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
+      "summary": "Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV. But it also has one little-known product that kinda sorta works the opposite way: the Analogue DAC. The company's rereleasing it on December 9th for $90, […]",
+      "published": "2026-12-07T18:27:31+00:00",
+      "title_pl": "Przejściówka Analogue DAC pozwala podłączyć Game Boya do telewizora CRT",
+      "summary_pl": "Firma Analogue ponownie wprowadza na rynek urządzenie DAC, które umożliwia wyświetlanie obrazu ze starych konsol na kineskopowych telewizorach."
     },
     {
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
-      "published": "2026-12-05T19:49:32+00:00",
-      "title_pl": "OpenAI i Anthropic wykryły słabe punkty w zabezpieczeniach internetu",
-      "summary_pl": "Firmy OpenAI i Anthropic niezależnie od siebie odkryły słabości w matematycznych podstawach kryptografii chroniącej internet. O swoich ustaleniach niezwłocznie poinformowały rząd Stanów Zjednoczonych."
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
+      "published": "2026-12-07T18:26:12+00:00",
+      "title_pl": "Nvidia, Microsoft i OpenAI łączą siły, aby połączyć agenty AI",
+      "summary_pl": "Firmy zobowiązały się do przyjęcia standardów pozwalających na udostępnianie umiejętności i instrukcji pomiędzy różnymi systemami sztucznej inteligencji."
     }
   ],
   "kosmos": [
     {
-      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-      "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this […]",
-      "published": "2026-12-06T05:05:00+00:00",
-      "title_pl": "Astronomiczne Zdjęcie Dnia przedstawia dźwięki wiatru słonecznego",
-      "summary_pl": "W ramach cyklu Astronomiczne Zdjęcie Dnia zaprezentowano materiał dotyczący wiatru słonecznego zarejestrowanego przez sondę Parker. Strona codziennie publikuje nową fotografię kosmosu wraz z komentarzem astronoma."
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The […]",
+      "published": "2026-12-07T20:37:09+00:00",
+      "title_pl": "NASA publikuje pierwsze zdjęcia z teleskopu Nancy Grace Roman",
+      "summary_pl": "Siedem nowych widoków ukazuje moc szybkiego przeglądu wszechświata w wysokiej rozdzielczości oraz możliwości nowej technologii."
     },
     {
-      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-      "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-      "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER’s First Day […]",
-      "published": "2026-12-05T05:05:00+00:00",
-      "title_pl": "Astronomiczne Zdjęcie Dnia: pierwszy dzień misji sondy MESSENGER",
-      "summary_pl": "Serwis Astronomiczne Zdjęcie Dnia opublikował wpis poświęcony pierwszemu dniowi misji kosmicznej MESSENGER. Projekt każdego dnia udostępnia inne ujęcie wszechświata z krótkim opisem eksperta."
+      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+      "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
+      "published": "2026-12-07T20:36:30+00:00",
+      "title_pl": "Zdjęcie mgławicy Oriona z teleskopu NASA przedstawia narodziny gwiazd",
+      "summary_pl": "Obserwatorium rozszerza zakres szczegółowych obserwacji mgławicy, ujawniając kosmiczny ekosystem fabryki gwiazd."
     },
     {
-      "title": "Sols 5091-5096: The Little Camera That Could",
-      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-      "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
-      "published": "2026-12-05T00:20:06+00:00",
-      "title_pl": "Niewielka kamera łazika Curiosity sfilmowała lądowanie na Marsie",
-      "summary_pl": "Ponad 14 lat temu mała kamera MARDI umieszczona pod łazikiem Curiosity zarejestrowała proces lądowania w kraterze Gale. Jej zadaniem było stworzenie filmu dokumentującego schodzenie pojazdu na powierzchnię planety."
+      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+      "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
+      "published": "2026-12-07T20:36:13+00:00",
+      "title_pl": "Teleskop NASA ujawnia serce Drogi Mlecznej i potężną czarną dziurę",
+      "summary_pl": "Nowy obraz ukazuje duży fragment pasma naszej galaktyki spiralnej oraz zapowiada przyszłe badania kosmiczne."
+    },
+    {
+      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+      "summary": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
+      "published": "2026-12-07T20:34:40+00:00",
+      "title_pl": "Teleskop NASA pokazuje kosmiczne konfetti w odległej gromadzie galaktyk",
+      "summary_pl": "Za pomocą jednego zdjęcia teleskop zarejestrował nowy, bogaty widok gromady galaktyk Abell 3128 oddalonej o ponad 800 milionów lat świetlnych."
+    },
+    {
+      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+      "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
+      "published": "2026-12-07T20:32:40+00:00",
+      "title_pl": "Teleskop NASA uchwycił galaktykę w stanie dynamicznych zmian",
+      "summary_pl": "Na obrzeżach gromady Fornax nowa galaktyka wykazuje oznaki burzliwej przeprowadzki w kosmicznym sąsiedztwie."
+    },
+    {
+      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+      "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
+      "published": "2026-12-07T20:31:28+00:00",
+      "title_pl": "Teleskop NASA skutecznie maskuje blask pobliskiej gwiazdy Beta Carinae",
+      "summary_pl": "Astronomi wykorzystali instrument koronagrafu, aby usunąć prawie całe światło pochodzące z pobliskiej gwiazdy Beta Carinae."
+    },
+    {
+      "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+      "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",
+      "published": "2026-12-07T20:31:11+00:00",
+      "title_pl": "Teleskop NASA uwiecznił migające gwiazdy w Wielkim Obłoku Magellana",
+      "summary_pl": "Wielki Obłok Magellana został sfotografowany w celu kalibracji teleskopu, ujawniając gęsty pas gwiazd."
     }
   ]
 }
