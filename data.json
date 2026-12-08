@@ -1,177 +1,177 @@
 {
-  "updated": "2026-12-07T22:02:42.885681+00:00",
+  "updated": "2026-12-08T20:40:39.660855+00:00",
   "ai": [
     {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "published": "2026-12-07T21:23:35+00:00",
-      "title_pl": "Tajne porozumienie Nvidias z Pekinem pomogło chińskim laboratoriom",
-      "summary_pl": "DeepSeek przyznało, że do wytrenowania zaawansowanego modelu w 2024 roku wykorzystało technologię objętą tajną umową między Nvidią a chińskim rządem."
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "published": "2026-12-08T20:32:13+00:00",
+      "title_pl": "Start-up Concept pozyskał 18 milionów dolarów na rozwój agentów AI",
+      "summary_pl": "Firma Concept zdobyła finansowanie, aby nauczyć sztuczną inteligencję lepszego rozumienia roli i celów w biznesie. Ma to pomóc agentom AI stać się bardziej użytecznymi pracownikami."
     },
     {
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-      "published": "2026-12-07T20:00:00+00:00",
-      "title_pl": "Suno tworzy nową wytwórnię muzyczną opartą na sztucznej inteligencji",
-      "summary_pl": "Nowa wytwórnia nie oznacza jednak, że w procesie tworzenia muzyki zrezygnowano z użycia sztucznej inteligencji lub ograniczono je do minimum."
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "published": "2026-12-08T20:08:46+00:00",
+      "title_pl": "Ciekawostka: Nvidia zajęła miejsce firmy Enron w indeksie S&P 500",
+      "summary_pl": "Istnieje ciekawy punkt wspólny między Nvidią a firmą Enron, które bywają ze sobą porównywane w kontekście skandali. Nvidia zajęła bowiem miejsce Enronu w indeksie giełdowym S&P 500."
     },
     {
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
-      "published": "2026-12-07T18:28:21+00:00",
-      "title_pl": "Problem z komunikacją w kryptografii obnażony przez sztuczną inteligencję",
-      "summary_pl": "Kryptografia chroni wrażliwe dane, takie jak informacje bankowe czy sekretne państwowe, za pomocą skomplikowanej matematyki."
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "published": "2026-12-08T19:45:07+00:00",
+      "title_pl": "Anthropic blokuje używanie AI Claude do złamania szyfrowania",
+      "summary_pl": "Firma Anthropic wprowadziła ograniczenia dla użytkowników modelu Claude. Nowe zabezpieczenia mają uniemożliwić szukanie sposobów na złamanie popularnych algorytmów szyfrujących."
     },
     {
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-      "published": "2026-12-07T15:47:33+00:00",
-      "title_pl": "OpenAI chce oddalenia pozwów dotyczących strzelaniny w szkole",
-      "summary_pl": "OpenAI wnosi o odrzucenie pozwów kilka dni po tym, jak sędzia federalny odrzucił wniosek o utajnienie fragmentów rozmów z ChatGPT."
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "published": "2026-12-08T18:04:02+00:00",
+      "title_pl": "Nowa aplikacja Quiver porządkuje wiadomości za pomocą sztucznej inteligencji",
+      "summary_pl": "Quiver wprowadził aplikację łączącą artykuły, podcasty, filmy i wpisy z mediów społecznościowych w jednym miejscu. Wbudowana w urządzenie sztuczna inteligencja pomaga filtrować te treści według tematów."
     },
     {
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-      "published": "2026-12-07T14:09:15+00:00",
-      "title_pl": "Tesla i SpaceX rezygnują z fuzji z powodu wyceny",
-      "summary_pl": "Tesla ogłosiła również, że rozwiąże specjalny komitet powołany do nadzorowania procesu fuzji."
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "published": "2026-12-08T18:00:00+00:00",
+      "title_pl": "Canva wprowadza asystentkę AI Cora po zwolnieniach i spowolnieniu wzrostu",
+      "summary_pl": "Canva chce przyciągnąć nowych użytkowników za pomocą nowego asystenta o nazwie Cora. Dzieje się to w okresie spowolnienia wzrostu firmy oraz po przeprowadzonych zwolnieniach."
     },
     {
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-      "published": "2026-12-07T14:00:00+00:00",
-      "title_pl": "Cohere aktualizuje otwarty model transkrypcji i wprowadza wersję nano",
-      "summary_pl": "Model transkrypcji od Cohere posiada tryb czyszczenia mowy, który idealnie sprawdza się podczas dyktowania."
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "published": "2026-12-08T17:00:38+00:00",
+      "title_pl": "USA oskarżają trzech mężczyzn o nielegalną sprzedaż procesorów Nvidia",
+      "summary_pl": "Trzech mężczyzn zostało oskarżonych w USA o złamanie przepisów eksportowych i przemyt procesorów graficznych Nvidia do firmy Megaspeed. Zarzuca się im również spisek w celu oszustwa."
     },
     {
-      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-      "published": "2026-12-07T13:00:00+00:00",
-      "title_pl": "QIZ Security pozyskuje 19 milionów dolarów na lepsze szyfrowanie",
-      "summary_pl": "Firma QIZ Security skupia się na wszechobecnym, lecz często pomijanym elemencie bezpieczeństwa online, jakim jest szyfrowanie."
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+      "published": "2026-12-08T17:00:00+00:00",
+      "title_pl": "Google przedstawia Nano Banana 3 do zaawansowanej edycji zdjęć",
+      "summary_pl": "Nowy model Google lepiej odróżnia obiekty na zdjęciach i potrafi dzielić obrazy na warstwy. Umożliwia również wprowadzanie wieloetapowych poprawek edycyjnych."
     }
   ],
   "tech": [
     {
-      "title": "The Verge’s favorite holiday gifts that cost $50 or less",
-      "link": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
-      "summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to shop for - caught between affordable accessories and big-ticket items - there's plenty of gold […]",
-      "published": "2026-12-07T21:27:55+00:00",
-      "title_pl": "Najlepsze świąteczne prezenty w cenie do 50 dolarów",
-      "summary_pl": "Zestawienie idealnych i niedrogich upominków dla bliskich, gdy dysponujesz budżetem do 50 dolarów."
+      "title": "Brand-new PS5 games can ship on disc in 2028",
+      "link": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+      "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for their disc orders, though […]",
+      "published": "2026-12-08T20:34:50+00:00",
+      "title_pl": "Koniec płyty z grami na PS5 od stycznia 2028 roku",
+      "summary_pl": "Sony wyznaczyło wydawcom ostateczny termin na zamawianie płytek z nowymi grami na 1 grudnia 2027 roku. Od stycznia 2028 roku firma wstrzymuje produkcję płyt z nowymi tytułami na PlayStation."
     },
     {
-      "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
-      "link": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
-      "summary": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep schedule or adjusting any settings. This feature is rolling out as […]",
-      "published": "2026-12-07T21:06:34+00:00",
-      "title_pl": "Fitbit Edge automatycznie wyłącza ekran podczas snu",
-      "summary_pl": "Opaska wykrywa sen, wyłączając wyświetlacz, powiadomienia oraz funkcję wybudzania poprzez podniesienie nadgarstka."
+      "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+      "link": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+      "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring […]",
+      "published": "2026-12-08T20:31:25+00:00",
+      "title_pl": "Mophie przedstawia nową obudowę z baterią Juice Pack Extreme dla iPhone'a",
+      "summary_pl": "Nowa wersja obudowy Juice Pack Extreme została wyposażona w większą baterię, wbudowaną podstawkę, lepszą ochronę obiektywów oraz pierścień magnetyczny. Oferuje znacznie więcej funkcji niż poprzednie modele firmy Mophie."
     },
     {
-      "title": "Amazon’s Echo Time is back down to its Black Friday price",
-      "link": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-      "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once again down to its […]",
-      "published": "2026-12-07T20:22:14+00:00",
-      "title_pl": "Amazon obniża cenę głośnika Echo Time do poziomu z Black Friday",
-      "summary_pl": "Amazon przywrócił promocje na inteligentne głośniki i ekrany, przeceniając wybrane urządzenia Alexa nawet o 59 procent."
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "published": "2026-12-08T19:44:47+00:00",
+      "title_pl": "Wiceprezes Microsoftu ostrzega przed niezrozumiałym językiem sztucznej inteligencji",
+      "summary_pl": "Przedstawiciel Microsoftu zauważył, że modele AI rozmawiają w sposób niezrozumiały dla ludzi. Zasugerował przeprowadzanie testów przed premierą lub zatrzymywanie zbyt niebezpiecznych modeli."
     },
     {
-      "title": "Kindle books are getting author commentaries",
-      "link": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
-      "summary": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover, The Silent Patient by Alex Michaelides, The Alchemist by Paulo Coelho, and The Seven Husbands of Evelyn Hugo […]",
-      "published": "2026-12-07T19:58:19+00:00",
-      "title_pl": "Książki w czytnikach Kindle zyskują komentarze autorów",
-      "summary_pl": "Nowa funkcja Author Notes w urządzeniach Kindle wyświetla komentarze autorów, takie jak ulubione cytaty czy inspiracje do scen."
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
+      "published": "2026-12-08T19:40:46+00:00",
+      "title_pl": "Departament Sprawiedliwości USA łączy Megaspeed z przemytem chipów Nvidia",
+      "summary_pl": "Amerykańskie władze zarzucają chińskiemu menedżerowi działanie na rzecz firmy Megaspeed w celu nielegalnego przekierowania chipów AI Nvidii do Chin. Zaktualizowany akt oskarżenia dotyczy również innych osób, w tym współzałożyciela Super Micro."
     },
     {
-      "title": "The PlayStation 5 is back in stock",
-      "link": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
-      "summary": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock at Sony's PS Direct site for $599.99, its current MSRP, but it's currently out of stock. […]",
-      "published": "2026-12-07T19:04:46+00:00",
-      "title_pl": "Konsola PlayStation 5 ponownie dostępna w sprzedaży",
-      "summary_pl": "Wydanie gry GTA VI zmniejszyło dostępność konsol, jednak wersja cyfrowa powróciła do oficjalnego sklepu Sony w standardowej cenie."
+      "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+      "link": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+      "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and Legacy of the Bloodmoon expansions, according to developer […]",
+      "published": "2026-12-08T19:23:46+00:00",
+      "title_pl": "Gra Vampire Survivors trafia do oferty gier na TV od Netflixa",
+      "summary_pl": "Netflix dodaje Vampire Survivors do swojej oferty gier chmurowych dostępnych na telewizorach. Wersja ta zawiera trzy dodatki, a sterowanie odbywa się za pomocą telefonu."
     },
     {
-      "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
-      "link": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
-      "summary": "Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV. But it also has one little-known product that kinda sorta works the opposite way: the Analogue DAC. The company's rereleasing it on December 9th for $90, […]",
-      "published": "2026-12-07T18:27:31+00:00",
-      "title_pl": "Przejściówka Analogue DAC pozwala podłączyć Game Boya do telewizora CRT",
-      "summary_pl": "Firma Analogue ponownie wprowadza na rynek urządzenie DAC, które umożliwia wyświetlanie obrazu ze starych konsol na kineskopowych telewizorach."
+      "title": "A data center trade group set new standards for companies",
+      "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now […]",
+      "published": "2026-12-08T18:46:52+00:00",
+      "title_pl": "Nowe standardy branżowe dla centrów danych w USA",
+      "summary_pl": "Organizacja Data Center Coalition opublikowała sześć standardów, których będą musieli przestrzegać jej członkowie. Jest to odpowiedź branży na niezadowolenie lokalnych społeczności w Stanach Zjednoczonych."
     },
     {
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
-      "published": "2026-12-07T18:26:12+00:00",
-      "title_pl": "Nvidia, Microsoft i OpenAI łączą siły, aby połączyć agenty AI",
-      "summary_pl": "Firmy zobowiązały się do przyjęcia standardów pozwalających na udostępnianie umiejętności i instrukcji pomiędzy różnymi systemami sztucznej inteligencji."
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]",
+      "published": "2026-12-08T18:21:20+00:00",
+      "title_pl": "Prezes Microsoftu ostrzega, że ludzkość straciła kontrolę nad sztuczną inteligencją",
+      "summary_pl": "Brad Smith z Microsoftu oświadczył, że ludzkość straciła kontrolę nad stworzoną przez siebie sztuczną inteligencją. Jego zdaniem konieczne są szybkie działania prawne w tej sprawie."
     }
   ],
   "kosmos": [
     {
-      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-      "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The […]",
-      "published": "2026-12-07T20:37:09+00:00",
-      "title_pl": "NASA publikuje pierwsze zdjęcia z teleskopu Nancy Grace Roman",
-      "summary_pl": "Siedem nowych widoków ukazuje moc szybkiego przeglądu wszechświata w wysokiej rozdzielczości oraz możliwości nowej technologii."
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
+      "published": "2026-12-08T18:04:11+00:00",
+      "title_pl": "Łazik Perseverance sfotografował warstwowe zbocza Śpiewającego Kanionu na Marsie",
+      "summary_pl": "Marsjański łazik Perseverance wykonał mozaikę zdjęć przedstawiającą zbocza obszaru nazwanego Śpiewającym Kanionem. Na fotografii widać jasne skały, głazy oraz ślady kół samego pojazdu."
     },
     {
-      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-      "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-      "published": "2026-12-07T20:36:30+00:00",
-      "title_pl": "Zdjęcie mgławicy Oriona z teleskopu NASA przedstawia narodziny gwiazd",
-      "summary_pl": "Obserwatorium rozszerza zakres szczegółowych obserwacji mgławicy, ujawniając kosmiczny ekosystem fabryki gwiazd."
+      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
+      "published": "2026-12-08T18:00:51+00:00",
+      "title_pl": "Sonda IMAP odkryła nowe struktury na skraju Układu Słonecznego",
+      "summary_pl": "Pierwsze pół roku misji IMAP dostarczyło nowych danych na temat kształtu i struktur heliosfery. Ta ochronna bańka stworzona przez Słońce chroni nasz układ przed kosmicznym promieniowaniem."
     },
     {
-      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-      "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
-      "published": "2026-12-07T20:36:13+00:00",
-      "title_pl": "Teleskop NASA ujawnia serce Drogi Mlecznej i potężną czarną dziurę",
-      "summary_pl": "Nowy obraz ukazuje duży fragment pasma naszej galaktyki spiralnej oraz zapowiada przyszłe badania kosmiczne."
+      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]",
+      "published": "2026-12-08T17:50:34+00:00",
+      "title_pl": "Łazik Perseverance uwiecznił usiany głazami obszar Idubi na Marsie",
+      "summary_pl": "Łazik Perseverance wykonał mozaikę 88 zdjęć przedstawiającą skalisty rejon nazwany Idubi. Wygenerowany obraz w poprawionych kolorach pozwala lepiej dostrzec kontrasty marsjańskiego krajobrazu."
     },
     {
-      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
-      "summary": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
-      "published": "2026-12-07T20:34:40+00:00",
-      "title_pl": "Teleskop NASA pokazuje kosmiczne konfetti w odległej gromadzie galaktyk",
-      "summary_pl": "Za pomocą jednego zdjęcia teleskop zarejestrował nowy, bogaty widok gromady galaktyk Abell 3128 oddalonej o ponad 800 milionów lat świetlnych."
+      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+      "link": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+      "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long […]",
+      "published": "2026-12-08T17:49:50+00:00",
+      "title_pl": "Bliskie ujęcie skały Mafotini zrobione przez łazik Perseverance",
+      "summary_pl": "Łazik Perseverance wykonał szczegółowe zdjęcie z bliska skały o nazwie Mafotini. Fotografia została zrobiona za pomocą kamery WATSON umieszczonej na ramieniu pojazdu."
     },
     {
-      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
-      "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
-      "published": "2026-12-07T20:32:40+00:00",
-      "title_pl": "Teleskop NASA uchwycił galaktykę w stanie dynamicznych zmian",
-      "summary_pl": "Na obrzeżach gromady Fornax nowa galaktyka wykazuje oznaki burzliwej przeprowadzki w kosmicznym sąsiedztwie."
+      "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
+      "link": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
+      "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s […]",
+      "published": "2026-12-08T17:49:08+00:00",
+      "title_pl": "Łazik Perseverance wykonał zbliżenie zeszlifowanego fragmentu skały Pumbe",
+      "summary_pl": "Kamera WATSON zamontowana na ramieniu łazika Perseverance sfotografowała z bliska miejsce szlifowania skały nazwanej Pumbe. Zdjęcie zostało wykonane podczas 2011. dnia misji na Marsie."
     },
     {
-      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
-      "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
-      "published": "2026-12-07T20:31:28+00:00",
-      "title_pl": "Teleskop NASA skutecznie maskuje blask pobliskiej gwiazdy Beta Carinae",
-      "summary_pl": "Astronomi wykorzystali instrument koronagrafu, aby usunąć prawie całe światło pochodzące z pobliskiej gwiazdy Beta Carinae."
+      "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+      "link": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
+      "summary": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the compact gold-colored unit is one of two Electra-Lite radios […]",
+      "published": "2026-12-08T17:48:26+00:00",
+      "title_pl": "Technicy przygotowują nadajnik radiowy dla łazika Perseverance",
+      "summary_pl": "Podczas przygotowań do misji technicy wyczyścili i sprawdzili kompaktowy nadajnik radiowy Electra-Lite. To małe, złote urządzenie o wadze około 3 kg stanowi element systemu łączności łazika Perseverance."
     },
     {
-      "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
-      "summary": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",
-      "published": "2026-12-07T20:31:11+00:00",
-      "title_pl": "Teleskop NASA uwiecznił migające gwiazdy w Wielkim Obłoku Magellana",
-      "summary_pl": "Wielki Obłok Magellana został sfotografowany w celu kalibracji teleskopu, ujawniając gęsty pas gwiazd."
+      "title": "Perseverance Captures a Record-Breaking Drive",
+      "link": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
+      "summary": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the record of 28.06 miles (45.16 kilometers) set by NASA’s Opportunity rover, which explored Mars from […]",
+      "published": "2026-12-08T17:47:41+00:00",
+      "title_pl": "Łazik Perseverance pobił rekord odległości przejechanej na innej planecie",
+      "summary_pl": "Łazik Perseverance sfilmował krajobraz, w którym pobił rekord najdłuższego dystansu pokonanego poza Ziemią. Pojazd przejechał ponad 45 kilometrów na Marsie, poprawiając osiągnięcie łazika Opportunity."
     }
   ]
 }
