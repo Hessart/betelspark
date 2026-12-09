@@ -1,177 +1,177 @@
 {
-  "updated": "2026-12-08T20:40:39.660855+00:00",
+  "updated": "2026-12-09T23:35:48.076431+00:00",
   "ai": [
     {
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-      "published": "2026-12-08T20:32:13+00:00",
-      "title_pl": "Start-up Concept pozyskał 18 milionów dolarów na rozwój agentów AI",
-      "summary_pl": "Firma Concept zdobyła finansowanie, aby nauczyć sztuczną inteligencję lepszego rozumienia roli i celów w biznesie. Ma to pomóc agentom AI stać się bardziej użytecznymi pracownikami."
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "published": "2026-12-09T22:26:39+00:00",
+      "title_pl": "Były szef z X zakłada nowy startup Foil",
+      "summary_pl": "Nowy startup ma pomagać firmom w odróżnianiu dobrych botów od złych. Jest to odpowiedź na rosnącą obecność cyfrowych agentów w codziennym życiu."
     },
     {
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-      "published": "2026-12-08T20:08:46+00:00",
-      "title_pl": "Ciekawostka: Nvidia zajęła miejsce firmy Enron w indeksie S&P 500",
-      "summary_pl": "Istnieje ciekawy punkt wspólny między Nvidią a firmą Enron, które bywają ze sobą porównywane w kontekście skandali. Nvidia zajęła bowiem miejsce Enronu w indeksie giełdowym S&P 500."
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "published": "2026-12-09T22:19:32+00:00",
+      "title_pl": "Startup Valkai wyceniony na półtora miliarda dolarów",
+      "summary_pl": "Dwuletni startup Valkai, zajmujący się odkrywaniem leków za pomocą sztucznej inteligencji, pozyskał nowe finanse. Dzięki tej rundzie inwestycyjnej wycena firmy wzrosła do 1,5 miliarda dolarów."
     },
     {
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-      "published": "2026-12-08T19:45:07+00:00",
-      "title_pl": "Anthropic blokuje używanie AI Claude do złamania szyfrowania",
-      "summary_pl": "Firma Anthropic wprowadziła ograniczenia dla użytkowników modelu Claude. Nowe zabezpieczenia mają uniemożliwić szukanie sposobów na złamanie popularnych algorytmów szyfrujących."
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "published": "2026-12-09T21:48:56+00:00",
+      "title_pl": "Nvidia obniża pensję swojego szefa do jednego dolara",
+      "summary_pl": "Firma Nvidia ogłosiła, że wynagrodzenie jej szefa Jensena Huanga zostanie zmniejszone do jednego dolara. Wynagrodzenie w tej wysokości pozostanie do końca roku podatkowego."
     },
     {
-      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-      "published": "2026-12-08T18:04:02+00:00",
-      "title_pl": "Nowa aplikacja Quiver porządkuje wiadomości za pomocą sztucznej inteligencji",
-      "summary_pl": "Quiver wprowadził aplikację łączącą artykuły, podcasty, filmy i wpisy z mediów społecznościowych w jednym miejscu. Wbudowana w urządzenie sztuczna inteligencja pomaga filtrować te treści według tematów."
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "published": "2026-12-09T21:17:22+00:00",
+      "title_pl": "Nowe laboratorium zbada działanie sztucznej inteligencji w robotach",
+      "summary_pl": "Firma World Mechanics pozyskała 30 milionów dolarów na rozwój swoich badań. Zespół chce lepiej zrozumieć, jak generatywna sztuczna inteligencja postrzega świat fizyczny."
     },
     {
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-      "published": "2026-12-08T18:00:00+00:00",
-      "title_pl": "Canva wprowadza asystentkę AI Cora po zwolnieniach i spowolnieniu wzrostu",
-      "summary_pl": "Canva chce przyciągnąć nowych użytkowników za pomocą nowego asystenta o nazwie Cora. Dzieje się to w okresie spowolnienia wzrostu firmy oraz po przeprowadzonych zwolnieniach."
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+      "published": "2026-12-09T20:53:13+00:00",
+      "title_pl": "Projekt ustawy wstrzymującej budowę nowych centrów danych w USA",
+      "summary_pl": "Senator Hawley złożył projekt ustawy wprowadzającej moratorium na centra danych. Pokazuje to rosnącą niechęć wyborców do tego typu obiektów."
     },
     {
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-      "published": "2026-12-08T17:00:38+00:00",
-      "title_pl": "USA oskarżają trzech mężczyzn o nielegalną sprzedaż procesorów Nvidia",
-      "summary_pl": "Trzech mężczyzn zostało oskarżonych w USA o złamanie przepisów eksportowych i przemyt procesorów graficznych Nvidia do firmy Megaspeed. Zarzuca się im również spisek w celu oszustwa."
+      "title": "AI’s Jevons paradox may be losing steam",
+      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+      "published": "2026-12-09T20:04:30+00:00",
+      "title_pl": "Teoria uzasadniająca ogromne wydatki na sztuczną inteligencję traci poparcie",
+      "summary_pl": "Nowe badania wskazują na słabnące uzasadnienie dla wielkich inwestycji w infrastrukturę sztucznej inteligencji. Dotychczasowy paradoks Jevonsa zaczął wykazywać pierwsze pęknięcia."
     },
     {
-      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-      "published": "2026-12-08T17:00:00+00:00",
-      "title_pl": "Google przedstawia Nano Banana 3 do zaawansowanej edycji zdjęć",
-      "summary_pl": "Nowy model Google lepiej odróżnia obiekty na zdjęciach i potrafi dzielić obrazy na warstwy. Umożliwia również wprowadzanie wieloetapowych poprawek edycyjnych."
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "summary": "Anthropic is also releasing a curated page of public artifacts.",
+      "published": "2026-12-09T19:00:00+00:00",
+      "title_pl": "Nowa strona w Claude ułatwi przeglądanie prac współpracowników",
+      "summary_pl": "Anthropic wprowadza nową stronę, która umożliwi odnajdywanie obiektów stworzonych przez współpracowników. Zapowiedział też udostępnienie wyselekcjonowanej strony z publicznymi materiałami."
     }
   ],
   "tech": [
     {
-      "title": "Brand-new PS5 games can ship on disc in 2028",
-      "link": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
-      "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for their disc orders, though […]",
-      "published": "2026-12-08T20:34:50+00:00",
-      "title_pl": "Koniec płyty z grami na PS5 od stycznia 2028 roku",
-      "summary_pl": "Sony wyznaczyło wydawcom ostateczny termin na zamawianie płytek z nowymi grami na 1 grudnia 2027 roku. Od stycznia 2028 roku firma wstrzymuje produkcję płyt z nowymi tytułami na PlayStation."
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
+      "published": "2026-12-09T23:19:04+00:00",
+      "title_pl": "Nowe zabezpieczenia w ChatGPT chronią przed treściami pełnymi przemocy",
+      "summary_pl": "OpenAI wprowadza w ChatGPT mechanizmy reagujące na rozmowy zdradzające zainteresowanie przemocą. System oferuje automatyczne ostrzeżenia, możliwość zakończenia czatu oraz zawieszenie konta użytkownika."
     },
     {
-      "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
-      "link": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
-      "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring […]",
-      "published": "2026-12-08T20:31:25+00:00",
-      "title_pl": "Mophie przedstawia nową obudowę z baterią Juice Pack Extreme dla iPhone'a",
-      "summary_pl": "Nowa wersja obudowy Juice Pack Extreme została wyposażona w większą baterię, wbudowaną podstawkę, lepszą ochronę obiektywów oraz pierścień magnetyczny. Oferuje znacznie więcej funkcji niż poprzednie modele firmy Mophie."
+      "title": "Dune: Part Three ends the trilogy in breathtaking form",
+      "link": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+      "summary": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part One and Part Two made Paul Atreides' universe feel like prime examples of what is captivating about classic cinema. Dune: Part Three is […]",
+      "published": "2026-12-09T22:00:00+00:00",
+      "title_pl": "Trzecia część Diuny zamyka filmową trylogię w zachwycającym stylu",
+      "summary_pl": "Reżyser Denis Villeneuve ponownie przeniósł widzów do fantastycznego świata wymyślonego przez Franka Herberta. Trzecia część kończy trylogię w zachwycający sposób."
     },
     {
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-      "published": "2026-12-08T19:44:47+00:00",
-      "title_pl": "Wiceprezes Microsoftu ostrzega przed niezrozumiałym językiem sztucznej inteligencji",
-      "summary_pl": "Przedstawiciel Microsoftu zauważył, że modele AI rozmawiają w sposób niezrozumiały dla ludzi. Zasugerował przeprowadzanie testów przed premierą lub zatrzymywanie zbyt niebezpiecznych modeli."
+      "title": "Just how shady is Trump’s Nvidia stock?",
+      "link": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+      "summary": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pushed the board into bringing Huang back, the move fit a […]",
+      "published": "2026-12-09T21:00:00+00:00",
+      "title_pl": "Powrót szefa Nvidii i jego wpływ na majątek Donalda Trumpa",
+      "summary_pl": "Powrót Jensena Huanga na stanowisko szefa Nvidii doprowadził do wzrostów na giełdzie. Decyzja ta zapobiegła olbrzymim stratom finansowym w portfelu inwestycyjnym Donalda Trumpa."
     },
     {
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
-      "published": "2026-12-08T19:40:46+00:00",
-      "title_pl": "Departament Sprawiedliwości USA łączy Megaspeed z przemytem chipów Nvidia",
-      "summary_pl": "Amerykańskie władze zarzucają chińskiemu menedżerowi działanie na rzecz firmy Megaspeed w celu nielegalnego przekierowania chipów AI Nvidii do Chin. Zaktualizowany akt oskarżenia dotyczy również innych osób, w tym współzałożyciela Super Micro."
+      "title": "The Verge’s 2026 gift guide for dads",
+      "link": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+      "summary": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find something special that he'll approve of, and we're here to guide you. We've curated this […]",
+      "published": "2026-12-09T20:30:00+00:00",
+      "title_pl": "Poradnik zakupowy z wyjątkowymi pomysłami na prezenty dla ojców",
+      "summary_pl": "Serwis The Verge przygotował zestawienie wyjątkowych pomysłów na prezenty dla ojców. Podpowiedzi mają pomóc w znalezieniu czegoś wartościowego zamiast tradycyjnego krawata czy zestawu do golenia."
     },
     {
-      "title": "Vampire Survivors is joining Netflix’s TV games lineup",
-      "link": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
-      "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and Legacy of the Bloodmoon expansions, according to developer […]",
-      "published": "2026-12-08T19:23:46+00:00",
-      "title_pl": "Gra Vampire Survivors trafia do oferty gier na TV od Netflixa",
-      "summary_pl": "Netflix dodaje Vampire Survivors do swojej oferty gier chmurowych dostępnych na telewizorach. Wersja ta zawiera trzy dodatki, a sterowanie odbywa się za pomocą telefonu."
+      "title": "Here are the shipping deadlines to send your holiday gifts on time",
+      "link": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
+      "summary": "Let’s face it, the same thing happens year after year. Things get busy with work, school, and life in general until you’re suddenly up against the clock, racing your gifts to your local post office, FedEx store, or UPS location. We’ve all been there, and we’d like to help as you plan your next move […]",
+      "published": "2026-12-09T20:00:00+00:00",
+      "title_pl": "Terminy wysyłki prezentów świątecznych, o których warto pamiętać",
+      "summary_pl": "Aby prezenty świąteczne dotarły na czas, warto zaplanować ich nadanie z wyprzedzeniem. Zestawienie terminów wysyłek pomoże uniknąć spóźnień przed nadchodzącymi świętami."
     },
     {
-      "title": "A data center trade group set new standards for companies",
-      "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
-      "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now […]",
-      "published": "2026-12-08T18:46:52+00:00",
-      "title_pl": "Nowe standardy branżowe dla centrów danych w USA",
-      "summary_pl": "Organizacja Data Center Coalition opublikowała sześć standardów, których będą musieli przestrzegać jej członkowie. Jest to odpowiedź branży na niezadowolenie lokalnych społeczności w Stanach Zjednoczonych."
+      "title": "YouTube now shows different thumbnails to different people",
+      "link": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+      "summary": "The YouTube thumbnail you see might now be different than what the platform shows to somebody else thanks to dynamic thumbnails, which are rolling out now. Creators can upload up to three thumbnails for one video and \"YouTube will show the version that resonates best with different audiences,\" according to YouTube CEO Neal Mohan. \"Someone […]",
+      "published": "2026-12-09T19:47:51+00:00",
+      "title_pl": "YouTube wprowadza dynamiczne miniaturki dopasowane do różnych odbiorców",
+      "summary_pl": "Serwis YouTube umożliwia twórcom dodanie do trzech miniaturek dla jednego filmu. Platforma automatycznie wyświetli użytkownikom wersję, która najbardziej ich zainteresuje."
     },
     {
-      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]",
-      "published": "2026-12-08T18:21:20+00:00",
-      "title_pl": "Prezes Microsoftu ostrzega, że ludzkość straciła kontrolę nad sztuczną inteligencją",
-      "summary_pl": "Brad Smith z Microsoftu oświadczył, że ludzkość straciła kontrolę nad stworzoną przez siebie sztuczną inteligencją. Jego zdaniem konieczne są szybkie działania prawne w tej sprawie."
+      "title": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
+      "link": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
+      "summary": "If you’re traveling for the holidays and want to pack light, Anker’s 140W four-port charger can save you from having to lug around multiple power adapters. And right now, you can pick it up at Amazon and directly from Anker (with code WS24GCIUE2) in one of two colors for $59.99 ($30 off) , which matches […]",
+      "published": "2026-12-09T19:30:00+00:00",
+      "title_pl": "Mocna ładowarka marki Anker dostępna w obniżonej cenie",
+      "summary_pl": "Czteroportowa ładowarka o mocy 140 W pozwala na jednoczesne zasilanie czterech urządzeń. Produkt przeceniono na około 60 dolarów, co ułatwi pakowanie się na wyjazdy."
     }
   ],
   "kosmos": [
     {
-      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
-      "published": "2026-12-08T18:04:11+00:00",
-      "title_pl": "Łazik Perseverance sfotografował warstwowe zbocza Śpiewającego Kanionu na Marsie",
-      "summary_pl": "Marsjański łazik Perseverance wykonał mozaikę zdjęć przedstawiającą zbocza obszaru nazwanego Śpiewającym Kanionem. Na fotografii widać jasne skały, głazy oraz ślady kół samego pojazdu."
+      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+      "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+      "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
+      "published": "2026-12-09T21:58:09+00:00",
+      "title_pl": "NASA wybiera firmę do wsparcia transportu na bazę księżycową",
+      "summary_pl": "Agencja NASA nawiązała współpracę z firmą a.i. solutions Inc. w celu obsługi transportu do bazy na Księżycu. Partner zapewni wsparcie inżynieryjne przy dostarczaniu sprzętu i zaopatrzenia."
     },
     {
-      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-      "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-      "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
-      "published": "2026-12-08T18:00:51+00:00",
-      "title_pl": "Sonda IMAP odkryła nowe struktury na skraju Układu Słonecznego",
-      "summary_pl": "Pierwsze pół roku misji IMAP dostarczyło nowych danych na temat kształtu i struktur heliosfery. Ta ochronna bańka stworzona przez Słońce chroni nasz układ przed kosmicznym promieniowaniem."
+      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+      "link": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+      "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+      "published": "2026-12-09T20:41:16+00:00",
+      "title_pl": "NASA udoskonala systemy do długoterminowego prognozowania pogody",
+      "summary_pl": "Zmodernizowany system NASA wykorzystuje dane satelitarne oraz nowoczesne modele atmosferyczno-oceaniczne. Rozwiązanie to ma pomóc w dokładniejszym przewidywaniu pogody na tygodnie i miesiące naprzód."
     },
     {
-      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
-      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
-      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]",
-      "published": "2026-12-08T17:50:34+00:00",
-      "title_pl": "Łazik Perseverance uwiecznił usiany głazami obszar Idubi na Marsie",
-      "summary_pl": "Łazik Perseverance wykonał mozaikę 88 zdjęć przedstawiającą skalisty rejon nazwany Idubi. Wygenerowany obraz w poprawionych kolorach pozwala lepiej dostrzec kontrasty marsjańskiego krajobrazu."
+      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+      "summary": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core […]",
+      "published": "2026-12-09T19:47:42+00:00",
+      "title_pl": "NASA zaprasza media na testy rakiety przed misją Artemis III",
+      "summary_pl": "Rozpoczęła się akredytacja dla mediów na test tankowania elementów rakiety przed misją Artemis III. Wydarzenie odbędzie się w Centrum Kosmicznym im. Kennedy’ego na Florydzie."
     },
     {
-      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
-      "link": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
-      "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long […]",
-      "published": "2026-12-08T17:49:50+00:00",
-      "title_pl": "Bliskie ujęcie skały Mafotini zrobione przez łazik Perseverance",
-      "summary_pl": "Łazik Perseverance wykonał szczegółowe zdjęcie z bliska skały o nazwie Mafotini. Fotografia została zrobiona za pomocą kamery WATSON umieszczonej na ramieniu pojazdu."
+      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+      "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+      "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]",
+      "published": "2026-12-09T19:46:11+00:00",
+      "title_pl": "Teleskop NASA potwierdza odkrycie wyjątkowej pary czarnych dziur",
+      "summary_pl": "Astronomowie odkryli parę supermasywnych czarnych dziur krążących wyjątkowo blisko siebie. Obiekty te są oddalone od siebie o zaledwie 570 lat świetlnych."
     },
     {
-      "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
-      "link": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
-      "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s […]",
-      "published": "2026-12-08T17:49:08+00:00",
-      "title_pl": "Łazik Perseverance wykonał zbliżenie zeszlifowanego fragmentu skały Pumbe",
-      "summary_pl": "Kamera WATSON zamontowana na ramieniu łazika Perseverance sfotografowała z bliska miejsce szlifowania skały nazwanej Pumbe. Zdjęcie zostało wykonane podczas 2011. dnia misji na Marsie."
+      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+      "link": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+      "summary": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight. The institute is the first building at Exploration Park, a 240-acre development outside Johnson’s gates designed […]",
+      "published": "2026-12-09T19:26:45+00:00",
+      "title_pl": "Nowy instytut kosmiczny otwarty w pobliżu centrum NASA",
+      "summary_pl": "Uniwersytet Texas A&M otworzył instytut kosmiczny obok Centrum Kosmicznego im. Johnsona w Houston. Placówka ma łączyć naukę, rząd i przemysł w celu rozwoju lotów załogowych."
     },
     {
-      "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
-      "link": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
-      "summary": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the compact gold-colored unit is one of two Electra-Lite radios […]",
-      "published": "2026-12-08T17:48:26+00:00",
-      "title_pl": "Technicy przygotowują nadajnik radiowy dla łazika Perseverance",
-      "summary_pl": "Podczas przygotowań do misji technicy wyczyścili i sprawdzili kompaktowy nadajnik radiowy Electra-Lite. To małe, złote urządzenie o wadze około 3 kg stanowi element systemu łączności łazika Perseverance."
+      "title": "A Colorful View from the International Space Station",
+      "link": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+      "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed […]",
+      "published": "2026-12-09T18:50:48+00:00",
+      "title_pl": "Kolorowe zdjęcie Ziemi wykonane z Międzynarodowej Stacji Kosmicznej",
+      "summary_pl": "Astronauci zrobili fotografię o długim czasie naświetlania przedstawiającą światła miast i łodzi w Azji Południowo-Wschodniej. Obserwacje z kosmosu pomagają śledzić zmiany zachodzące na naszej planecie."
     },
     {
-      "title": "Perseverance Captures a Record-Breaking Drive",
-      "link": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
-      "summary": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the record of 28.06 miles (45.16 kilometers) set by NASA’s Opportunity rover, which explored Mars from […]",
-      "published": "2026-12-08T17:47:41+00:00",
-      "title_pl": "Łazik Perseverance pobił rekord odległości przejechanej na innej planecie",
-      "summary_pl": "Łazik Perseverance sfilmował krajobraz, w którym pobił rekord najdłuższego dystansu pokonanego poza Ziemią. Pojazd przejechał ponad 45 kilometrów na Marsie, poprawiając osiągnięcie łazika Opportunity."
+      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+      "link": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+      "summary": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget, […]",
+      "published": "2026-12-09T18:14:54+00:00",
+      "title_pl": "Misje NASA przynoszą duże korzyści dla amerykańskiej gospodarki",
+      "summary_pl": "Nowy raport wykazał, że działalność NASA wygenerowała ponad 73,7 miliarda dolarów przychodu i wsparła ponad 270 tysięcy miejsc pracy. Wyniki te osiągnięto przy nakładach mniejszych niż 0,5% budżetu federalnego."
     }
   ]
 }
