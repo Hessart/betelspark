@@ -1,177 +1,177 @@
 {
-  "updated": "2026-12-11T01:46:10.800237+00:00",
+  "updated": "2026-12-12T01:44:46.011902+00:00",
   "ai": [
     {
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "published": "2026-12-11T00:55:42+00:00",
-      "title_pl": "Akcje firmy Nvidia straciły niemal cały niedawny wzrost wartości",
-      "summary_pl": "W mniej niż trzy tygodnie od entuzjastycznego powitania prezesa Jensena Huanga, akcje Nvidii straciły prawie cały wypracowany w tym czasie zysk."
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "published": "2026-12-12T00:11:21+00:00",
+      "title_pl": "Nowy projekt współzałożyciela Zoox to zmiennokształtny robot dostawczy",
+      "summary_pl": "Firma Hyprlabs, współtworzona przez Tima Kentley-Klaya, zamierza wprowadzić model biznesowy całkowicie eliminujący opłaty za dostawę dla klientów."
     },
     {
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-      "published": "2026-12-10T21:20:03+00:00",
-      "title_pl": "Prezes firmy Nvidia po raz trzeci zeznawał w Kongresie",
-      "summary_pl": "Szef Nvidii, Jensen Huang, po raz trzeci w tym miesiącu złożył zeznania przed amerykańskim Kongresem."
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "published": "2026-12-11T20:57:05+00:00",
+      "title_pl": "SpaceX buduje wysoki mur wokół swojego centrum danych",
+      "summary_pl": "Centra danych Colossus należące do SpaceX stały się obiektem pozwów sądowych z powodu uciążliwego hałasu. Budowa wysokiego muru ma rozwiązać skargi okolicznych mieszkańców."
     },
     {
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "published": "2026-12-10T21:14:59+00:00",
-      "title_pl": "Inżynier Google odchodzi z firmy z powodu szybkiego rozwoju sztucznej inteligencji",
-      "summary_pl": "Jeff Klingner zrezygnował z pracy w Google po 14 latach. Jego decyzja wynika ze sprzeciwu wobec nieodpowiedzialnego tempa rozwoju AI oraz tworzenia broni opartej na tej technologii."
+      "title": "Why dim software factories are the way forward",
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
+      "published": "2026-12-11T18:23:07+00:00",
+      "title_pl": "Dlaczego wyciemnione fabryki oprogramowania to przyszłość",
+      "summary_pl": "W latach 80. samochody produkowano głównie z myślą o ilości, przez co z taśmy schodziły wadliwe egzemplarze. Podejście to zmieniła marka Lexus w 1992 roku, stawiając na precyzję i jakość wykonania."
     },
     {
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "published": "2026-12-10T18:49:39+00:00",
-      "title_pl": "Przeglądarka Chrome zyskała nowe funkcje automatyzacji dzięki sztucznej inteligencji Gemini",
-      "summary_pl": "Chrome potrafi teraz automatycznie stosować zapisane umiejętności AI. Użytkownicy mogą rozmawiać z Gemini, aby tworzyć nowe funkcje oraz dołączać pliki referencyjne do instrukcji."
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "published": "2026-12-11T16:10:27+00:00",
+      "title_pl": "Startup tworzący pompy ciepła pozyskał 320 milionów dolarów",
+      "summary_pl": "Firma Karman twierdzi, że jej nowoczesny system HPU jest w stanie odprowadzić 10 megawatów ciepła i zastąpić pięć tradycyjnych urządzeń chłodzących. Rozwiązanie to zużywa przy tym o 10 procent mniej energii."
     },
     {
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "published": "2026-12-10T16:39:55+00:00",
-      "title_pl": "Asystent AI od firmy Instinct trafia do Wiadomości Google",
-      "summary_pl": "Dzięki współpracy z Google użytkownicy mogą korzystać z asystenta AI bezpośrednio w aplikacji Wiadomości przez protokół RCS. Nie trzeba w tym celu pobierać żadnych dodatkowych aplikacji."
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "published": "2026-12-11T16:05:06+00:00",
+      "title_pl": "Problemy z nacjonalizacją sztucznej inteligencji w Stanach Zjednoczonych",
+      "summary_pl": "Władze USA rozważają miękką nacjonalizację branży sztucznej inteligencji. Przyznawanie poświadczeń bezpieczeństwa kluczowym badaczom mogą jednak skomplikować zagraniczne obywatelstwo, używki i niekonwencjonalny styl życia."
     },
     {
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-      "published": "2026-12-10T16:00:00+00:00",
-      "title_pl": "Platforma Muse integruje się z kolejnymi aplikacjami biznesowymi",
-      "summary_pl": "Narzędzie Muse rozszerza swoją funkcjonalność o integrację z nowymi usługami, takimi jak Adobe czy HubSpot. Dołącza do nich również wsparcie dla serwisów Airtable, Gusto, Hootsuite, Xero oraz Zendesk."
+      "title": "Jensen Huang had another bad day in Congress",
+      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "published": "2026-12-11T15:59:27+00:00",
+      "title_pl": "Jensen Huang miał kolejny trudny dzień w Kongresie",
+      "summary_pl": "Kongresmen Pat Fallon skrytykował zaistniałą sytuację w rozmowie z dziennikarzami, określając ją jako przestępstwo lub rażące zaniedbanie. Dodaj, że w całej sprawie nie ma nic pozytywnego."
     },
     {
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-      "published": "2026-12-10T15:20:13+00:00",
-      "title_pl": "Aplikacja pocztowa Sunflower wykorzystuje AI do porządkowania skrzynki odbiorczej",
-      "summary_pl": "Sunflower pozyskało 4,2 miliona dolarów na rozwój aplikacji e-mail wykorzystującej sztuczną inteligencję. Narzędzie spersonalizuje skrzynkę, zmniejszy bałagan i pomoże odpowiadać na wiadomości własnym głosem."
+      "title": "Four not-quite-breakthroughs that will shape 2027",
+      "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will…",
+      "published": "2026-12-11T10:00:00+00:00",
+      "title_pl": "Cztery technologie, które ukształtują rok 2027",
+      "summary_pl": "Redakcja serwisu co roku przygotowuje listę dziesięciu przełomowych technologii, które zasługują na szczególną uwagę czytelników. Zestawienie rozwiązań na rok 2027 pomoże ocenić nadchodzące innowacje."
     }
   ],
   "tech": [
     {
-      "title": "The next BioShock is a new shooter called Memento Mori",
-      "link": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
-      "summary": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento Mori doesn't have a release window, but the remake is set to launch in early 2028 on […]",
-      "published": "2026-12-11T01:29:29+00:00",
-      "title_pl": "Firma 2K zapowiada dwie nowe gry z serii BioShock",
-      "summary_pl": "Na imprezie The Game Awards ogłoszono nową strzelankę BioShock Memento Mori oraz odświeżoną wersję pierwszej części serii. Remake ma zadebiutować na początku 2028 roku, natomiast data premiery nowej gry nie jest jeszcze znana."
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+      "published": "2026-12-11T23:13:05+00:00",
+      "title_pl": "SynthID Detector od Google sprawdza metadane C2PA",
+      "summary_pl": "Narzędzie SynthID Detector potrafi teraz rozpoznawać dane C2PA, aby ułatwić identyfikację materiałów stworzonych lub edytowanych przez sztuczną inteligencję. Technologia ta dodaje znaki wodne, lecz obecnie korzysta z niej tylko kilka firm."
     },
     {
-      "title": "The Game Awards 2026: All the biggest news and trailers",
-      "link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
-      "summary": "The beginning of December is a time for holiday shopping, prepping for some well-earned time off, and a multihour show full of video game reveals. That’s right, it’s The Game Awards. Geoff Keighley’s annual extravaganza is ostensibly a place to celebrate the last year in games, which included heavy hitters like Control Resonant, The Legend […]",
-      "published": "2026-12-11T00:30:00+00:00",
-      "title_pl": "Rozpoczęła się kolejna edycja corocznej gali The Game Awards",
-      "summary_pl": "Na początku grudnia odbywa się wielogodzinne wydarzenie The Game Awards prowadzone przez Geoffa Keighleya. Podczas imprezy prezentowane są zapowiedzi nowych gier oraz podsumowania mijającego roku w branży."
+      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+      "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase […]",
+      "published": "2026-12-11T21:30:00+00:00",
+      "title_pl": "Najlepsze karty microSD Express dla konsoli Switch 2",
+      "summary_pl": "Konsola Switch 2 wykorzystuje do uruchamiania gier nowe karty microSD Express, które są ponad czterokrotnie szybsze od standardowych. Wyglądają one niemal identycznie jak zwykłe karty, z wyjątkiem małego oznaczenia EX na obudowie."
     },
     {
-      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-      "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-      "summary": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the mix, and I remember missing most of what Tom Hardy said behind Bane's mask in […]",
-      "published": "2026-12-10T22:01:48+00:00",
-      "title_pl": "Kontrowersje wokół decyzji reżyserskich Christophera Nolana w wydaniach filmowych",
-      "summary_pl": "Christopher Nolan po raz kolejny mierzy się z krytyką dotyczącą oprawy technicznej swoich filmów wydawanych na płytach. W przeszłości widzowie narzekali już między innymi na słabo słyszalne dialogi w kinowych wersjach jego dzieł."
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "published": "2026-12-11T21:21:37+00:00",
+      "title_pl": "Nowe wymagania dotyczące logowania do artykułów pomocy VMware",
+      "summary_pl": "Firma VMware wymaga teraz weryfikacji uprawnień podczas logowania do artykułów wsparcia technicznego. Według właściciela marki, firmy Broadcom, ma to na celu podniesienie poziomu bezpieczeństwa platformy."
     },
     {
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
-      "published": "2026-12-10T21:59:56+00:00",
-      "title_pl": "Urządzenie HomeView od Apple otrzymało dużą aktualizację z obsługą AI",
-      "summary_pl": "Nowa wersja oprogramowania HomeView 27.3 umożliwia użytkownikom inteligentnego wyświetlacza Apple rozmowę z zewnętrznymi chatbotami. Wśród obsługiwanych asystentów AI znalazły się między innymi ChatGPT, Gemini oraz Claude."
+      "title": "Matic is making a robot with arms",
+      "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robot is about the size of a […]",
+      "published": "2026-12-11T20:46:00+00:00",
+      "title_pl": "Firma Matic tworzy robota domowego z ramionami",
+      "summary_pl": "Producent autonomicznych odkurzaczy pracuje nad robotem domowym wyposażonym w ramiona. Zapowiedź wideo przedstawia niewielkie białe urządzenie z kamerą oraz dwoma dużymi oczami."
     },
     {
-      "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
-      "link": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-      "summary": "Editor’s note, December 10th: Both Sony and Amazon appear to have sold out of the PlayStation 5 Digital Edition, at least for the time being. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or the continued […]",
-      "published": "2026-12-10T21:57:50+00:00",
-      "title_pl": "Konsola PlayStation 5 wyprzedała się błyskawicznie po krótkim powrocie do sklepów",
-      "summary_pl": "Konsola PlayStation 5 Digital Edition po raz kolejny została wyprzedana w sklepach Sony i Amazon. Urządzenie pozostaje trudno dostępne w tym sezonie z powodu problemów z dostawami i wcześniejszych podwyżek cen."
+      "title": "The Verge’s 2026 holiday gift guide",
+      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
+      "published": "2026-12-11T20:00:00+00:00",
+      "title_pl": "Świąteczny poradnik prezentowy portalu The Verge na 2026 rok",
+      "summary_pl": "Wręczanie prezentów to sposób na okazanie uczuć i pokazanie, jak dobrze zna się drugą osobę. Poradnik przygotowany przez redakcję ma pomóc czytelnikom w znalezieniu odpowiednich inspiracji."
     },
     {
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
-      "published": "2026-12-10T21:28:16+00:00",
-      "title_pl": "Nvidia zachowa własność systemów AI, aby zapobiegać przemytowi chipów",
-      "summary_pl": "Prezes Nvidii zapowiedział wprowadzenie nowych zasad w celu przeciwdziałania przemytowi układów scalonych. Firma zachowa prawo własności do systemów komputerowych dostarczanych lokalnym dostawcom chmury."
+      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+      "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+      "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the […]",
+      "published": "2026-12-11T20:00:00+00:00",
+      "title_pl": "Resident Evil Requiem przeceniony o połowę",
+      "summary_pl": "Gra Resident Evil Requiem firmy Capcom została objęta dużą zniżką i można ją kupić za połowę dotychczasowej ceny. Promocja dotyczy wersji na konsolę PlayStation 5, Xbox Series X oraz Nintendo Switch 2."
     },
     {
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "published": "2026-12-10T21:02:53+00:00",
-      "title_pl": "Poważna luka w systemie Windows jest masowo wykorzystywana przez hakerów",
-      "summary_pl": "Tysiące organizacji padło ofiarą ataków wykorzystujących lukę NemesIIS w systemie Windows. Wiele z poszkodowanych firm może nawet nie wiedzieć o zaistniałym włamaniu."
+      "title": "Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy",
+      "link": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+      "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns about \"recurring operating losses\" and \"negative cash flows,\" and said it had formed a restructuring committee to look into solutions, including a sale. LiveWire […]",
+      "published": "2026-12-11T19:55:45+00:00",
+      "title_pl": "Producent elektrycznych motocykli LiveWire ogłasza upadłość",
+      "summary_pl": "Firma LiveWire produkująca elektryczne jednoślady złożyła wniosek o upadłość. Przedsiębiorstwo wydzielone z marki Harley-Davidson od dłuższego czasu borykało się ze stratami operacyjnymi i brakiem płynności finansowej."
     }
   ],
   "kosmos": [
     {
-      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-      "link": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
-      "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And all of them saw their passion and […]",
-      "published": "2026-12-10T22:55:00+00:00",
-      "title_pl": "Ponad tysiąc wolontariuszy NASA zostało współautorami prac naukowych",
-      "summary_pl": "Agencja NASA poinformowała, że ponad 1000 ochotników uczestniczących w jej projektach napisało recenzowane artykuły naukowe we współpracy z naukowcami. W przypadku trzydziestu publikacji wolontariusze byli głównymi autorami."
+      "title": "What comes next for the Space Development Agency",
+      "link": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
+      "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .",
+      "published": "2026-12-12T01:10:18+00:00",
+      "title_pl": "Przyszłość Agencji Rozwoju Przestrzeni Kosmicznej",
+      "summary_pl": "Przedstawiciel serwisu SpaceNews przeprowadził wywiad z dyrektorem Space Development Agency oraz reprezentantem U.S. Space Force. Rozmowa odbyła się podczas wydarzenia branżowego Spacepower w Orlando."
     },
     {
-      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-      "link": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-      "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will […]",
-      "published": "2026-12-10T16:30:00+00:00",
-      "title_pl": "Badania na stacji kosmicznej pomogą w budowie baz na Księżycu i Marsie",
-      "summary_pl": "Międzynarodowa Stacja Kosmiczna służy do testowania technologii potrzebnych do budowy schronień i naprawy sprzętu poza Ziemią. Wyniki tych badań pomogą przygotować infrastrukturę dla przyszłych misji na Księżyc i Marsa."
+      "title": "Historical Wind Tunnel Gallery",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
+      "published": "2026-12-11T19:22:28+00:00",
+      "title_pl": "Galeria historycznych tuneli aerodynamicznych NASA",
+      "summary_pl": "W ramach przewodnika po aeronautyce udostępniono galerię archiwalnych fotografii przedstawiających tunele aerodynamiczne. Opisane obiekty są wykorzystywane przez amerykańską agencję NASA."
     },
     {
-      "title": "Replica Spacesuit at Embassy of Italy",
-      "link": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-      "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s role in supporting NASA’s Moon Base […]",
-      "published": "2026-12-10T16:12:40+00:00",
-      "title_pl": "Włochy podpisały porozumienie z NASA w sprawie budowy bazy na Księżycu",
-      "summary_pl": "Podczas Włoskiego Dnia Kosmosu w Waszyngtonie podpisano formalne porozumienie dotyczące wsparcia NASA przez Włochy przy budowie modułu mieszkalnego. Wydarzeniu towarzyszyła prezentacja repliki kombinezonu kosmicznego."
+      "title": "Basic Object Motion",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
+      "published": "2026-12-11T17:05:34+00:00",
+      "title_pl": "Podstawy ruchu obiektów w aeronautyce",
+      "summary_pl": "Wszystkie obiekty w przestrzeni mogą poruszać się poprzez zmianę swojego położenia lub zmianę orientacji. Ruch ten opisywany jest w trzech wymiarach przestrzennych oraz jednym wymiarze czasowym."
     },
     {
-      "title": "Space Force targets budget and procurement rules in next phase of reforms",
-      "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
-      "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews .",
-      "published": "2026-12-10T15:36:06+00:00",
-      "title_pl": "Amerykańskie Siły Kosmiczne planują reformę budżetu i zasad zakupów",
-      "summary_pl": "Siły Kosmiczne dążą do uzyskania większej elastyczności finansowej od Kongresu. Prace obejmą również przekazanie uprawnień dotyczących wymagań technicznych na niższe szczeble."
+      "title": "Motion of Free Falling Object",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
+      "published": "2026-12-11T17:04:57+00:00",
+      "title_pl": "Ruch swobodnie spadającego obiektu",
+      "summary_pl": "Na ciało spadające w próżni działa wyłącznie siła ciężkości wynikająca z grawitacji. Ruch takiego obiektu nazywany jest spadkiem swobodnym i opisuje go drugie prawo dynamiki Newtona."
     },
     {
-      "title": "A new test for Space Force acquisition",
-      "link": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
-      "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNews .",
-      "published": "2026-12-10T15:03:03+00:00",
-      "title_pl": "Wywiad na temat wyzwań w zamawianiu sprzętu dla Sił Kosmicznych",
-      "summary_pl": "Przedstawiciel Sił Kosmicznych, Erich Hernandez-Baquero, omówił przeszkody w szybkim pozyskiwaniu nowych technologii. W rozmowie podczas konferencji Spacepower wskazał działania niezbędne do przyspieszenia tych procesów."
+      "title": "Free Fall without Air Resistance",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is 9.8 […]",
+      "published": "2026-12-11T17:04:40+00:00",
+      "title_pl": "Spadek swobodny bez oporu powietrza",
+      "summary_pl": "Obiekt spadający w próżni podlega jedynie sile grawitacji, która stanowi iloczyn jego masy oraz przyspieszenia ziemskiego. Przyjmuje się, że wartość tego przyspieszenia wynosi około 9,8 m/s²."
     },
     {
-      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-      "link": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
-      "summary": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029. The progress was highlighted during a technical review and working group meetings held Nov. 3-5 at NASA’s Langley Research Center […]",
-      "published": "2026-12-10T14:40:16+00:00",
-      "title_pl": "Projekt NASA przyspieszy produkcję nowoczesnych samolotów",
-      "summary_pl": "Zespoły pracujące nad projektem HiCAM uzgodniły projekty pokazowych skrzydeł i kadłubów samolotów, które zostaną zaprezentowane w latach 2028 i 2029. Inicjatywa NASA ma na celu znaczące przyspieszenie procesu produkcji samolotów."
+      "title": "Falling Object with Air Resistance",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational […]",
+      "published": "2026-12-11T17:04:24+00:00",
+      "title_pl": "Spadek obiektu w atmosferze z oporem powietrza",
+      "summary_pl": "Na ciało spadające w atmosferze działają dwie siły zewnętrzne. Jest to siła ciężkości wynikająca z grawitacji oraz siła aerodynamicznego oporu powietrza."
     },
     {
-      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-      "summary": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Toward the Galactic […]",
-      "published": "2026-12-10T05:05:00+00:00",
-      "title_pl": "Astrozdjęcie dnia ukazuje widok skierowany w stronę centrum Drogi Mlecznej",
-      "summary_pl": "Serwis Astronomy Picture of the Day zaprezentował kolejne zdjęcie kosmosu z opisem przygotowanym przez profesjonalnego astronoma. Najnowsza fotografia przedstawia widok w kierunku centrum naszej Galaktyki."
+      "title": "Aircraft Motion – Newton’s first law",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
+      "published": "2026-12-11T17:03:30+00:00",
+      "title_pl": "Pierwsze prawo dynamiki Newtona w ruchu samolotów",
+      "summary_pl": "Pierwsza zasada dynamiki mówi, że każdy obiekt pozostaje w spoczynku lub w ruchu jednostajnym prostoliniowym, dopóki siła zewnętrzna nie zmusi go do zmiany tego stanu. Zasady te zostały opublikowane przez Isaaca Newtona w 1686 roku."
     }
   ]
 }
