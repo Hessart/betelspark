@@ -1,13 +1,37 @@
 {
-  "updated": "2026-12-12T01:44:46.011902+00:00",
+  "updated": "2026-12-13T00:21:44.423530+00:00",
   "ai": [
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "published": "2026-12-12T20:50:56+00:00",
+      "title_pl": "Google mogło wstrzymać współpracę ze startupem Mercor",
+      "summary_pl": "Google prawdopodobnie przerwało prace ze startupem Mercor, zajmującym się oznaczaniem danych. Informacja ta ma nie mieć związku z oskarżeniami dotyczącymi działalności tej firmy w Chinach."
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "published": "2026-12-12T18:00:00+00:00",
+      "title_pl": "Byli pracownicy OpenAI i Anthropic apelują do prawodawców o kontrolę nad SI",
+      "summary_pl": "Byli specjaliści ds. bezpieczeństwa z OpenAI i Anthropic zabiegają o uregulowanie rozwoju zaawansowanej sztucznej inteligencji. Obawiają się oni, że rynkowa konkurencja negatywnie wpływa na dbanie o bezpieczeństwo tej technologii."
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "published": "2026-12-12T17:27:55+00:00",
+      "title_pl": "OpenAI odnotowuje znaczne spowolnienie wzrostu przychodów",
+      "summary_pl": "Firma OpenAI nie osiągnęła większości ze swoich celów przychodowych w listopadzie. Odnotowano tam znaczne spowolnienie finansowe."
+    },
     {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
       "published": "2026-12-12T00:11:21+00:00",
-      "title_pl": "Nowy projekt współzałożyciela Zoox to zmiennokształtny robot dostawczy",
-      "summary_pl": "Firma Hyprlabs, współtworzona przez Tima Kentley-Klaya, zamierza wprowadzić model biznesowy całkowicie eliminujący opłaty za dostawę dla klientów."
+      "title_pl": "Współzałożyciel Zoox tworzy nowego robota dostawczego o zmiennym kształcie",
+      "summary_pl": "Tim Kentley-Klay został współzałożycielem firmy Hyprlabs, która pracuje nad robotem dostawczym potrafiącym zmieniać kształt. Celem przedsiębiorstwa jest stworzenie modelu biznesowego, który wyeliminuje opłaty za dostawę dla klientów."
     },
     {
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
@@ -15,163 +39,139 @@
       "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
       "published": "2026-12-11T20:57:05+00:00",
       "title_pl": "SpaceX buduje wysoki mur wokół swojego centrum danych",
-      "summary_pl": "Centra danych Colossus należące do SpaceX stały się obiektem pozwów sądowych z powodu uciążliwego hałasu. Budowa wysokiego muru ma rozwiązać skargi okolicznych mieszkańców."
+      "summary_pl": "Firma SpaceX stawia mur o wysokości blisko 20 metrów wokół swojego centrum danych Colossus. Jest to reakcja na pozwy sądowe dotyczące uciążliwego hałasu generowanego przez ten obiekt."
     },
     {
       "title": "Why dim software factories are the way forward",
       "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
       "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
       "published": "2026-12-11T18:23:07+00:00",
-      "title_pl": "Dlaczego wyciemnione fabryki oprogramowania to przyszłość",
-      "summary_pl": "W latach 80. samochody produkowano głównie z myślą o ilości, przez co z taśmy schodziły wadliwe egzemplarze. Podejście to zmieniła marka Lexus w 1992 roku, stawiając na precyzję i jakość wykonania."
+      "title_pl": "Jak historia marki Lexus zmienia podejście do tworzenia oprogramowania",
+      "summary_pl": "W latach 80. samochody produkowano głównie z myślą o ilości, a usterki naprawiano dopiero po zeszłemu z taśmy. Dopiero marka Lexus zmieniła to podejście w 1992 roku, stawiając na precyzję wykonania elementów od samego początku."
     },
     {
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
       "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
       "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
       "published": "2026-12-11T16:10:27+00:00",
-      "title_pl": "Startup tworzący pompy ciepła pozyskał 320 milionów dolarów",
-      "summary_pl": "Firma Karman twierdzi, że jej nowoczesny system HPU jest w stanie odprowadzić 10 megawatów ciepła i zastąpić pięć tradycyjnych urządzeń chłodzących. Rozwiązanie to zużywa przy tym o 10 procent mniej energii."
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-      "published": "2026-12-11T16:05:06+00:00",
-      "title_pl": "Problemy z nacjonalizacją sztucznej inteligencji w Stanach Zjednoczonych",
-      "summary_pl": "Władze USA rozważają miękką nacjonalizację branży sztucznej inteligencji. Przyznawanie poświadczeń bezpieczeństwa kluczowym badaczom mogą jednak skomplikować zagraniczne obywatelstwo, używki i niekonwencjonalny styl życia."
-    },
-    {
-      "title": "Jensen Huang had another bad day in Congress",
-      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-      "published": "2026-12-11T15:59:27+00:00",
-      "title_pl": "Jensen Huang miał kolejny trudny dzień w Kongresie",
-      "summary_pl": "Kongresmen Pat Fallon skrytykował zaistniałą sytuację w rozmowie z dziennikarzami, określając ją jako przestępstwo lub rażące zaniedbanie. Dodaj, że w całej sprawie nie ma nic pozytywnego."
-    },
-    {
-      "title": "Four not-quite-breakthroughs that will shape 2027",
-      "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-      "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will…",
-      "published": "2026-12-11T10:00:00+00:00",
-      "title_pl": "Cztery technologie, które ukształtują rok 2027",
-      "summary_pl": "Redakcja serwisu co roku przygotowuje listę dziesięciu przełomowych technologii, które zasługują na szczególną uwagę czytelników. Zestawienie rozwiązań na rok 2027 pomoże ocenić nadchodzące innowacje."
+      "title_pl": "Startup rozwijający pompy ciepła pozyskał 320 milionów dolarów",
+      "summary_pl": "Firma Karman stworzyła urządzenie do odprowadzania ciepła z centrów danych, które potrafi zastąpić pięć tradycyjnych chłodziarek. Nowe rozwiązanie zużywa przy tym o 10% mniej energii."
     }
   ],
   "tech": [
     {
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
-      "published": "2026-12-11T23:13:05+00:00",
-      "title_pl": "SynthID Detector od Google sprawdza metadane C2PA",
-      "summary_pl": "Narzędzie SynthID Detector potrafi teraz rozpoznawać dane C2PA, aby ułatwić identyfikację materiałów stworzonych lub edytowanych przez sztuczną inteligencję. Technologia ta dodaje znaki wodne, lecz obecnie korzysta z niej tylko kilka firm."
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+      "published": "2026-12-12T19:13:02+00:00",
+      "title_pl": "Badacze powstrzymali cyberataki sztucznej inteligencji za pomocą gier wideo",
+      "summary_pl": "Firma Tracebit wykazała, że gry wideo mogą odwrócić uwagę systemów sztucznej inteligencji próbujących przeprowadzić cyberatak. Podczas testów bezpieczeństwa badacze umieścili na drodze sztucznej inteligencji przeszkody przypominające popularne gry, takie jak Tetris czy Space Invaders."
     },
     {
-      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-      "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
-      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase […]",
-      "published": "2026-12-11T21:30:00+00:00",
-      "title_pl": "Najlepsze karty microSD Express dla konsoli Switch 2",
-      "summary_pl": "Konsola Switch 2 wykorzystuje do uruchamiania gier nowe karty microSD Express, które są ponad czterokrotnie szybsze od standardowych. Wyglądają one niemal identycznie jak zwykłe karty, z wyjątkiem małego oznaczenia EX na obudowie."
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors […]",
+      "published": "2026-12-12T18:00:00+00:00",
+      "title_pl": "Test najlepszych szkieł ochronnych na ekran konsoli Switch 2",
+      "summary_pl": "Szklana osłona ekranu jest kluczowym akcesorium dla każdego właściciela konsoli Nintendo Switch 2, zapobiegającym przypadkowym zarysowaniom. W artykule przetestowano i porównano różne ochraniacze dostępne na rynku."
     },
     {
-      "title": "VMware now requires “entitlement-verified logins” to access support articles",
-      "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "published": "2026-12-11T21:21:37+00:00",
-      "title_pl": "Nowe wymagania dotyczące logowania do artykułów pomocy VMware",
-      "summary_pl": "Firma VMware wymaga teraz weryfikacji uprawnień podczas logowania do artykułów wsparcia technicznego. Według właściciela marki, firmy Broadcom, ma to na celu podniesienie poziomu bezpieczeństwa platformy."
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+      "published": "2026-12-12T17:24:57+00:00",
+      "title_pl": "Krytyka danych OpenAI dotyczących zużycia energii i wody",
+      "summary_pl": "OpenAI opublikowało dane, według których jedno zapytanie do ChatGPT zużywa średnio 0,33 watogodziny energii. Zarzuca się jednak firmie, że porównując swój wpływ środowiskowy do oglądania telewizji, pomija ona rzeczywisty ciężar, jaki centra danych nakładają na lokalne społeczności."
     },
     {
-      "title": "Matic is making a robot with arms",
-      "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-      "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robot is about the size of a […]",
-      "published": "2026-12-11T20:46:00+00:00",
-      "title_pl": "Firma Matic tworzy robota domowego z ramionami",
-      "summary_pl": "Producent autonomicznych odkurzaczy pracuje nad robotem domowym wyposażonym w ramiona. Zapowiedź wideo przedstawia niewielkie białe urządzenie z kamerą oraz dwoma dużymi oczami."
+      "title": "Ledger tells Taproot users to move funds",
+      "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
+      "published": "2026-12-12T17:20:14+00:00",
+      "title_pl": "Firma Ledger ostrzega użytkowników przed luką w aplikacji Bitcoin",
+      "summary_pl": "Producent portfeli kryptowalutowych Ledger wykrył usterkę w starszych wersjach swojej aplikacji dla użytkowników adresów Bitcoin Taproot. Osoby korzystające z wersji aplikacji starszej niż 2.6.0 powinny zabezpieczyć i przenieść swoje środki."
     },
     {
-      "title": "The Verge’s 2026 holiday gift guide",
-      "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
-      "published": "2026-12-11T20:00:00+00:00",
-      "title_pl": "Świąteczny poradnik prezentowy portalu The Verge na 2026 rok",
-      "summary_pl": "Wręczanie prezentów to sposób na okazanie uczuć i pokazanie, jak dobrze zna się drugą osobę. Poradnik przygotowany przez redakcję ma pomóc czytelnikom w znalezieniu odpowiednich inspiracji."
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where […]",
+      "published": "2026-12-12T16:00:00+00:00",
+      "title_pl": "Muzyk Boys Noize o swoich pasjach i trasie koncertowej",
+      "summary_pl": "Alex Ridha, występujący jako Boys Noize, ma za sobą bardzo aktywny rok wypełniony współpracą z zespołem Nine Inch Nails oraz wydaniem solowego albumu. Artysta koncertuje obecnie na całym świecie i występuje na festiwalach."
     },
     {
-      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-      "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-      "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the […]",
-      "published": "2026-12-11T20:00:00+00:00",
-      "title_pl": "Resident Evil Requiem przeceniony o połowę",
-      "summary_pl": "Gra Resident Evil Requiem firmy Capcom została objęta dużą zniżką i można ją kupić za połowę dotychczasowej ceny. Promocja dotyczy wersji na konsolę PlayStation 5, Xbox Series X oraz Nintendo Switch 2."
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "link": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+      "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal […]",
+      "published": "2026-12-12T15:00:00+00:00",
+      "title_pl": "Dlaczego planowane połączenie firm SpaceX i Tesla nie doszło do skutku",
+      "summary_pl": "Dziennikarz Sean O’Kane omówił nagłe odwołanie planowanego połączenia spółek SpaceX i Tesla. Fuzja ta została niespodziewanie przerwana w momencie, gdy spodziewano się już zawarcia porozumienia."
     },
     {
-      "title": "Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy",
-      "link": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-      "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns about \"recurring operating losses\" and \"negative cash flows,\" and said it had formed a restructuring committee to look into solutions, including a sale. LiveWire […]",
-      "published": "2026-12-11T19:55:45+00:00",
-      "title_pl": "Producent elektrycznych motocykli LiveWire ogłasza upadłość",
-      "summary_pl": "Firma LiveWire produkująca elektryczne jednoślady złożyła wniosek o upadłość. Przedsiębiorstwo wydzielone z marki Harley-Davidson od dłuższego czasu borykało się ze stratami operacyjnymi i brakiem płynności finansowej."
+      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+      "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+      "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching the […]",
+      "published": "2026-12-12T14:00:00+00:00",
+      "title_pl": "Nowy wzmacniacz KO-Amp 35 od firmy Teenage Engineering",
+      "summary_pl": "Firma Teenage Engineering wprowadziła na rynek urządzenie KO-Amp 35 wyróżniające się specyficznym i atrakcyjnym wyglądem. Produkt łączy w sobie zaskakująco dobre funkcje z nietypowymi rozwiązaniami projektowymi."
     }
   ],
   "kosmos": [
+    {
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+      "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
+      "published": "2026-12-12T05:05:00+00:00",
+      "title_pl": "Astronomiczne zdjęcie dnia przedstawiające obiekt Phaethon's Brood",
+      "summary_pl": "W ramach serii Astronomy Picture of the Day zaprezentowano kolejne zdjęcie kosmosu z opisem przygotowanym przez profesjonalnego astronoma. Fotografia przedstawia obiekt znany jako Phaethon’s Brood."
+    },
     {
       "title": "What comes next for the Space Development Agency",
       "link": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
       "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .",
       "published": "2026-12-12T01:10:18+00:00",
-      "title_pl": "Przyszłość Agencji Rozwoju Przestrzeni Kosmicznej",
-      "summary_pl": "Przedstawiciel serwisu SpaceNews przeprowadził wywiad z dyrektorem Space Development Agency oraz reprezentantem U.S. Space Force. Rozmowa odbyła się podczas wydarzenia branżowego Spacepower w Orlando."
+      "title_pl": "Przyszłość Agencji Rozwoju Przestrzeni Kosmicznej w wywiadzie SpaceNews",
+      "summary_pl": "Mike Gruss z portalu SpaceNews przeprowadził rozmowę z dyrektorem Space Development Agency oraz przedstawicielem U.S. Space Force. Wywiad poświęcony był przyszłym działaniom agencji zajmującej się rozwojem technologii kosmicznych."
     },
     {
       "title": "Historical Wind Tunnel Gallery",
       "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
       "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
       "published": "2026-12-11T19:22:28+00:00",
-      "title_pl": "Galeria historycznych tuneli aerodynamicznych NASA",
-      "summary_pl": "W ramach przewodnika po aeronautyce udostępniono galerię archiwalnych fotografii przedstawiających tunele aerodynamiczne. Opisane obiekty są wykorzystywane przez amerykańską agencję NASA."
+      "title_pl": "Galeria historycznych tuneli aerodynamicznych używanych przez NASA",
+      "summary_pl": "Udostępniono galerię archiwalnych zdjęć tuneli aerodynamicznych używanych przez agencję NASA. Materiał stanowi dodatek do przewodnika z dziedziny aeronautyki."
     },
     {
       "title": "Basic Object Motion",
       "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
       "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
       "published": "2026-12-11T17:05:34+00:00",
-      "title_pl": "Podstawy ruchu obiektów w aeronautyce",
-      "summary_pl": "Wszystkie obiekty w przestrzeni mogą poruszać się poprzez zmianę swojego położenia lub zmianę orientacji. Ruch ten opisywany jest w trzech wymiarach przestrzennych oraz jednym wymiarze czasowym."
+      "title_pl": "Podstawowe zasady ruchu obiektów w przestrzeni i czasie",
+      "summary_pl": "Obiekty w naszym świecie poruszają się w trzech wymiarach przestrzennych i jednym wymiarze czasowym. Ich ruch polega na zmianie położenia lub zmianie orientacji przestrzennej poprzez obrót."
     },
     {
       "title": "Motion of Free Falling Object",
       "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
       "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
       "published": "2026-12-11T17:04:57+00:00",
-      "title_pl": "Ruch swobodnie spadającego obiektu",
-      "summary_pl": "Na ciało spadające w próżni działa wyłącznie siła ciężkości wynikająca z grawitacji. Ruch takiego obiektu nazywany jest spadkiem swobodnym i opisuje go drugie prawo dynamiki Newtona."
+      "title_pl": "Zjawisko swobodnego spadania obiektów w próżni",
+      "summary_pl": "Obiekt spadający w próżni znajduje się pod wpływem tylko jednej siły zewnętrznej, jaką jest siła grawitacji. Jego ruch wynika wyłącznie z działania grawitacji i jest opisywany przez drugą zasadę dynamiki Newtona."
     },
     {
       "title": "Free Fall without Air Resistance",
       "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
       "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is 9.8 […]",
       "published": "2026-12-11T17:04:40+00:00",
-      "title_pl": "Spadek swobodny bez oporu powietrza",
-      "summary_pl": "Obiekt spadający w próżni podlega jedynie sile grawitacji, która stanowi iloczyn jego masy oraz przyspieszenia ziemskiego. Przyjmuje się, że wartość tego przyspieszenia wynosi około 9,8 m/s²."
+      "title_pl": "Wzór na ciężar ciała podczas swobodnego spadania bez oporu powietrza",
+      "summary_pl": "W warunkach braku oporu powietrza na spadające ciało działa wyłącznie siła ciężkości. Ciężar obiektu oblicza się jako iloczyn jego masy oraz przyspieszenia ziemskiego wynoszącego 9,8."
     },
     {
       "title": "Falling Object with Air Resistance",
       "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
       "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational […]",
       "published": "2026-12-11T17:04:24+00:00",
-      "title_pl": "Spadek obiektu w atmosferze z oporem powietrza",
-      "summary_pl": "Na ciało spadające w atmosferze działają dwie siły zewnętrzne. Jest to siła ciężkości wynikająca z grawitacji oraz siła aerodynamicznego oporu powietrza."
-    },
-    {
-      "title": "Aircraft Motion – Newton’s first law",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
-      "published": "2026-12-11T17:03:30+00:00",
-      "title_pl": "Pierwsze prawo dynamiki Newtona w ruchu samolotów",
-      "summary_pl": "Pierwsza zasada dynamiki mówi, że każdy obiekt pozostaje w spoczynku lub w ruchu jednostajnym prostoliniowym, dopóki siła zewnętrzna nie zmusi go do zmiany tego stanu. Zasady te zostały opublikowane przez Isaaca Newtona w 1686 roku."
+      "title_pl": "Siły działające na ciało spadające w atmosferze",
+      "summary_pl": "Na obiekt spadający w atmosferze działają dwie siły zewnętrzne. Pierwszą z nich jest siła grawitacji określająca ciężar obiektu, a drugą jest opór aerodynamiczny."
     }
   ]
 }
