@@ -1,177 +1,153 @@
 {
-  "updated": "2026-12-13T00:21:44.423530+00:00",
+  "updated": "2026-12-13T23:58:09.769072+00:00",
   "ai": [
+    {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "published": "2026-12-13T21:51:05+00:00",
+      "title_pl": "W 2027 roku Apple może wprowadzić inteligentne okulary i nowe iPhony",
+      "summary_pl": "Firma Apple zamierza uczcić 20. rocznicę powstania iPhone'a, wprowadzając na rynek całą serię nowych produktów."
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "published": "2026-12-13T19:33:17+00:00",
+      "title_pl": "Użytkownicy programu Claude najbardziej oczekują bezpieczeństwa sztucznej inteligencji",
+      "summary_pl": "Firma Anthropic zapytała blisko pół miliona użytkowników modeli Claude i Claude Code o ich oczekiwania oraz wpływ AI na ich życie."
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "published": "2026-12-13T16:00:00+00:00",
+      "title_pl": "Nagrania AI z motywem wikingów krążące w internecie mają ukryte znaczenie",
+      "summary_pl": "Filmy te nawiązują do wizerunku wikingów, który pojawia się wokół skrajnie prawicowych ruchów politycznych."
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "published": "2026-12-13T15:00:00+00:00",
+      "title_pl": "Gry wideo takie jak Tetris mogą utrudniać cyberataki sztucznej inteligencji",
+      "summary_pl": "Naukowcy odkryli niezwykłe narzędzie, które może pomóc w walce z rosnącym zagrożeniem ze strony cyberataków wykorzystujących sztuczną inteligencję."
+    },
     {
       "title": "Google may have paused its work with data labeling startup Mercor",
       "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
       "published": "2026-12-12T20:50:56+00:00",
       "title_pl": "Google mogło wstrzymać współpracę ze startupem Mercor",
-      "summary_pl": "Google prawdopodobnie przerwało prace ze startupem Mercor, zajmującym się oznaczaniem danych. Informacja ta ma nie mieć związku z oskarżeniami dotyczącymi działalności tej firmy w Chinach."
+      "summary_pl": "Informacja o wstrzymaniu prac z tą firmą zajmującą się etykietowaniem danych rzekomo nie ma związku z oskarżeniami dotyczącymi jej działalności w Chinach."
     },
     {
       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
       "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
       "published": "2026-12-12T18:00:00+00:00",
-      "title_pl": "Byli pracownicy OpenAI i Anthropic apelują do prawodawców o kontrolę nad SI",
-      "summary_pl": "Byli specjaliści ds. bezpieczeństwa z OpenAI i Anthropic zabiegają o uregulowanie rozwoju zaawansowanej sztucznej inteligencji. Obawiają się oni, że rynkowa konkurencja negatywnie wpływa na dbanie o bezpieczeństwo tej technologii."
+      "title_pl": "Byli pracownicy OpenAI i Anthropic apelują do ustawodawców o regulacje",
+      "summary_pl": "Byli specjaliści ds. bezpieczeństwa dążą do uchwalenia przepisów spowalniających rozwój zaawansowanej AI. Obawiają się oni, że presja konkurencji w laboratoriach osłabia dbałość o bezpieczeństwo technologii."
     },
     {
       "title": "OpenAI reportedly sees major revenue slowdown",
       "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
       "summary": "OpenAI reportedly missed most of its revenue targets in November.",
       "published": "2026-12-12T17:27:55+00:00",
-      "title_pl": "OpenAI odnotowuje znaczne spowolnienie wzrostu przychodów",
-      "summary_pl": "Firma OpenAI nie osiągnęła większości ze swoich celów przychodowych w listopadzie. Odnotowano tam znaczne spowolnienie finansowe."
-    },
-    {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "published": "2026-12-12T00:11:21+00:00",
-      "title_pl": "Współzałożyciel Zoox tworzy nowego robota dostawczego o zmiennym kształcie",
-      "summary_pl": "Tim Kentley-Klay został współzałożycielem firmy Hyprlabs, która pracuje nad robotem dostawczym potrafiącym zmieniać kształt. Celem przedsiębiorstwa jest stworzenie modelu biznesowego, który wyeliminuje opłaty za dostawę dla klientów."
-    },
-    {
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "published": "2026-12-11T20:57:05+00:00",
-      "title_pl": "SpaceX buduje wysoki mur wokół swojego centrum danych",
-      "summary_pl": "Firma SpaceX stawia mur o wysokości blisko 20 metrów wokół swojego centrum danych Colossus. Jest to reakcja na pozwy sądowe dotyczące uciążliwego hałasu generowanego przez ten obiekt."
-    },
-    {
-      "title": "Why dim software factories are the way forward",
-      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
-      "published": "2026-12-11T18:23:07+00:00",
-      "title_pl": "Jak historia marki Lexus zmienia podejście do tworzenia oprogramowania",
-      "summary_pl": "W latach 80. samochody produkowano głównie z myślą o ilości, a usterki naprawiano dopiero po zeszłemu z taśmy. Dopiero marka Lexus zmieniła to podejście w 1992 roku, stawiając na precyzję wykonania elementów od samego początku."
-    },
-    {
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "published": "2026-12-11T16:10:27+00:00",
-      "title_pl": "Startup rozwijający pompy ciepła pozyskał 320 milionów dolarów",
-      "summary_pl": "Firma Karman stworzyła urządzenie do odprowadzania ciepła z centrów danych, które potrafi zastąpić pięć tradycyjnych chłodziarek. Nowe rozwiązanie zużywa przy tym o 10% mniej energii."
+      "title_pl": "OpenAI notuje znaczne spowolnienie wzrostu przychodów",
+      "summary_pl": "Z doniesień wynika, że firma OpenAI nie zrealizowała większości swoich celów finansowych wyznaczonych na listopad."
     }
   ],
   "tech": [
     {
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
-      "published": "2026-12-12T19:13:02+00:00",
-      "title_pl": "Badacze powstrzymali cyberataki sztucznej inteligencji za pomocą gier wideo",
-      "summary_pl": "Firma Tracebit wykazała, że gry wideo mogą odwrócić uwagę systemów sztucznej inteligencji próbujących przeprowadzić cyberatak. Podczas testów bezpieczeństwa badacze umieścili na drodze sztucznej inteligencji przeszkody przypominające popularne gry, takie jak Tetris czy Space Invaders."
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]",
+      "published": "2026-12-13T19:43:13+00:00",
+      "title_pl": "Zespół Justice stworzył muzykę do gry Grand Theft Auto VI",
+      "summary_pl": "Francuski duet muzyki elektronicznej skomponował ścieżkę dźwiękową do GTA VI, tworząc więcej utworów niż na wszystkich swoich dotychczasowych albumach razem wziętych."
     },
     {
-      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-      "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors […]",
-      "published": "2026-12-12T18:00:00+00:00",
-      "title_pl": "Test najlepszych szkieł ochronnych na ekran konsoli Switch 2",
-      "summary_pl": "Szklana osłona ekranu jest kluczowym akcesorium dla każdego właściciela konsoli Nintendo Switch 2, zapobiegającym przypadkowym zarysowaniom. W artykule przetestowano i porównano różne ochraniacze dostępne na rynku."
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+      "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]",
+      "published": "2026-12-13T15:34:23+00:00",
+      "title_pl": "Przedświąteczna promocja na zestaw Nintendo Switch 2 ze Switch Sports Resort",
+      "summary_pl": "Do 19 grudnia zestaw z konsolą Nintendo Switch 2, grą Switch Sports Resort i 3-miesięcznym abonamentem można kupić za 499 dolarów, czyli o 30 dolarów taniej."
     },
     {
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
-      "published": "2026-12-12T17:24:57+00:00",
-      "title_pl": "Krytyka danych OpenAI dotyczących zużycia energii i wody",
-      "summary_pl": "OpenAI opublikowało dane, według których jedno zapytanie do ChatGPT zużywa średnio 0,33 watogodziny energii. Zarzuca się jednak firmie, że porównując swój wpływ środowiskowy do oglądania telewizji, pomija ona rzeczywisty ciężar, jaki centra danych nakładają na lokalne społeczności."
+      "title": "My favorite albums of 2026",
+      "link": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+      "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely […]",
+      "published": "2026-12-13T15:30:00+00:00",
+      "title_pl": "Zestawienie ulubionych albumów muzycznych z 2026 roku",
+      "summary_pl": "Autor prezentuje swoją coroczną, osobistą listę najlepszych płyt muzycznych wydanych w 2026 roku. Jest to jego tradycja kultywowana regularnie od czasów szkoły średniej."
     },
     {
-      "title": "Ledger tells Taproot users to move funds",
-      "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
-      "published": "2026-12-12T17:20:14+00:00",
-      "title_pl": "Firma Ledger ostrzega użytkowników przed luką w aplikacji Bitcoin",
-      "summary_pl": "Producent portfeli kryptowalutowych Ledger wykrył usterkę w starszych wersjach swojej aplikacji dla użytkowników adresów Bitcoin Taproot. Osoby korzystające z wersji aplikacji starszej niż 2.6.0 powinny zabezpieczyć i przenieść swoje środki."
+      "title": "Sega wants players to vote on what franchise to bring back in 2027",
+      "link": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+      "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SEGA Universe brings these games […]",
+      "published": "2026-12-13T15:28:44+00:00",
+      "title_pl": "Sega pyta graczy, jaką klasyczną markę przywrócić w 2027 roku",
+      "summary_pl": "Firma Sega uruchomiła ankietę na stronie Sega Universe, dając fanom możliwość zagłosowania na ich ulubioną dawną serię gier."
     },
     {
-      "title": "Boys Noize on his tech obsessions and investing in yourself",
-      "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
-      "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where […]",
-      "published": "2026-12-12T16:00:00+00:00",
-      "title_pl": "Muzyk Boys Noize o swoich pasjach i trasie koncertowej",
-      "summary_pl": "Alex Ridha, występujący jako Boys Noize, ma za sobą bardzo aktywny rok wypełniony współpracą z zespołem Nine Inch Nails oraz wydaniem solowego albumu. Artysta koncertuje obecnie na całym świecie i występuje na festiwalach."
+      "title": "Boox’s Picco takes the tiny e-reader crown",
+      "link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+      "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with Xteink’s e-readers by trading Android for simplified software that focuses on reading instead of trying to replicate everything a phone […]",
+      "published": "2026-12-13T15:00:00+00:00",
+      "title_pl": "Nowy miniaturowy czytnik e-booków Boox Picco wchodzi na rynek",
+      "summary_pl": "Boox Picco ma konkurować z mniejszymi i tańszymi urządzeniami marki Xteink. Zamiast systemu Android posiada on uproszczone oprogramowanie skoncentrowane wyłącznie na czytaniu."
     },
     {
-      "title": "Why the SpaceX-Tesla merger fell apart",
-      "link": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-      "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal […]",
-      "published": "2026-12-12T15:00:00+00:00",
-      "title_pl": "Dlaczego planowane połączenie firm SpaceX i Tesla nie doszło do skutku",
-      "summary_pl": "Dziennikarz Sean O’Kane omówił nagłe odwołanie planowanego połączenia spółek SpaceX i Tesla. Fuzja ta została niespodziewanie przerwana w momencie, gdy spodziewano się już zawarcia porozumienia."
+      "title": "Why I’m returning the hottest cameras of the year",
+      "link": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+      "summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd never gotten any decent video in this room with my DJI Osmo Pocket 3, since […]",
+      "published": "2026-12-13T14:00:00+00:00",
+      "title_pl": "Dlaczego zwracam najpopularniejsze aparaty fotograficzne roku",
+      "summary_pl": "Autor przetestował najnowsze aparaty fotograficzne z 2026 roku podczas występu baletowego dzieci w słabo oświetlonym pomieszczeniu. Ostatecznie postanowił jednak zwrócić te urządzenia."
     },
     {
-      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
-      "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-      "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching the […]",
-      "published": "2026-12-12T14:00:00+00:00",
-      "title_pl": "Nowy wzmacniacz KO-Amp 35 od firmy Teenage Engineering",
-      "summary_pl": "Firma Teenage Engineering wprowadziła na rynek urządzenie KO-Amp 35 wyróżniające się specyficznym i atrakcyjnym wyglądem. Produkt łączy w sobie zaskakująco dobre funkcje z nietypowymi rozwiązaniami projektowymi."
+      "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+      "link": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Barbenheimer was a special moment for […]",
+      "published": "2026-12-13T13:00:00+00:00",
+      "title_pl": "Diuna kontra Avengers: walka o przyszłość kinowych hitów",
+      "summary_pl": "Wydanie cotygodniowego biuletynu The Stepback analizuje zachodzące zmiany w świecie rozrywki i wielkich produkcji filmowych."
     }
   ],
   "kosmos": [
+    {
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan […]",
+      "published": "2026-12-13T16:59:26+00:00",
+      "title_pl": "Kazachstan dołącza do porozumień Artemis Accords",
+      "summary_pl": "Kazachstan został 79. państwem, które podpisało porozumienie dotyczące bezpiecznej i przejrzystej eksploracji kosmosu pod przewodnictwem USA. W 2026 roku do tej inicjatywy dołączyło rekordowo 20 krajów."
+    },
+    {
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over […]",
+      "published": "2026-12-13T05:05:00+00:00",
+      "title_pl": "Geminidy nad teleskopami MAGIC w codziennym zdjęciu astronomicznym",
+      "summary_pl": "W ramach cyklu Astronomy Picture of the Day zaprezentowano zdjęcie ukazujące meteory z roju Geminidów nad teleskopami MAGIC. Każdego dnia serwis przedstawia inną fotografię kosmosu wraz z krótkim opisem od astronoma."
+    },
     {
       "title": "APOD: 2026 December 12 – Phaethon’s Brood",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
       "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
       "published": "2026-12-12T05:05:00+00:00",
-      "title_pl": "Astronomiczne zdjęcie dnia przedstawiające obiekt Phaethon's Brood",
-      "summary_pl": "W ramach serii Astronomy Picture of the Day zaprezentowano kolejne zdjęcie kosmosu z opisem przygotowanym przez profesjonalnego astronoma. Fotografia przedstawia obiekt znany jako Phaethon’s Brood."
+      "title_pl": "Astronomiczne Zdjęcie Dnia: potomstwo planetoidy Phaethon",
+      "summary_pl": "Serwis APOD opublikował kolejne astronomiczne zdjęcie dnia, przedstawiające obiekty związane z planetoidą Phaethon. Fotografia opatrzona jest profesjonalnym wyjaśnieniem opracowanym przez astronoma."
     },
     {
       "title": "What comes next for the Space Development Agency",
       "link": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
       "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .",
       "published": "2026-12-12T01:10:18+00:00",
-      "title_pl": "Przyszłość Agencji Rozwoju Przestrzeni Kosmicznej w wywiadzie SpaceNews",
-      "summary_pl": "Mike Gruss z portalu SpaceNews przeprowadził rozmowę z dyrektorem Space Development Agency oraz przedstawicielem U.S. Space Force. Wywiad poświęcony był przyszłym działaniom agencji zajmującej się rozwojem technologii kosmicznych."
-    },
-    {
-      "title": "Historical Wind Tunnel Gallery",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
-      "published": "2026-12-11T19:22:28+00:00",
-      "title_pl": "Galeria historycznych tuneli aerodynamicznych używanych przez NASA",
-      "summary_pl": "Udostępniono galerię archiwalnych zdjęć tuneli aerodynamicznych używanych przez agencję NASA. Materiał stanowi dodatek do przewodnika z dziedziny aeronautyki."
-    },
-    {
-      "title": "Basic Object Motion",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
-      "published": "2026-12-11T17:05:34+00:00",
-      "title_pl": "Podstawowe zasady ruchu obiektów w przestrzeni i czasie",
-      "summary_pl": "Obiekty w naszym świecie poruszają się w trzech wymiarach przestrzennych i jednym wymiarze czasowym. Ich ruch polega na zmianie położenia lub zmianie orientacji przestrzennej poprzez obrót."
-    },
-    {
-      "title": "Motion of Free Falling Object",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
-      "published": "2026-12-11T17:04:57+00:00",
-      "title_pl": "Zjawisko swobodnego spadania obiektów w próżni",
-      "summary_pl": "Obiekt spadający w próżni znajduje się pod wpływem tylko jednej siły zewnętrznej, jaką jest siła grawitacji. Jego ruch wynika wyłącznie z działania grawitacji i jest opisywany przez drugą zasadę dynamiki Newtona."
-    },
-    {
-      "title": "Free Fall without Air Resistance",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is 9.8 […]",
-      "published": "2026-12-11T17:04:40+00:00",
-      "title_pl": "Wzór na ciężar ciała podczas swobodnego spadania bez oporu powietrza",
-      "summary_pl": "W warunkach braku oporu powietrza na spadające ciało działa wyłącznie siła ciężkości. Ciężar obiektu oblicza się jako iloczyn jego masy oraz przyspieszenia ziemskiego wynoszącego 9,8."
-    },
-    {
-      "title": "Falling Object with Air Resistance",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational […]",
-      "published": "2026-12-11T17:04:24+00:00",
-      "title_pl": "Siły działające na ciało spadające w atmosferze",
-      "summary_pl": "Na obiekt spadający w atmosferze działają dwie siły zewnętrzne. Pierwszą z nich jest siła grawitacji określająca ciężar obiektu, a drugą jest opór aerodynamiczny."
+      "title_pl": "Jaka przyszłość czeka Agencję Rozwoju Kosmosu",
+      "summary_pl": "W nowym odcinku programu Space Minds przedstawiciel serwisu SpaceNews rozmawia z dyrektorem Space Development Agency na temat dalszych planów tej agencji."
     }
   ]
 }
