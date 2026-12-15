@@ -1,153 +1,169 @@
 {
-  "updated": "2026-12-13T23:58:09.769072+00:00",
+  "updated": "2026-12-15T05:28:23.648192+00:00",
   "ai": [
     {
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "published": "2026-12-13T21:51:05+00:00",
-      "title_pl": "W 2027 roku Apple może wprowadzić inteligentne okulary i nowe iPhony",
-      "summary_pl": "Firma Apple zamierza uczcić 20. rocznicę powstania iPhone'a, wprowadzając na rynek całą serię nowych produktów."
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "published": "2026-12-15T00:46:47+00:00",
+      "title_pl": "Oracle zapewnia o pełnym finansowaniu rozwoju sztucznej inteligencji do 2030 roku",
+      "summary_pl": "Firma Oracle twierdzi, że jej projekty związane ze sztuczną inteligencją mają zapewnione finansowanie do 2030 roku. Wskazuje na to poziom zobowiązań wykonawczych przedsiębiorstwa."
     },
     {
-      "title": "Claude users’ biggest request is AI safety",
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "published": "2026-12-13T19:33:17+00:00",
-      "title_pl": "Użytkownicy programu Claude najbardziej oczekują bezpieczeństwa sztucznej inteligencji",
-      "summary_pl": "Firma Anthropic zapytała blisko pół miliona użytkowników modeli Claude i Claude Code o ich oczekiwania oraz wpływ AI na ich życie."
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "published": "2026-12-14T20:41:52+00:00",
+      "title_pl": "Perplexity zyskuje wycenę 35 miliardów dolarów dzięki wsparciu Nvidii",
+      "summary_pl": "Przełomowe podejście firmy Perplexity do komercyjnych narzędzi sztucznej inteligencji przynosi efekty. Ostatnia runda finansowania przyciągnęła uwagę takich gigantów jak Nvidia."
     },
     {
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "published": "2026-12-13T16:00:00+00:00",
-      "title_pl": "Nagrania AI z motywem wikingów krążące w internecie mają ukryte znaczenie",
-      "summary_pl": "Filmy te nawiązują do wizerunku wikingów, który pojawia się wokół skrajnie prawicowych ruchów politycznych."
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "published": "2026-12-14T19:38:11+00:00",
+      "title_pl": "Nowość od OpenAI pozwala sterować komputerem za pomocą głosu",
+      "summary_pl": "Funkcja Skydive umożliwia bezpośrednie kontrolowanie systemu komputera za pomocą poleceń głosowych kierowanych do modeli OpenAI."
     },
     {
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "published": "2026-12-13T15:00:00+00:00",
-      "title_pl": "Gry wideo takie jak Tetris mogą utrudniać cyberataki sztucznej inteligencji",
-      "summary_pl": "Naukowcy odkryli niezwykłe narzędzie, które może pomóc w walce z rosnącym zagrożeniem ze strony cyberataków wykorzystujących sztuczną inteligencję."
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "published": "2026-12-14T19:32:28+00:00",
+      "title_pl": "Apple odkłada premierę wybranych funkcji sztucznej inteligencji dla Siri",
+      "summary_pl": "Apple poinformowało, że funkcje Siri Recap i Live Rewind nie pojawią się w najnowszej aktualizacji oprogramowania. Firma nadal udoskonala swoje opcje inteligentnego audio."
     },
     {
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "published": "2026-12-12T20:50:56+00:00",
-      "title_pl": "Google mogło wstrzymać współpracę ze startupem Mercor",
-      "summary_pl": "Informacja o wstrzymaniu prac z tą firmą zajmującą się etykietowaniem danych rzekomo nie ma związku z oskarżeniami dotyczącymi jej działalności w Chinach."
+      "title": "The AI clone economy",
+      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
+      "published": "2026-12-14T18:07:49+00:00",
+      "title_pl": "Zjawisko ekonomiczne powiązane z cyfrowymi klonami sztucznej inteligencji",
+      "summary_pl": "Artykuł omawia rosnące zjawisko powstawania cyfrowych kopii i ich wpływ na współczesny rynek technologiczny. Porusza ono kwestie związane z nowymi technologiami komunikacyjnymi."
     },
     {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "published": "2026-12-12T18:00:00+00:00",
-      "title_pl": "Byli pracownicy OpenAI i Anthropic apelują do ustawodawców o regulacje",
-      "summary_pl": "Byli specjaliści ds. bezpieczeństwa dążą do uchwalenia przepisów spowalniających rozwój zaawansowanej AI. Obawiają się oni, że presja konkurencji w laboratoriach osłabia dbałość o bezpieczeństwo technologii."
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "published": "2026-12-14T17:00:00+00:00",
+      "title_pl": "Firma Kara zbiera 8,2 miliona dolarów na chłodzenie chipów AI",
+      "summary_pl": "Startup Kara chce chłodzić procesory sztucznej inteligencji za pomocą sztucznych diamentów z laboratorium. Ma to rozwiązać jeden z najdroższych problemów branży."
     },
     {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "published": "2026-12-12T17:27:55+00:00",
-      "title_pl": "OpenAI notuje znaczne spowolnienie wzrostu przychodów",
-      "summary_pl": "Z doniesień wynika, że firma OpenAI nie zrealizowała większości swoich celów finansowych wyznaczonych na listopad."
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "published": "2026-12-14T17:00:00+00:00",
+      "title_pl": "Google udostępnia nowego asystenta Gemini w wybranych krajach",
+      "summary_pl": "Nowy agent od Google trafia do użytkowników między innymi w Stanach Zjednoczonych, Kanadzie i Australii. Narzędzie ma konkurować z innymi rozwiązaniami na rynku."
     }
   ],
   "tech": [
     {
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]",
-      "published": "2026-12-13T19:43:13+00:00",
-      "title_pl": "Zespół Justice stworzył muzykę do gry Grand Theft Auto VI",
-      "summary_pl": "Francuski duet muzyki elektronicznej skomponował ścieżkę dźwiękową do GTA VI, tworząc więcej utworów niż na wszystkich swoich dotychczasowych albumach razem wziętych."
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+      "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+      "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) […]",
+      "published": "2026-12-14T23:29:12+00:00",
+      "title_pl": "Prokuratorzy generalni stanu zaskarżają przepisy dotyczące zakładów bukmacherskich",
+      "summary_pl": "Grupa prokuratorów generalnych z 24 stanów złożyła pozew, aby zablokować federalne przepisy. Umożliwiłyby one rynkom predykcyjnym oferowanie legalnych zakładów sportowych."
     },
     {
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-      "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]",
-      "published": "2026-12-13T15:34:23+00:00",
-      "title_pl": "Przedświąteczna promocja na zestaw Nintendo Switch 2 ze Switch Sports Resort",
-      "summary_pl": "Do 19 grudnia zestaw z konsolą Nintendo Switch 2, grą Switch Sports Resort i 3-miesięcznym abonamentem można kupić za 499 dolarów, czyli o 30 dolarów taniej."
+      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, […]",
+      "published": "2026-12-14T22:00:00+00:00",
+      "title_pl": "Kodiak uruchamia codzienne autonomiczne kursy ciężarówek w Teksasie",
+      "summary_pl": "Kodiak AI całkowicie usunął ludzkiego kierowcę bezpieczeństwa ze swoich dalekobieżnych półciężarówek na publicznych autostradach. Firma rozpoczęła regularny, bezzałogowy transport frachtu między Dallas a Houston."
     },
     {
-      "title": "My favorite albums of 2026",
-      "link": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
-      "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely […]",
-      "published": "2026-12-13T15:30:00+00:00",
-      "title_pl": "Zestawienie ulubionych albumów muzycznych z 2026 roku",
-      "summary_pl": "Autor prezentuje swoją coroczną, osobistą listę najlepszych płyt muzycznych wydanych w 2026 roku. Jest to jego tradycja kultywowana regularnie od czasów szkoły średniej."
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "summary": "The NemesIIS fallout is still very much in play.",
+      "published": "2026-12-14T21:38:06+00:00",
+      "title_pl": "Krytyczna luka w systemie Windows wciąż stanowi poważne zagrożenie",
+      "summary_pl": "Problemy związane z podatnością bezpieczeństwa znaną jako NemesIIS nadal pozostają aktualne. Systemy użytkowników wciąż padają ofiarą ataków."
     },
     {
-      "title": "Sega wants players to vote on what franchise to bring back in 2027",
-      "link": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
-      "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SEGA Universe brings these games […]",
-      "published": "2026-12-13T15:28:44+00:00",
-      "title_pl": "Sega pyta graczy, jaką klasyczną markę przywrócić w 2027 roku",
-      "summary_pl": "Firma Sega uruchomiła ankietę na stronie Sega Universe, dając fanom możliwość zagłosowania na ich ulubioną dawną serię gier."
+      "title": "The EPA is about to pull the plug on 30 years of environmental records",
+      "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+      "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden administration, to sunset the archive as a way to save […]",
+      "published": "2026-12-14T20:48:44+00:00",
+      "title_pl": "Agencja Ochrony Środowiska USA zamyka wieloletnie archiwum internetowe",
+      "summary_pl": "EPA przygotowuje się do zamknięcia swojej wyszukiwalnej bazy danych pod koniec grudnia. Decyzja ta budzi obawy badaczy o utratę dziesiątek tysięcy historycznych dokumentów."
     },
     {
-      "title": "Boox’s Picco takes the tiny e-reader crown",
-      "link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
-      "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with Xteink’s e-readers by trading Android for simplified software that focuses on reading instead of trying to replicate everything a phone […]",
-      "published": "2026-12-13T15:00:00+00:00",
-      "title_pl": "Nowy miniaturowy czytnik e-booków Boox Picco wchodzi na rynek",
-      "summary_pl": "Boox Picco ma konkurować z mniejszymi i tańszymi urządzeniami marki Xteink. Zamiast systemu Android posiada on uproszczone oprogramowanie skoncentrowane wyłącznie na czytaniu."
+      "title": "One label is about to change how you shop online",
+      "link": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+      "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see on digital storefronts like Amazon. By June 1st, 2027, the agency […]",
+      "published": "2026-12-14T19:41:50+00:00",
+      "title_pl": "Nowe przepisy FCC mogą zmienić zasady zakupów w sklepach internetowych",
+      "summary_pl": "Federalna Komisja Łączności wprowadza zmiany, które mają ograniczyć sprzedaż niebezpiecznych i wadliwych produktów. Nowe regulacje wpłyną na oferty widoczne na platformach takich jak Amazon."
     },
     {
-      "title": "Why I’m returning the hottest cameras of the year",
-      "link": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
-      "summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd never gotten any decent video in this room with my DJI Osmo Pocket 3, since […]",
-      "published": "2026-12-13T14:00:00+00:00",
-      "title_pl": "Dlaczego zwracam najpopularniejsze aparaty fotograficzne roku",
-      "summary_pl": "Autor przetestował najnowsze aparaty fotograficzne z 2026 roku podczas występu baletowego dzieci w słabo oświetlonym pomieszczeniu. Ostatecznie postanowił jednak zwrócić te urządzenia."
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+      "published": "2026-12-14T19:00:00+00:00",
+      "title_pl": "OpenAI zapowiada, że ChatGPT obsłuży komputer szybciej niż człowiek",
+      "summary_pl": "OpenAI aktualizuje aplikację dla komputerów Mac o funkcję Skydive sterowaną modelem GPT-6.1 Terra. Narzędzie ma klikać w aplikacje i wykonywać zadania znacznie szybciej od człowieka."
     },
     {
-      "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
-      "link": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Barbenheimer was a special moment for […]",
-      "published": "2026-12-13T13:00:00+00:00",
-      "title_pl": "Diuna kontra Avengers: walka o przyszłość kinowych hitów",
-      "summary_pl": "Wydanie cotygodniowego biuletynu The Stepback analizuje zachodzące zmiany w świecie rozrywki i wielkich produkcji filmowych."
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
+      "published": "2026-12-14T18:32:19+00:00",
+      "title_pl": "Aktualizacja iOS 27.3 od Apple rozwija możliwości asystenta Siri",
+      "summary_pl": "Apple wydało system iOS 27.3, który wprowadza nowe funkcje sztucznej inteligencji dla Siri. Aktualizacja obejmuje także ulepszenia dla aplikacji Safari, Health oraz Apple TV."
     }
   ],
   "kosmos": [
+    {
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed […]",
+      "published": "2026-12-14T21:57:22+00:00",
+      "title_pl": "NASA zaprasza media na start misji Boeing Starliner",
+      "summary_pl": "Rozpoczęto akredytację mediów na bezzałogowy lot testowy statku Starliner na Międzynarodową Stację Kosmiczną. Misja zaplanowana na początek 2027 roku ma ocenić wydajność techniczną pojazdu."
+    },
+    {
+      "title": "Cyclones Spinning in Opposite Directions",
+      "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn […]",
+      "published": "2026-12-14T19:08:48+00:00",
+      "title_pl": "Satelitarno zarejestrowane cyklony kręcące się w przeciwne strony",
+      "summary_pl": "Satelita NOAA-20 uchwycił dwa tropikalne cyklony wirujące obok siebie nad Oceanem Indyjskim. Burza Kaani na północ od równika poruszała się przeciwnie do wskazówek zegara, a Bertrand na południu zgodnie z nimi."
+    },
+    {
+      "title": "NASA Data to Discovery Challenge",
+      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+      "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+      "published": "2026-12-14T14:44:48+00:00",
+      "title_pl": "Wyzwanie analityczne NASA Data to Discovery Challenge",
+      "summary_pl": "NASA zachęca badaczy do analizowania istniejących danych w celu ochrony zdrowia załogi. Wyniki mają pomóc w realizacji przyszłych misji księżycowych oraz marsjańskich."
+    },
+    {
+      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+      "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+      "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the […]",
+      "published": "2026-12-14T05:05:00+00:00",
+      "title_pl": "Astronomiczne zdjęcie dnia przedstawia mgławicę Mewa",
+      "summary_pl": "Codzienna publikacja NASA prezentuje niezwykłe zdjęcie kosmosu wraz z profesjonalnym wyjaśnieniem astronoma. Tym razem wyróżniono fragment znany jako skrzydła Mgławicy Mewa."
+    },
+    {
+      "title": "Record Heat in California’s Coastal Waters",
+      "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+      "published": "2026-12-14T05:01:00+00:00",
+      "title_pl": "Rekordowe upały w wodach przybrzeżnych u wybrzeży Kalifornii",
+      "summary_pl": "Pojawienie się zjawiska El Niño po długiej fali upałów morskich doprowadziło do rekordowo wysokich temperatur powierzchni oceanu. Zmiany te mocno wpłynęły na lokalne środowisko wodne."
+    },
     {
       "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
       "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
       "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan […]",
       "published": "2026-12-13T16:59:26+00:00",
-      "title_pl": "Kazachstan dołącza do porozumień Artemis Accords",
-      "summary_pl": "Kazachstan został 79. państwem, które podpisało porozumienie dotyczące bezpiecznej i przejrzystej eksploracji kosmosu pod przewodnictwem USA. W 2026 roku do tej inicjatywy dołączyło rekordowo 20 krajów."
-    },
-    {
-      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-      "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over […]",
-      "published": "2026-12-13T05:05:00+00:00",
-      "title_pl": "Geminidy nad teleskopami MAGIC w codziennym zdjęciu astronomicznym",
-      "summary_pl": "W ramach cyklu Astronomy Picture of the Day zaprezentowano zdjęcie ukazujące meteory z roju Geminidów nad teleskopami MAGIC. Każdego dnia serwis przedstawia inną fotografię kosmosu wraz z krótkim opisem od astronoma."
-    },
-    {
-      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-      "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood Explanation: […]",
-      "published": "2026-12-12T05:05:00+00:00",
-      "title_pl": "Astronomiczne Zdjęcie Dnia: potomstwo planetoidy Phaethon",
-      "summary_pl": "Serwis APOD opublikował kolejne astronomiczne zdjęcie dnia, przedstawiające obiekty związane z planetoidą Phaethon. Fotografia opatrzona jest profesjonalnym wyjaśnieniem opracowanym przez astronoma."
-    },
-    {
-      "title": "What comes next for the Space Development Agency",
-      "link": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
-      "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .",
-      "published": "2026-12-12T01:10:18+00:00",
-      "title_pl": "Jaka przyszłość czeka Agencję Rozwoju Kosmosu",
-      "summary_pl": "W nowym odcinku programu Space Minds przedstawiciel serwisu SpaceNews rozmawia z dyrektorem Space Development Agency na temat dalszych planów tej agencji."
+      "title_pl": "Kazachstan dołącza do porozumień Artemis w rekordowym dla NASA roku",
+      "summary_pl": "Republika Kazachstanu stała się 79. sygnatariuszem porozumień Artemis. To już dwudziesty kraj, który w 2026 roku dołączył do koalicji współpracującej przy eksploracji kosmosu."
     }
   ]
 }
