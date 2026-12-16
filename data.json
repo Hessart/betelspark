@@ -1,169 +1,177 @@
 {
-  "updated": "2026-12-15T05:28:23.648192+00:00",
+  "updated": "2026-12-16T03:52:26.745841+00:00",
   "ai": [
     {
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
-      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-      "published": "2026-12-15T00:46:47+00:00",
-      "title_pl": "Oracle zapewnia o pełnym finansowaniu rozwoju sztucznej inteligencji do 2030 roku",
-      "summary_pl": "Firma Oracle twierdzi, że jej projekty związane ze sztuczną inteligencją mają zapewnione finansowanie do 2030 roku. Wskazuje na to poziom zobowiązań wykonawczych przedsiębiorstwa."
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "published": "2026-12-15T23:48:41+00:00",
+      "title_pl": "Gigant ubezpieczeniowy Allstate przyznaje się do awarii systemów wywołanej przez sztuczną inteligencję",
+      "summary_pl": "Firma Allstate potwierdziła, że za ogromną awarię technologiczną odpowiadają cyberataki napędzane przez sztuczną inteligencję. Trwa dochodzenie mające na celu ustalenie skali incydentu, choć przedsiębiorstwo nie spodziewa się poważnych skutków finansowych."
     },
     {
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "summary": "Perplexity's pivot to enterprise AI is working.",
-      "published": "2026-12-14T20:41:52+00:00",
-      "title_pl": "Perplexity zyskuje wycenę 35 miliardów dolarów dzięki wsparciu Nvidii",
-      "summary_pl": "Przełomowe podejście firmy Perplexity do komercyjnych narzędzi sztucznej inteligencji przynosi efekty. Ostatnia runda finansowania przyciągnęła uwagę takich gigantów jak Nvidia."
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "published": "2026-12-15T23:35:00+00:00",
+      "title_pl": "Firma Goodfire pozyskuje 200 milionów dolarów i osiąga wycenę na poziomie 2,1 miliarda",
+      "summary_pl": "Goodfire, zajmujące się audytem bezpieczeństwa sztucznej inteligencji, pozyskało 200 milionów dolarów finansowania. Startup pomaga firmie OpenAI w lepszym zrozumieniu i kontrolowaniu jej zaawansowanych modeli."
     },
     {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "published": "2026-12-14T19:38:11+00:00",
-      "title_pl": "Nowość od OpenAI pozwala sterować komputerem za pomocą głosu",
-      "summary_pl": "Funkcja Skydive umożliwia bezpośrednie kontrolowanie systemu komputera za pomocą poleceń głosowych kierowanych do modeli OpenAI."
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "published": "2026-12-15T21:34:10+00:00",
+      "title_pl": "Nvidia prezentuje swój pierwszy model decyzyjny o otwartych wagach",
+      "summary_pl": "Firma Nvidia wprowadziła na rynek swój pierwszy model decyzyjny o otwartych wagach. Nowy produkt to kolejny krok technologiczny przedsiębiorstwa w dziedzinie sztucznej inteligencji."
     },
     {
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "published": "2026-12-14T19:32:28+00:00",
-      "title_pl": "Apple odkłada premierę wybranych funkcji sztucznej inteligencji dla Siri",
-      "summary_pl": "Apple poinformowało, że funkcje Siri Recap i Live Rewind nie pojawią się w najnowszej aktualizacji oprogramowania. Firma nadal udoskonala swoje opcje inteligentnego audio."
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "published": "2026-12-15T20:49:47+00:00",
+      "title_pl": "Nowy rodzaj cyberataku wymierzony w autonomiczne agenty programistyczne",
+      "summary_pl": "Hakerzy atakują agenty AI za pomocą nowego złośliwego oprogramowania, które modyfikuje pliki konfiguracyjne. Pliki te są odczytywane przez system za każdym razem, gdy agent rozpoczyna nową sesję."
     },
     {
-      "title": "The AI clone economy",
-      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
-      "published": "2026-12-14T18:07:49+00:00",
-      "title_pl": "Zjawisko ekonomiczne powiązane z cyfrowymi klonami sztucznej inteligencji",
-      "summary_pl": "Artykuł omawia rosnące zjawisko powstawania cyfrowych kopii i ich wpływ na współczesny rynek technologiczny. Porusza ono kwestie związane z nowymi technologiami komunikacyjnymi."
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "published": "2026-12-15T20:28:45+00:00",
+      "title_pl": "Czy uroczy robot sprawi, że sztuczna inteligencja szybciej trafi do domów?",
+      "summary_pl": "Firma Tuesday Labs uważa, że przyjazny i uroczy robot ma większą szansę trafić do domów klientów niż maszyna przypominająca Terminatora. Twórcy stawiają na relacyjny wygląd swoich urządzeń."
     },
     {
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-      "published": "2026-12-14T17:00:00+00:00",
-      "title_pl": "Firma Kara zbiera 8,2 miliona dolarów na chłodzenie chipów AI",
-      "summary_pl": "Startup Kara chce chłodzić procesory sztucznej inteligencji za pomocą sztucznych diamentów z laboratorium. Ma to rozwiązać jeden z najdroższych problemów branży."
+      "title": "AI agents are running into a busywork problem",
+      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "published": "2026-12-15T19:48:51+00:00",
+      "title_pl": "Autonomiczne agenty sztucznej inteligencji zmagają się z problemem nadmiaru zadań",
+      "summary_pl": "Grupy agentów AI osiągają niesamowite wyniki, ale zmierzenie ich rzeczywistej efektywności bywa trudne. Systemy te często marnują czas na wykonywanie dużej liczby pobocznych obowiązków."
     },
     {
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-      "published": "2026-12-14T17:00:00+00:00",
-      "title_pl": "Google udostępnia nowego asystenta Gemini w wybranych krajach",
-      "summary_pl": "Nowy agent od Google trafia do użytkowników między innymi w Stanach Zjednoczonych, Kanadzie i Australii. Narzędzie ma konkurować z innymi rozwiązaniami na rynku."
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "published": "2026-12-15T15:11:14+00:00",
+      "title_pl": "Nvidia wstrzymuje dostawy wybranych czipów sztucznej inteligencji do Chin",
+      "summary_pl": "Firma Nvidia zdecydowała się na wstrzymanie wysyłki kilku rodzajów procesorów AI do Chin. Decyzja zapada mimo tego, że obecne amerykańskie przepisy eksportowe technicznie pozwalają na sprzedaż tych podzespołów."
     }
   ],
   "tech": [
     {
-      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
-      "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
-      "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) […]",
-      "published": "2026-12-14T23:29:12+00:00",
-      "title_pl": "Prokuratorzy generalni stanu zaskarżają przepisy dotyczące zakładów bukmacherskich",
-      "summary_pl": "Grupa prokuratorów generalnych z 24 stanów złożyła pozew, aby zablokować federalne przepisy. Umożliwiłyby one rynkom predykcyjnym oferowanie legalnych zakładów sportowych."
+      "title": "Sky blue is the future of LG’s RGB LED TVs",
+      "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+      "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired […]",
+      "published": "2026-12-16T01:00:00+00:00",
+      "title_pl": "Błękit nieba nowym standardem w telewizorach RGB LED od firmy LG",
+      "summary_pl": "LG zaprezentowało kolejną ewolucję swoich telewizorów RGB LED, wprowadzając odcień błękitu nieba. Nowy, wielki model wykorzystuje dodatkowe cyjanowe źródło światła w podświetleniu ekranu."
     },
     {
-      "title": "Kodiak launches daily driverless freight runs in Texas",
-      "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-      "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, […]",
-      "published": "2026-12-14T22:00:00+00:00",
-      "title_pl": "Kodiak uruchamia codzienne autonomiczne kursy ciężarówek w Teksasie",
-      "summary_pl": "Kodiak AI całkowicie usunął ludzkiego kierowcę bezpieczeństwa ze swoich dalekobieżnych półciężarówek na publicznych autostradach. Firma rozpoczęła regularny, bezzałogowy transport frachtu między Dallas a Houston."
+      "title": "Gemini’s computer use is now free on Mac",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
+      "published": "2026-12-15T21:45:14+00:00",
+      "title_pl": "Funkcja obsługi komputera przez Gemini jest teraz darmowa na systemie macOS",
+      "summary_pl": "Google udostępniło za darmo funkcję sterowania komputerem przez sztuczną inteligencję w aplikacji Gemini na system macOS. Narzędzie pozwala automatyzować nudne zadania, działając w tle z podglądem na żywo."
     },
     {
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "summary": "The NemesIIS fallout is still very much in play.",
-      "published": "2026-12-14T21:38:06+00:00",
-      "title_pl": "Krytyczna luka w systemie Windows wciąż stanowi poważne zagrożenie",
-      "summary_pl": "Problemy związane z podatnością bezpieczeństwa znaną jako NemesIIS nadal pozostają aktualne. Systemy użytkowników wciąż padają ofiarą ataków."
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
+      "published": "2026-12-15T21:09:49+00:00",
+      "title_pl": "The New York Times podpisał umowę licencyjną na sztuczną inteligencję z Google",
+      "summary_pl": "Wydawca gazety The New York Times zawarł wieloletnią umowę z Google dotyczącą treści AI. Porozumienie pozwala Google trenować modele na artykułach gazety oraz wyświetlać ich podsumowania w produktach technologicznych."
     },
     {
-      "title": "The EPA is about to pull the plug on 30 years of environmental records",
-      "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
-      "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden administration, to sunset the archive as a way to save […]",
-      "published": "2026-12-14T20:48:44+00:00",
-      "title_pl": "Agencja Ochrony Środowiska USA zamyka wieloletnie archiwum internetowe",
-      "summary_pl": "EPA przygotowuje się do zamknięcia swojej wyszukiwalnej bazy danych pod koniec grudnia. Decyzja ta budzi obawy badaczy o utratę dziesiątek tysięcy historycznych dokumentów."
+      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+      "link": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+      "summary": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and Best Buy. You can also buy it […]",
+      "published": "2026-12-15T20:30:00+00:00",
+      "title_pl": "Inteligentne kalendarze marki Skylight znów w najniższej cenie w tym roku",
+      "summary_pl": "15-calowy model inteligentnego kalendarza Skylight Calendar 2 powrócił do swojej rekordowo niskiej ceny. Urządzenie można kupić taniej w popularnych amerykańskich sklepach internetowych."
     },
     {
-      "title": "One label is about to change how you shop online",
-      "link": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
-      "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see on digital storefronts like Amazon. By June 1st, 2027, the agency […]",
-      "published": "2026-12-14T19:41:50+00:00",
-      "title_pl": "Nowe przepisy FCC mogą zmienić zasady zakupów w sklepach internetowych",
-      "summary_pl": "Federalna Komisja Łączności wprowadza zmiany, które mają ograniczyć sprzedaż niebezpiecznych i wadliwych produktów. Nowe regulacje wpłyną na oferty widoczne na platformach takich jak Amazon."
+      "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+      "link": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+      "summary": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version […]",
+      "published": "2026-12-15T19:33:05+00:00",
+      "title_pl": "Gra Grand Theft Auto VI na konsolę PlayStation 5 po raz pierwszy w obniżonej cenie",
+      "summary_pl": "Sklep internetowy Woot zaoferował cyfrowe kody do gry Grand Theft Auto VI na konsolę PlayStation 5 w promocyjnej cenie. To pierwsza obniżka kosztu zakupu tego tytułu dla użytkowników PS5."
     },
     {
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
-      "published": "2026-12-14T19:00:00+00:00",
-      "title_pl": "OpenAI zapowiada, że ChatGPT obsłuży komputer szybciej niż człowiek",
-      "summary_pl": "OpenAI aktualizuje aplikację dla komputerów Mac o funkcję Skydive sterowaną modelem GPT-6.1 Terra. Narzędzie ma klikać w aplikacje i wykonywać zadania znacznie szybciej od człowieka."
+      "title": "Bluesky gets an edit button",
+      "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+      "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images […]",
+      "published": "2026-12-15T19:15:36+00:00",
+      "title_pl": "Platforma Bluesky wprowadza przycisk edycji wpisów",
+      "summary_pl": "Bluesky testuje nową funkcję pozwalającą na edytowanie opublikowanych postów w wersji beta. Użytkownicy mają pięć minut na poprawienie błędów tekstowych po opublikowaniu wiadomości."
     },
     {
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
-      "published": "2026-12-14T18:32:19+00:00",
-      "title_pl": "Aktualizacja iOS 27.3 od Apple rozwija możliwości asystenta Siri",
-      "summary_pl": "Apple wydało system iOS 27.3, który wprowadza nowe funkcje sztucznej inteligencji dla Siri. Aktualizacja obejmuje także ulepszenia dla aplikacji Safari, Health oraz Apple TV."
+      "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
+      "link": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
+      "summary": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK). The terrific pair of wireless earbuds normally retail for $169.99, and the price has only dropped this […]",
+      "published": "2026-12-15T19:04:36+00:00",
+      "title_pl": "Świetne słuchawki douszne Soundcore Liberty 5 Pro w promocyjnej cenie",
+      "summary_pl": "Bezprzewodowe słuchawki Soundcore Liberty 5 Pro, znane z doskonałej jakości rozmów głosowych, zostały objęte zniżką. Urządzenie można kupić taniej w kilku dużych sklepach oraz bezpośrednio u producenta."
     }
   ],
   "kosmos": [
     {
-      "title": "NASA Invites Media to Boeing’s Starliner Launch",
-      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-      "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed […]",
-      "published": "2026-12-14T21:57:22+00:00",
-      "title_pl": "NASA zaprasza media na start misji Boeing Starliner",
-      "summary_pl": "Rozpoczęto akredytację mediów na bezzałogowy lot testowy statku Starliner na Międzynarodową Stację Kosmiczną. Misja zaplanowana na początek 2027 roku ma ocenić wydajność techniczną pojazdu."
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "link": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+      "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
+      "published": "2026-12-16T00:30:35+00:00",
+      "title_pl": "NASA docenia jesiennych stażystów oraz ich mentorów za wkład w badania",
+      "summary_pl": "Poprzez program edukacyjny NASA wyróżnia stażystów oraz mentorów za wybitne zaangażowanie i kreatywność. Program pomaga młodym talentom zdobywać cenne umiejętności techniczne przydatne w eksploracji kosmosu."
     },
     {
-      "title": "Cyclones Spinning in Opposite Directions",
-      "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-      "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn […]",
-      "published": "2026-12-14T19:08:48+00:00",
-      "title_pl": "Satelitarno zarejestrowane cyklony kręcące się w przeciwne strony",
-      "summary_pl": "Satelita NOAA-20 uchwycił dwa tropikalne cyklony wirujące obok siebie nad Oceanem Indyjskim. Burza Kaani na północ od równika poruszała się przeciwnie do wskazówek zegara, a Bertrand na południu zgodnie z nimi."
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. […]",
+      "published": "2026-12-15T18:21:41+00:00",
+      "title_pl": "NASA wyznacza harmonogram relokacji statku kosmicznego Crew-13 Dragon",
+      "summary_pl": "Członkowie załogi Międzynarodowej Stacji Kosmicznej przeniosą swój statek Dragon do innego portu dokującego. Operacja ma na celu zwolnienie modułu Harmony przed kolejnymi misjami kosmicznymi."
     },
     {
-      "title": "NASA Data to Discovery Challenge",
-      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-      "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
-      "published": "2026-12-14T14:44:48+00:00",
-      "title_pl": "Wyzwanie analityczne NASA Data to Discovery Challenge",
-      "summary_pl": "NASA zachęca badaczy do analizowania istniejących danych w celu ochrony zdrowia załogi. Wyniki mają pomóc w realizacji przyszłych misji księżycowych oraz marsjańskich."
+      "title": "Great Egret at NASA Kennedy",
+      "link": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+      "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]",
+      "published": "2026-12-15T16:32:13+00:00",
+      "title_pl": "Czapla wielka uchwycona nad terenami podmokłymi w ośrodku NASA Kennedy",
+      "summary_pl": "Na zdjęciu zrobionym nad rezerwatem dzikiej przyrody w pobliżu Centrum Kosmicznego im. Kennedy'ego uwieczniono lecącą czaplę wielką. Rezerwat jest domem dla setek gatunków ptaków wędrownych i rodzimych."
     },
     {
-      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-      "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-      "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the […]",
-      "published": "2026-12-14T05:05:00+00:00",
-      "title_pl": "Astronomiczne zdjęcie dnia przedstawia mgławicę Mewa",
-      "summary_pl": "Codzienna publikacja NASA prezentuje niezwykłe zdjęcie kosmosu wraz z profesjonalnym wyjaśnieniem astronoma. Tym razem wyróżniono fragment znany jako skrzydła Mgławicy Mewa."
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+      "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]",
+      "published": "2026-12-15T14:49:30+00:00",
+      "title_pl": "Sonda IMAP od NASA odkrywa nowe struktury na skraju Układu Słonecznego",
+      "summary_pl": "Misja IMAP pozwoliła odkryć nowe struktury i szczegóły dotyczące heliosfery, czyli gigantycznej tarczy chroniącej nasz układ planetarny przed kosmicznym promieniowaniem. Zebrane dane rzucają nowe światło na otaczającą nas przestrzeń."
     },
     {
-      "title": "Record Heat in California’s Coastal Waters",
-      "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-      "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
-      "published": "2026-12-14T05:01:00+00:00",
-      "title_pl": "Rekordowe upały w wodach przybrzeżnych u wybrzeży Kalifornii",
-      "summary_pl": "Pojawienie się zjawiska El Niño po długiej fali upałów morskich doprowadziło do rekordowo wysokich temperatur powierzchni oceanu. Zmiany te mocno wpłynęły na lokalne środowisko wodne."
+      "title": "Hubble Reveals the Darker Side of Star Formation",
+      "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+      "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+      "published": "2026-12-15T13:25:33+00:00",
+      "title_pl": "Kosmiczny Teleskop Hubble'a ukazuje mroczniejszą stronę formowania się gwiazd",
+      "summary_pl": "Nowe zdjęcie wykonane przez Teleskop Hubble'a przedstawia rzadko fotografowany obszar narodzin gwiazd w mgławicy Worek Węgla. Obraz ukazuje niezwykłe procesy zachodzące w tym ciemnym obłoku kosmicznym."
     },
     {
-      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-      "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-      "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan […]",
-      "published": "2026-12-13T16:59:26+00:00",
-      "title_pl": "Kazachstan dołącza do porozumień Artemis w rekordowym dla NASA roku",
-      "summary_pl": "Republika Kazachstanu stała się 79. sygnatariuszem porozumień Artemis. To już dwudziesty kraj, który w 2026 roku dołączył do koalicji współpracującej przy eksploracji kosmosu."
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Filaments on the […]",
+      "published": "2026-12-15T05:05:00+00:00",
+      "title_pl": "Astronomiczne Zdjęcie Dnia przedstawia włókna na wirującym Słońcu",
+      "summary_pl": "Codzienna publikacja NASA prezentuje fascynujące zdjęcie Słońca wraz z profesjonalnym opisem przygotowanym przez astronoma. Fotografia ukazuje szczegóły struktury naszej gwiazdy."
+    },
+    {
+      "title": "Many Shades of Lake Magadi",
+      "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "published": "2026-12-15T05:01:00+00:00",
+      "title_pl": "Niezwykłe odcienie kolorów słonego jeziora Magadi w Kenii",
+      "summary_pl": "Hipersalinowe jezioro położone w południowej Kenii mieni się różnorodnymi odcieniami różu, zieleni i czerwieni. Krajobraz ten tworzy unikalne widoki uchwyceni na fotografiach."
     }
   ]
 }
