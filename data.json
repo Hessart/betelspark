@@ -1,145 +1,145 @@
 {
-  "updated": "2026-12-19T14:27:00.360676+00:00",
+  "updated": "2026-12-20T14:42:49.789992+00:00",
   "ai": [
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "published": "2026-12-19T20:43:28+00:00",
+      "title_pl": "Pracownik FAA: Wprowadzenie sztucznej inteligencji frustruje kontrolerów lotu",
+      "summary_pl": "Pracownik Federalnej Administracji Lotnictwa twierdzi, że szybkie wdrożenie systemu AI o nazwie SMART sprawiło, że kontrolerzy czują się zagubieni i sfrustrowani."
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "published": "2026-12-19T20:05:57+00:00",
+      "title_pl": "Firma Anthropic ogranicza badania nad sztuczną inteligencją",
+      "summary_pl": "Przedstawiciele firmy Anthropic przyznali, że spodziewają się, iż ich podejście do badań nad AI nie spotka się z popularnością."
+    },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
       "published": "2026-12-18T23:43:27+00:00",
-      "title_pl": "Dlaczego nie powinniśmy bać się apokalipsy cyberbezpieczeństwa AI",
-      "summary_pl": "Znany inwestor zajmujący się sztuczną inteligencją twierdzi, że cyberbezpieczeństwo nie jest zagrożeniem, którego powinniśmy się obawiać w kontekście rozwoju AI."
+      "title_pl": "Ekspert inwestycyjny nie obawia się zagrożeń cybernetycznych ze strony AI",
+      "summary_pl": "Martin Casado, znany inwestor zajmujący się sztuczną inteligencją, twierdzi, że kwestie cyberbezpieczeństwa w ogóle go nie przerażają."
     },
     {
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
       "published": "2026-12-18T22:19:44+00:00",
-      "title_pl": "EFF wzywa Google do wyłączenia sztucznej inteligencji w wyszukiwarce",
-      "summary_pl": "Organizacja ds. praw cyfrowych stworzyła darmową wtyczkę do przeglądarek, która usuwa podsumowania generowane przez sztuczną inteligencję w Google i Bing."
+      "title_pl": "Organizacja EFF wzywa Google do wyłączenia sztucznej inteligencji w wyszukiwarce",
+      "summary_pl": "EFF chce, aby każdy mógł wyłączyć podsumowania AI, i wypuściła darmowe rozszerzenie usuwające je z wyszukiwarek Google oraz Bing."
     },
     {
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
       "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
       "published": "2026-12-18T20:48:26+00:00",
-      "title_pl": "Anthropic chce zwolnić rozwój AI, ale Wall Street stawia na przyspieszenie",
-      "summary_pl": "Wall Street prognozuje ogromne zyski dla Anthropic, mimo że firma i prawodawcy domagają się ograniczenia tempa rozwoju potężnych modeli sztucznej inteligencji."
+      "title_pl": "Anthropic chce wolniejszego rozwoju AI, podczas gdy Wall Street liczy na przyspieszenie",
+      "summary_pl": "Wall Street prognozuje ogromne zyski dla firmy Anthropic, mimo że ona sama oraz prawodawcy chcą ograniczyć tempo rozwoju potężnych modeli AI."
     },
     {
       "title": "OpenAI adds live video chat to ChatGPT",
       "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
       "published": "2026-12-18T16:00:00+00:00",
-      "title_pl": "OpenAI dodaje funkcję czatu wideo na żywo do ChatGPT",
-      "summary_pl": "Użytkownicy mogą pokazać ChatGPT otoczenie przez kamerę w telefonie, aby otrzymywać odpowiedzi oparte na tym, co widzi aplikacja."
-    },
-    {
-      "title": "Why people aren’t always on board with longevity research",
-      "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
-      "published": "2026-12-18T10:00:00+00:00",
-      "title_pl": "Dlaczego ludzie nie zawsze popierają badania nad długowiecznością",
-      "summary_pl": "Osoby doświadczające skutków starzenia chcą spowolnić ten proces, jednak w filmach i serialach takie starania zazwyczaj nie kończą się dobrze."
-    },
-    {
-      "title": "The shocking methane math of the data center boom",
-      "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
-      "published": "2026-12-18T10:00:00+00:00",
-      "title_pl": "Ogromny wzrost emisji metanu przez rozwój centrów danych dla AI",
-      "summary_pl": "W wyścigu po moc obliczeniową dla sztucznej inteligencji firmy technologiczne stawiają na silniki gazowe, które mogą znacznie zwiększyć emisję metanu."
-    },
-    {
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "published": "2026-12-18T01:32:25+00:00",
-      "title_pl": "Firma Thinking Machines uruchamia model AI czasu rzeczywistego",
-      "summary_pl": "Przedsiębiorstwo zaprezentowało swój zapowiadany model sztucznej inteligencji działający w czasie rzeczywistym w ramach ograniczonej wersji zapoznawczej."
+      "title_pl": "OpenAI dodaje do ChatGPT funkcję transmisji wideo na żywo",
+      "summary_pl": "Użytkownicy mogą pokazać ChatGPT otoczenie za pomocą aparatu w telefonie, aby otrzymywać odpowiedzi oparte na tym, co widzi sztuczna inteligencja."
     }
   ],
   "tech": [
+    {
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]",
+      "published": "2026-12-20T14:00:00+00:00",
+      "title_pl": "Oryginalne słuchawki Sonos Ace w świetnej cenie o 120 dolarów taniej",
+      "summary_pl": "Nowszy model Ace Ultra oferuje przesyłanie audio przez Wi-Fi ze głośników Sonos, podczas gdy starsze słuchawki Ace są ograniczone pod tym względem."
+    },
+    {
+      "title": "The US is supercharging car dependency",
+      "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the […]",
+      "published": "2026-12-20T13:00:00+00:00",
+      "title_pl": "Stany Zjednoczone zwiększają zależność od samochodów",
+      "summary_pl": "Cotygodniowy biuletyn technologiczny skupia się na kosztach związanych z posiadaniem samochodu i analizuje ten problem."
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "published": "2026-12-20T11:59:15+00:00",
+      "title_pl": "OpenAI twierdzi, że rozwiązało trudny problem matematyczny",
+      "summary_pl": "Firma ogłosiła rozwiązanie jednego z najtrudniejszych problemów matematycznych, z którym przez dziesięciolecia mierzący się najlepsi matematycy."
+    },
+    {
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]",
+      "published": "2026-12-19T18:00:00+00:00",
+      "title_pl": "Przecenione prezenty świąteczne, które wciąż można kupić",
+      "summary_pl": "Mimo końca Czarnego Piątku wiele popularnych pomysłów na prezenty świąteczne nadal można kupić w bardzo atrakcyjnych cenach."
+    },
+    {
+      "title": "The Verge’s 2026 holiday gift guide for kids",
+      "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]",
+      "published": "2026-12-19T15:00:00+00:00",
+      "title_pl": "Przewodnik prezentowy serwisu The Verge na 2026 rok dla dzieci",
+      "summary_pl": "Wybór idealnego podarunku dla dzieci bywa trudny ze względu na szybko zmieniające się trendy i różnorodne style zabawy."
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "published": "2026-12-19T15:00:00+00:00",
+      "title_pl": "Rok, w którym sztuczna inteligencja stała się lepsza, a sprzeciw wobec niej wzrosł",
+      "summary_pl": "Podsumowanie roku pokazuje, że modele AI stały się znacznie potężniejsze, zamieniając się z prostych chatbotów w zaawansowane agenty."
+    },
     {
       "title": "Of course AI can’t make GTA VI",
       "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
       "published": "2026-12-19T14:00:00+00:00",
-      "title_pl": "Sztuczna inteligencja nie mogła stworzyć gry GTA VI",
-      "summary_pl": "Największa gra wideo ostatnich lat jest wielkim osiągnięciem technicznym i kulturowym, które zostało w pełni stworzone przez ludzi."
-    },
-    {
-      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-      "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-      "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they […]",
-      "published": "2026-12-19T14:00:00+00:00",
-      "title_pl": "LG oraz inni producenci podejrzani o oszukiwanie w testach telewizorów",
-      "summary_pl": "W firmware telewizorów różnych marek, w tym LG, odkryto podejrzane odniesienia do testów pomiarowych serwisu Rtings."
-    },
-    {
-      "title": "Our favorite Installer things of 2026",
-      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
-      "published": "2026-12-19T13:00:00+00:00",
-      "title_pl": "Przegląd najciekawszych nowości technologicznych w serwisie Installer w 2026 roku",
-      "summary_pl": "Najnowsze wydanie przewodnika po najciekawszych rzeczach na świecie omawia m.in. sztuczną inteligencję oraz komputery."
-    },
-    {
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
-      "published": "2026-12-18T23:47:42+00:00",
-      "title_pl": "Obsługa aplikacji z Linuksa rozwiązuje jeden z największych problemów Googlebooks",
-      "summary_pl": "Urządzenia Googlebooks otrzymały w końcu pełną wersję przeglądarki Chrome przeznaczoną na komputery stacjonarne."
-    },
-    {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
-      "published": "2026-12-18T23:04:08+00:00",
-      "title_pl": "Sterowanie głosem Skydive w ChatGPT jest już dostępne na system Windows",
-      "summary_pl": "OpenAI udostępniło tryb sterowania głosem Skydive w aplikacji ChatGPT na komputery z systemem Windows oraz dla tańszych planów."
-    },
-    {
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "published": "2026-12-18T22:55:08+00:00",
-      "title_pl": "Stacja PBS wyciągnęła wnioski po utracie dostępu do 50 terabajtów danych",
-      "summary_pl": "Stacja telewizyjna straciła dostęp do swoich danych, ponieważ dostawca usług chmurowych przestał z nią współpracować."
-    },
-    {
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
-      "published": "2026-12-18T22:37:33+00:00",
-      "title_pl": "Amerykańskie urzędy chcą kontrolować przejmowanie talentów i technologii",
-      "summary_pl": "FTC i DOJ ogłosiły, że transakcje polegające na przejmowaniu talentów i technologii przez gigantów technologicznych muszą przechodzić przegląd antymonopolowy."
+      "title_pl": "Sztuczna inteligencja nie jest w stanie stworzyć gry GTA VI",
+      "summary_pl": "Największe dzieło kultury tego roku powstało dzięki pracy ludzi, a ogromny sukces gry GTA VI to zasługa starannie dopracowanych detali."
     }
   ],
   "kosmos": [
+    {
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
+      "published": "2026-12-20T05:05:00+00:00",
+      "title_pl": "Zdjęcie dnia NASA: Przesilenie i rok zachodów słońca w Kalifornii",
+      "summary_pl": "Astronomiczne zdjęcie dnia prezentuje fascynujące ujęcie kosmosu oraz zjawiska zachodzące na niebie z krótkim opisem naukowym."
+    },
     {
       "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
       "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]",
       "published": "2026-12-19T05:05:00+00:00",
-      "title_pl": "Astronomiczne Zdjęcie Dnia przedstawia panoramę solargraficzną",
-      "summary_pl": "Codzienne zdjęcie NASA prezentuje fascynujący wszechświat wraz z krótkim wyjaśnieniem napisanym przez profesjonalnego astronoma."
+      "title_pl": "Zdjęcie dnia NASA: Panorama otworkowa i solarygrafia",
+      "summary_pl": "Codzienne zdjęcie NASA przedstawia niezwykłą fotografię astronomiczną wraz z wyjaśnieniem przygotowanym przez profesjonalnego astronoma."
     },
     {
       "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
       "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
       "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
       "published": "2026-12-19T03:21:02+00:00",
-      "title_pl": "Dane wydajnościowe nowego stanowiska testowego dla samolotów pionowego startu",
-      "summary_pl": "Rozwój nowoczesnych statków powietrznych napotyka trudności, ponieważ obecne narzędzia projektowe nie są w pełni przetestowane dla takich konstrukcji."
+      "title_pl": "Dane wydajnościowe pierwszego testu platformy z ruchomymi skrzydłami",
+      "summary_pl": "Rozwój nowych statków powietrznych pionowego startu i lądowania napotyka trudności, ponieważ obecne narzędzia projektowe nie są w pełni przetestowane."
     },
     {
       "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
       "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
       "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
       "published": "2026-12-18T23:22:21+00:00",
-      "title_pl": "NASA ogłasza program innowacji i partnerstw w dziedzine małych satelitów",
-      "summary_pl": "Siedziba główna NASA opublikowała nowe zgłoszenie dotyczące badań i technologii kosmicznych w ramach programu na 2026 rok."
+      "title_pl": "NASA ogłasza program innowacji i partnerstw w dziedzinie małych satelitów",
+      "summary_pl": "Siedziba główna NASA opublikowała nowe zaproszenie do składania wniosków w ramach dyrekcji zajmującej się badaniami i technologią kosmiczną."
     },
     {
       "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
@@ -147,31 +147,23 @@
       "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
       "published": "2026-12-18T20:21:49+00:00",
       "title_pl": "Misja wspierana przez NASA przetestuje kriogeniczne technologie paliwowe",
-      "summary_pl": "Nadchodzący lot z Nowej Zelandii wyniesie ładunek mający na celu przetestowanie technologii zarządzania płynami kriogenicznymi na orbicie."
+      "summary_pl": "Nadchodzący start z Nowej Zelandii wyniesie w kosmos ładunek testujący technologie zarządzania superzimnymi płynami w warunkach orbity."
     },
     {
       "title": "NASA Takes Quantum Communications to Skies",
       "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
       "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]",
       "published": "2026-12-18T19:22:10+00:00",
-      "title_pl": "NASA przetestowała kwantową komunikację między samolotem a ziemią",
-      "summary_pl": "Eksperci z NASA przesłali pojedyncze cząstki światła między samolotem a stacją naziemną, co przybliża przyszłość bezpiecznej komunikacji kwantowej."
+      "title_pl": "NASA przenosi komunikację kwantową w przestrzeń powietrzną",
+      "summary_pl": "Eksperci NASA przesłali pojedyncze cząstki światła między samolotem a stacją naziemną, co przybliża przyszłość bezpiecznej łączności kwantowej."
     },
     {
       "title": "Space Station Festivities",
       "link": "https://www.nasa.gov/image-article/space-station-festivities/",
       "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
       "published": "2026-12-18T17:10:13+00:00",
-      "title_pl": "Świąteczne świętowanie astronautów na Międzynarodowej Stacji Kosmicznej",
-      "summary_pl": "Astronauci z różnych agencji kosmicznych pozowali do świątecznego portretu na pokładzie Międzynarodowej Stacji Kosmicznej."
-    },
-    {
-      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-      "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-      "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
-      "published": "2026-12-18T16:56:28+00:00",
-      "title_pl": "Sonda Dragonfly przygotowuje się do badania Tytana element po elemencie",
-      "summary_pl": "Instrumenty naukowe dla misji NASA Dragonfly trafiają do laboratorium, gdzie trwają prace nad montażem drona przed jego lotem na Tytana."
+      "title_pl": "Świąteczne świętowanie na Międzynarodowej Stacji Kosmicznej",
+      "summary_pl": "Astronauci przebywający na pokładzie Międzynarodowej Stacji Kosmicznej pozowali do świątecznego portretu w module Unity w grudniu 2026 roku."
     }
   ]
 }
