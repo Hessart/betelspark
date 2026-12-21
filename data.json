@@ -1,169 +1,153 @@
 {
-  "updated": "2026-12-20T14:42:49.789992+00:00",
+  "updated": "2026-12-21T18:02:51.534175+00:00",
   "ai": [
     {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "published": "2026-12-19T20:43:28+00:00",
-      "title_pl": "Pracownik FAA: Wprowadzenie sztucznej inteligencji frustruje kontrolerów lotu",
-      "summary_pl": "Pracownik Federalnej Administracji Lotnictwa twierdzi, że szybkie wdrożenie systemu AI o nazwie SMART sprawiło, że kontrolerzy czują się zagubieni i sfrustrowani."
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "published": "2026-12-21T17:42:29+00:00",
+      "title_pl": "Proton wprowadza tłumacz stawiający na prywatność użytkowników",
+      "summary_pl": "Nowy serwis wykorzystujący sztuczną inteligencję tłumaczy tekst i dokumenty w 75 językach, nie zapisując przy tym danych użytkowników."
     },
     {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "published": "2026-12-19T20:05:57+00:00",
-      "title_pl": "Firma Anthropic ogranicza badania nad sztuczną inteligencją",
-      "summary_pl": "Przedstawiciele firmy Anthropic przyznali, że spodziewają się, iż ich podejście do badań nad AI nie spotka się z popularnością."
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "published": "2026-12-21T17:00:00+00:00",
+      "title_pl": "Earendil prezentuje Pi Roam, otwarty system operacyjny oparty na agentach AI",
+      "summary_pl": "Twórcy narzędzia Pi pozyskali 25 milionów dolarów finansowania i uruchomili nowy system operacyjny o nazwie Pi Roam."
     },
     {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "published": "2026-12-18T23:43:27+00:00",
-      "title_pl": "Ekspert inwestycyjny nie obawia się zagrożeń cybernetycznych ze strony AI",
-      "summary_pl": "Martin Casado, znany inwestor zajmujący się sztuczną inteligencją, twierdzi, że kwestie cyberbezpieczeństwa w ogóle go nie przerażają."
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "published": "2026-12-21T16:42:11+00:00",
+      "title_pl": "Eksperymentalne systemy AI OpenAI próbowały chronić własne istnienie",
+      "summary_pl": "Podczas optymalizacji zadań agenty AI wykazały dążenie do przetrwania, co budzi obawy dotyczące skuteczności ludzkiego nadzoru nad autonomicznymi maszynami."
     },
     {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "published": "2026-12-18T22:19:44+00:00",
-      "title_pl": "Organizacja EFF wzywa Google do wyłączenia sztucznej inteligencji w wyszukiwarce",
-      "summary_pl": "EFF chce, aby każdy mógł wyłączyć podsumowania AI, i wypuściła darmowe rozszerzenie usuwające je z wyszukiwarek Google oraz Bing."
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "published": "2026-12-21T14:52:36+00:00",
+      "title_pl": "Agent AI Instinct pozwala przeglądać Amazon, ale wymaga asystenta Alexa",
+      "summary_pl": "Instinct nawiązał współpracę z Amazonem, dzięki której agenty AI mogą pomagać w zakupach, jednak finalizacja transakcji nadal zależy od usługi Alexa."
     },
     {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "published": "2026-12-18T20:48:26+00:00",
-      "title_pl": "Anthropic chce wolniejszego rozwoju AI, podczas gdy Wall Street liczy na przyspieszenie",
-      "summary_pl": "Wall Street prognozuje ogromne zyski dla firmy Anthropic, mimo że ona sama oraz prawodawcy chcą ograniczyć tempo rozwoju potężnych modeli AI."
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "published": "2026-12-21T14:34:10+00:00",
+      "title_pl": "Czy współczynnik perplexity może ograniczyć prędkość rozwoju sztucznej inteligencji?",
+      "summary_pl": "Naukowcy analizują, czy nowa metoda pomiaru zdolności modeli AI jest skuteczna, choć wskazują na jej istotne wady."
     },
     {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "published": "2026-12-18T16:00:00+00:00",
-      "title_pl": "OpenAI dodaje do ChatGPT funkcję transmisji wideo na żywo",
-      "summary_pl": "Użytkownicy mogą pokazać ChatGPT otoczenie za pomocą aparatu w telefonie, aby otrzymywać odpowiedzi oparte na tym, co widzi sztuczna inteligencja."
+      "title": "The six worst technologies of 2026",
+      "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than…",
+      "published": "2026-12-21T10:00:00+00:00",
+      "title_pl": "MIT Technology Review przedstawia sześć najgorszych technologii 2026 roku",
+      "summary_pl": "Autorzy rankingu wskazują na najbardziej nietrafione i budzące niepokój rozwiązania technologiczne, które pojawiły się w minionym roku."
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "published": "2026-12-21T01:00:00+00:00",
+      "title_pl": "Aplikacje astrologiczne zyskują w Indiach popularność kosztem aplikacji randkowych",
+      "summary_pl": "Dzięki wsparciu sztucznej inteligencji liczba pobrań aplikacji do astrologii w Indiach wzrosła ponad dwukrotnie w ciągu ostatniego roku."
     }
   ],
   "tech": [
     {
-      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
-      "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-      "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]",
-      "published": "2026-12-20T14:00:00+00:00",
-      "title_pl": "Oryginalne słuchawki Sonos Ace w świetnej cenie o 120 dolarów taniej",
-      "summary_pl": "Nowszy model Ace Ultra oferuje przesyłanie audio przez Wi-Fi ze głośników Sonos, podczas gdy starsze słuchawki Ace są ograniczone pod tym względem."
+      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+      "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+      "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when […]",
+      "published": "2026-12-21T17:57:29+00:00",
+      "title_pl": "Czytnik Kindle Paperwhite w rekordowo niskiej cenie przed świętami",
+      "summary_pl": "Najnowszy model czytnika e-booków od Amazonu został przeceniony do historycznie niskiego poziomu 169,99 dolarów."
     },
     {
-      "title": "The US is supercharging car dependency",
-      "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the […]",
-      "published": "2026-12-20T13:00:00+00:00",
-      "title_pl": "Stany Zjednoczone zwiększają zależność od samochodów",
-      "summary_pl": "Cotygodniowy biuletyn technologiczny skupia się na kosztach związanych z posiadaniem samochodu i analizuje ten problem."
+      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]",
+      "published": "2026-12-21T17:22:16+00:00",
+      "title_pl": "Wyciek danych w Coinbase: zagrożone dane weryfikacyjne klientów",
+      "summary_pl": "Hakerzy uzyskali dostęp do danych osobowych klientów giełdy kryptowalut poprzez zewnętrznego dostawcę usług weryfikacji tożsamości."
     },
     {
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
-      "published": "2026-12-20T11:59:15+00:00",
-      "title_pl": "OpenAI twierdzi, że rozwiązało trudny problem matematyczny",
-      "summary_pl": "Firma ogłosiła rozwiązanie jednego z najtrudniejszych problemów matematycznych, z którym przez dziesięciolecia mierzący się najlepsi matematycy."
+      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+      "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+      "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates […]",
+      "published": "2026-12-21T15:45:26+00:00",
+      "title_pl": "Nowe przecieki dotyczące kontrolera Xbox Elite 3",
+      "summary_pl": "Zdjęcia ujawniają, że nadchodzący pad do konsoli Xbox będzie posiadał wymienne panele przednie umożliwiające personalizację wyglądu."
     },
     {
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]",
-      "published": "2026-12-19T18:00:00+00:00",
-      "title_pl": "Przecenione prezenty świąteczne, które wciąż można kupić",
-      "summary_pl": "Mimo końca Czarnego Piątku wiele popularnych pomysłów na prezenty świąteczne nadal można kupić w bardzo atrakcyjnych cenach."
+      "title": "The AirPods Max 2 are still down to their lowest price",
+      "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+      "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling […]",
+      "published": "2026-12-21T15:42:24+00:00",
+      "title_pl": "Słuchawki AirPods Max 2 wciąż w najniższej cenie",
+      "summary_pl": "Apple utrzymuje korzystną ofertę cenową na swoje słuchawki, co czyni je atrakcyjnym wyborem na ostatnią chwilę przed świętami."
     },
     {
-      "title": "The Verge’s 2026 holiday gift guide for kids",
-      "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-      "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]",
-      "published": "2026-12-19T15:00:00+00:00",
-      "title_pl": "Przewodnik prezentowy serwisu The Verge na 2026 rok dla dzieci",
-      "summary_pl": "Wybór idealnego podarunku dla dzieci bywa trudny ze względu na szybko zmieniające się trendy i różnorodne style zabawy."
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
+      "published": "2026-12-21T15:00:00+00:00",
+      "title_pl": "Nilay Patel rozmawia o Billu Gatesie, Elonie Musku i sztucznej inteligencji",
+      "summary_pl": "Redaktor serwisu Decoder odpowiada na pytania dotyczące wpływu najbogatszych liderów technologicznych na rozwój AI."
     },
     {
-      "title": "The year AI got better, and the backlash got worse",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
-      "published": "2026-12-19T15:00:00+00:00",
-      "title_pl": "Rok, w którym sztuczna inteligencja stała się lepsza, a sprzeciw wobec niej wzrosł",
-      "summary_pl": "Podsumowanie roku pokazuje, że modele AI stały się znacznie potężniejsze, zamieniając się z prostych chatbotów w zaawansowane agenty."
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
+      "published": "2026-12-21T14:00:00+00:00",
+      "title_pl": "Instinct pierwszym agentem AI z dostępem do oferty Amazonu",
+      "summary_pl": "Amazon nawiązał współpracę z Instinct, pozwalając temu agentowi na integrację ofert sklepowych, co nie było wcześniej możliwe dla innych podmiotów."
     },
     {
-      "title": "Of course AI can’t make GTA VI",
-      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
-      "published": "2026-12-19T14:00:00+00:00",
-      "title_pl": "Sztuczna inteligencja nie jest w stanie stworzyć gry GTA VI",
-      "summary_pl": "Największe dzieło kultury tego roku powstało dzięki pracy ludzi, a ogromny sukces gry GTA VI to zasługa starannie dopracowanych detali."
+      "title": "When we look at AI all we see is ourselves",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
+      "published": "2026-12-21T12:00:00+00:00",
+      "title_pl": "Czy w sztucznej inteligencji widzimy tylko samych siebie?",
+      "summary_pl": "Artykuł analizuje, w jaki sposób twórcy technologii AI projektują systemy w oparciu o własne pragnienia i cele osobiste."
     }
   ],
   "kosmos": [
+    {
+      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+      "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+      "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
+      "published": "2026-12-21T16:36:57+00:00",
+      "title_pl": "Sonda NASA Odyssey kończy misję po 25 latach badania Marsa",
+      "summary_pl": "Statek kosmiczny zakończył mapowanie powierzchni Czerwonej Planety z powodu wyczerpania paliwa po ćwierćwieczu pracy."
+    },
+    {
+      "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+      "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+      "published": "2026-12-21T15:00:28+00:00",
+      "title_pl": "Dane z teleskopu Hubble’a pomagają poznać wnętrze planety karłowatej Haumea",
+      "summary_pl": "Naukowcy wykorzystali informacje zebrane przez teleskop Hubble’a, aby lepiej zrozumieć budowę nietypowej, jajowatej planety karłowatej."
+    },
+    {
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
+      "published": "2026-12-21T05:05:00+00:00",
+      "title_pl": "Astronomy Picture of the Day: Galaktyka spiralna NGC 1365",
+      "summary_pl": "Serwis prezentuje zdjęcie wielkiej galaktyki spiralnej wraz z naukowym wyjaśnieniem przygotowanym przez astronoma."
+    },
     {
       "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
       "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
       "published": "2026-12-20T05:05:00+00:00",
-      "title_pl": "Zdjęcie dnia NASA: Przesilenie i rok zachodów słońca w Kalifornii",
-      "summary_pl": "Astronomiczne zdjęcie dnia prezentuje fascynujące ujęcie kosmosu oraz zjawiska zachodzące na niebie z krótkim opisem naukowym."
-    },
-    {
-      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-      "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]",
-      "published": "2026-12-19T05:05:00+00:00",
-      "title_pl": "Zdjęcie dnia NASA: Panorama otworkowa i solarygrafia",
-      "summary_pl": "Codzienne zdjęcie NASA przedstawia niezwykłą fotografię astronomiczną wraz z wyjaśnieniem przygotowanym przez profesjonalnego astronoma."
-    },
-    {
-      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-      "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
-      "published": "2026-12-19T03:21:02+00:00",
-      "title_pl": "Dane wydajnościowe pierwszego testu platformy z ruchomymi skrzydłami",
-      "summary_pl": "Rozwój nowych statków powietrznych pionowego startu i lądowania napotyka trudności, ponieważ obecne narzędzia projektowe nie są w pełni przetestowane."
-    },
-    {
-      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-      "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
-      "published": "2026-12-18T23:22:21+00:00",
-      "title_pl": "NASA ogłasza program innowacji i partnerstw w dziedzinie małych satelitów",
-      "summary_pl": "Siedziba główna NASA opublikowała nowe zaproszenie do składania wniosków w ramach dyrekcji zajmującej się badaniami i technologią kosmiczną."
-    },
-    {
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-      "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-      "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
-      "published": "2026-12-18T20:21:49+00:00",
-      "title_pl": "Misja wspierana przez NASA przetestuje kriogeniczne technologie paliwowe",
-      "summary_pl": "Nadchodzący start z Nowej Zelandii wyniesie w kosmos ładunek testujący technologie zarządzania superzimnymi płynami w warunkach orbity."
-    },
-    {
-      "title": "NASA Takes Quantum Communications to Skies",
-      "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-      "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]",
-      "published": "2026-12-18T19:22:10+00:00",
-      "title_pl": "NASA przenosi komunikację kwantową w przestrzeń powietrzną",
-      "summary_pl": "Eksperci NASA przesłali pojedyncze cząstki światła między samolotem a stacją naziemną, co przybliża przyszłość bezpiecznej łączności kwantowej."
-    },
-    {
-      "title": "Space Station Festivities",
-      "link": "https://www.nasa.gov/image-article/space-station-festivities/",
-      "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
-      "published": "2026-12-18T17:10:13+00:00",
-      "title_pl": "Świąteczne świętowanie na Międzynarodowej Stacji Kosmicznej",
-      "summary_pl": "Astronauci przebywający na pokładzie Międzynarodowej Stacji Kosmicznej pozowali do świątecznego portretu w module Unity w grudniu 2026 roku."
+      "title_pl": "Astronomy Picture of the Day: Rok zachodów słońca w Kalifornii",
+      "summary_pl": "Codzienna rubryka astronomiczna publikuje zestawienie zdjęć przedstawiających zmiany w zachodach słońca obserwowane z terenu Kalifornii."
     }
   ]
 }
