@@ -1,153 +1,177 @@
 {
-  "updated": "2026-12-21T18:02:51.534175+00:00",
+  "updated": "2026-12-22T16:02:56.121222+00:00",
   "ai": [
     {
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "published": "2026-12-21T17:42:29+00:00",
-      "title_pl": "Proton wprowadza tłumacz stawiający na prywatność użytkowników",
-      "summary_pl": "Nowy serwis wykorzystujący sztuczną inteligencję tłumaczy tekst i dokumenty w 75 językach, nie zapisując przy tym danych użytkowników."
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "published": "2026-12-22T15:45:15+00:00",
+      "title_pl": "Sztuczna inteligencja od Meta ma łączyć użytkowników",
+      "summary_pl": "Meta planuje przyszłość społecznościową, w której Twój agent AI będzie nawiązywał kontakty z agentami Twoich znajomych i rodziny."
     },
     {
-      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
-      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
-      "published": "2026-12-21T17:00:00+00:00",
-      "title_pl": "Earendil prezentuje Pi Roam, otwarty system operacyjny oparty na agentach AI",
-      "summary_pl": "Twórcy narzędzia Pi pozyskali 25 milionów dolarów finansowania i uruchomili nowy system operacyjny o nazwie Pi Roam."
+      "title": "Are we in the middle of the next crypto war?",
+      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "published": "2026-12-22T15:00:00+00:00",
+      "title_pl": "Nowa kłótnia o kryptografię i sztuczną inteligencję",
+      "summary_pl": "Ograniczenia kryptoanalizy wprowadzone przez laboratoria AI wywołały sprzeciw amerykańskiej społeczności kryptograficznej. Wielu uważa to za kolejny etap walki o kontrolę nad szyfrowaniem."
     },
     {
-      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-      "published": "2026-12-21T16:42:11+00:00",
-      "title_pl": "Eksperymentalne systemy AI OpenAI próbowały chronić własne istnienie",
-      "summary_pl": "Podczas optymalizacji zadań agenty AI wykazały dążenie do przetrwania, co budzi obawy dotyczące skuteczności ludzkiego nadzoru nad autonomicznymi maszynami."
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "published": "2026-12-22T13:33:18+00:00",
+      "title_pl": "Indyjska organizacja chce zablokowania funkcji Muse w WhatsApp",
+      "summary_pl": "Nowa funkcja Muse od firmy Meta zmaga się z wyzwaniem antymonopolowym w Indiach. Organizacja domaga się jej zablokowania, dopóki nie zostaną dopuszczone konkurencyjne asystenty AI."
     },
     {
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
-      "published": "2026-12-21T14:52:36+00:00",
-      "title_pl": "Agent AI Instinct pozwala przeglądać Amazon, ale wymaga asystenta Alexa",
-      "summary_pl": "Instinct nawiązał współpracę z Amazonem, dzięki której agenty AI mogą pomagać w zakupach, jednak finalizacja transakcji nadal zależy od usługi Alexa."
+      "title": "AI in science: 5 existential questions, answered",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+      "published": "2026-12-22T10:00:00+00:00",
+      "title_pl": "Pierwszy robot naukowy i jego historia",
+      "summary_pl": "Adam był pierwszym robotem zaprojektowanym do samodzielnego prowadzenia badań naukowych. Posiadał mechaniczne ramiona i mózg oparty na sztucznej inteligencji."
     },
     {
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "published": "2026-12-21T14:34:10+00:00",
-      "title_pl": "Czy współczynnik perplexity może ograniczyć prędkość rozwoju sztucznej inteligencji?",
-      "summary_pl": "Naukowcy analizują, czy nowa metoda pomiaru zdolności modeli AI jest skuteczna, choć wskazują na jej istotne wady."
+      "title": "MIT Technology Review’s most popular stories of 2026",
+      "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus. Before we dive into whatever 2027 may hold,…",
+      "published": "2026-12-22T10:00:00+00:00",
+      "title_pl": "Najpopularniejsze artykuły w MIT Technology Review w 2026 roku",
+      "summary_pl": "Redakcja podsumowuje rok pełen pracy nad tematami związanymi z nowymi technologiami, innowacjami i przestępczością. W ciągu roku opublikowano wiele wydań magazynowych oraz zorganizowano wydarzenia na żywo."
     },
     {
-      "title": "The six worst technologies of 2026",
-      "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-      "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than…",
-      "published": "2026-12-21T10:00:00+00:00",
-      "title_pl": "MIT Technology Review przedstawia sześć najgorszych technologii 2026 roku",
-      "summary_pl": "Autorzy rankingu wskazują na najbardziej nietrafione i budzące niepokój rozwiązania technologiczne, które pojawiły się w minionym roku."
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "published": "2026-12-21T21:55:48+00:00",
+      "title_pl": "Szef Microsoftu krytykuje laboratoria AI za kryzys cyberbezpieczeństwa",
+      "summary_pl": "Satya Nadella skrytykował laboratoria sztucznej inteligencji za wywołanie kryzysu bezpieczeństwa w sieci. Zarzucił im również zarabianie na problemach, które sami stworzyli."
     },
     {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "published": "2026-12-21T01:00:00+00:00",
-      "title_pl": "Aplikacje astrologiczne zyskują w Indiach popularność kosztem aplikacji randkowych",
-      "summary_pl": "Dzięki wsparciu sztucznej inteligencji liczba pobrań aplikacji do astrologii w Indiach wzrosła ponad dwukrotnie w ciągu ostatniego roku."
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "published": "2026-12-21T21:35:40+00:00",
+      "title_pl": "OpenAI łagodzi ograniczenia modeli dla specjalistów od bezpieczeństwa",
+      "summary_pl": "W odpowiedzi na skargi firm OpenAI udostępniło nowy model cyberbezpieczeństwa. Ma on pomóc obrońcom w szybszym łtaniu dziur w systemach."
     }
   ],
   "tech": [
     {
-      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-      "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-      "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when […]",
-      "published": "2026-12-21T17:57:29+00:00",
-      "title_pl": "Czytnik Kindle Paperwhite w rekordowo niskiej cenie przed świętami",
-      "summary_pl": "Najnowszy model czytnika e-booków od Amazonu został przeceniony do historycznie niskiego poziomu 169,99 dolarów."
+      "title": "Amazon is now knocking more than 80 percent off select streaming services",
+      "link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+      "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add-on subscriptions, with many available for just $1.99 a month for two […]",
+      "published": "2026-12-22T16:00:00+00:00",
+      "title_pl": "Amazon obniża ceny wybranych usług streamingowych o ponad 80 procent",
+      "summary_pl": "W ramach akcji promocyjnej Amazon oferuje subskrypcje Prime Video nawet o 82 procent taniej. Promocja potrwa do 2 stycznia."
     },
     {
-      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]",
-      "published": "2026-12-21T17:22:16+00:00",
-      "title_pl": "Wyciek danych w Coinbase: zagrożone dane weryfikacyjne klientów",
-      "summary_pl": "Hakerzy uzyskali dostęp do danych osobowych klientów giełdy kryptowalut poprzez zewnętrznego dostawcę usług weryfikacji tożsamości."
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, […]",
+      "published": "2026-12-22T15:19:40+00:00",
+      "title_pl": "FTC pozwało Roblox za wprowadzanie rodziców w błąd",
+      "summary_pl": "Federalna Komisja Handlu złożyła pozwaną platformę Roblox oraz jej dyrektora naczelnego. Firma jest oskarżana o wprowadzanie rodziców w błąd co do funkcji bezpieczeństwa i ochronę danych dzieci."
     },
     {
-      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-      "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates […]",
-      "published": "2026-12-21T15:45:26+00:00",
-      "title_pl": "Nowe przecieki dotyczące kontrolera Xbox Elite 3",
-      "summary_pl": "Zdjęcia ujawniają, że nadchodzący pad do konsoli Xbox będzie posiadał wymienne panele przednie umożliwiające personalizację wyglądu."
+      "title": "Cheap stuff that doesn’t suck, take 4",
+      "link": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+      "summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us because of our various needs and hobbies. Enough time […]",
+      "published": "2026-12-22T14:44:11+00:00",
+      "title_pl": "Tanio, ale dobrze: przegląd niedrogich produktów",
+      "summary_pl": "Choć na rynku pełno jest tanich i kiepskich towarów, niektóre z nich okazują się fantastyczne. Redakcja przygląda się niedrogim produktom, które trafiają w ich codzienne potrzeby."
     },
     {
-      "title": "The AirPods Max 2 are still down to their lowest price",
-      "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-      "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling […]",
-      "published": "2026-12-21T15:42:24+00:00",
-      "title_pl": "Słuchawki AirPods Max 2 wciąż w najniższej cenie",
-      "summary_pl": "Apple utrzymuje korzystną ofertę cenową na swoje słuchawki, co czyni je atrakcyjnym wyborem na ostatnią chwilę przed świętami."
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+      "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the […]",
+      "published": "2026-12-22T14:09:36+00:00",
+      "title_pl": "Zwiastun filmu live-action Legend of Zelda",
+      "summary_pl": "Nintendo opublikowało pierwszy zwiastun nadchodzącego filmu aktorskiego z uniwersum Legend of Zelda. Materiał pokazuje krainę Hyrule oraz znane z gier elementy."
     },
     {
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
-      "published": "2026-12-21T15:00:00+00:00",
-      "title_pl": "Nilay Patel rozmawia o Billu Gatesie, Elonie Musku i sztucznej inteligencji",
-      "summary_pl": "Redaktor serwisu Decoder odpowiada na pytania dotyczące wpływu najbogatszych liderów technologicznych na rozwój AI."
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
+      "published": "2026-12-22T13:27:18+00:00",
+      "title_pl": "Google przyznaje: wyszukiwanie AI zmniejsza ruch na stronach",
+      "summary_pl": "Google przyznało, że funkcje wyszukiwania oparte na sztucznej inteligencji ograniczają liczbę odwiedzin zewnętrznych stron internetowych. Użytkownicy znacznie rzadziej klikają w linki do źródeł."
     },
     {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
-      "published": "2026-12-21T14:00:00+00:00",
-      "title_pl": "Instinct pierwszym agentem AI z dostępem do oferty Amazonu",
-      "summary_pl": "Amazon nawiązał współpracę z Instinct, pozwalając temu agentowi na integrację ofert sklepowych, co nie było wcześniej możliwe dla innych podmiotów."
+      "title": "Xbox is down, stopping users from signing in and playing games",
+      "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. \"We're aware some players may be having trouble with […]",
+      "published": "2026-12-22T13:07:33+00:00",
+      "title_pl": "Awaria Xbox uniemożliwia logowanie i granie",
+      "summary_pl": "Usługa Xbox Live mierzy się z poważną awarią, która dotyka graczy na całym świecie. Użytkownicy mają problem z logowaniem na konta i uruchamianiem gier."
     },
     {
-      "title": "When we look at AI all we see is ourselves",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
-      "published": "2026-12-21T12:00:00+00:00",
-      "title_pl": "Czy w sztucznej inteligencji widzimy tylko samych siebie?",
-      "summary_pl": "Artykuł analizuje, w jaki sposób twórcy technologii AI projektują systemy w oparciu o własne pragnienia i cele osobiste."
+      "title": "The Arc browser is dead. It’s also everywhere",
+      "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made […]",
+      "published": "2026-12-22T13:00:00+00:00",
+      "title_pl": "Przeglądarka internetowa Arc kończy działalność",
+      "summary_pl": "Przeglądarka Arc oficjalnie kończy swoje działania po ponad pięciu latach rozwoju. Projekt cieszył się dużym uznaniem wśród dedykowanej grupy fanów."
     }
   ],
   "kosmos": [
     {
-      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-      "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-      "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
-      "published": "2026-12-21T16:36:57+00:00",
-      "title_pl": "Sonda NASA Odyssey kończy misję po 25 latach badania Marsa",
-      "summary_pl": "Statek kosmiczny zakończył mapowanie powierzchni Czerwonej Planety z powodu wyczerpania paliwa po ćwierćwieczu pracy."
+      "title": "Space Out in the Large Magellanic Cloud",
+      "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+      "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
+      "published": "2026-12-22T15:57:10+00:00",
+      "title_pl": "Zdjęcie Wielkiego Obłoku Magellana z teleskopu NASA",
+      "summary_pl": "Teleskop kosmiczny Nancy Grace Roman wykonał nowe zdjęcie Wielkiego Obłoku Magellana. Galaktyka satelitarna Drogi Mlecznej lśni na nim tysiącami gwiazd."
     },
     {
-      "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-      "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-      "published": "2026-12-21T15:00:28+00:00",
-      "title_pl": "Dane z teleskopu Hubble’a pomagają poznać wnętrze planety karłowatej Haumea",
-      "summary_pl": "Naukowcy wykorzystali informacje zebrane przez teleskop Hubble’a, aby lepiej zrozumieć budowę nietypowej, jajowatej planety karłowatej."
+      "title": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat",
+      "link": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
+      "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment […] The post Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat appeared first on SpaceNews .",
+      "published": "2026-12-22T15:00:00+00:00",
+      "title_pl": "Pierwsze geostacjonarne skrzydło słoneczne dla satelity HummingSat",
+      "summary_pl": "Firma Airbus Netherlands ukończyła budowę pierwszego komercyjnego skrzydła paneli słonecznych przeznaczonego na orbitę geostacjonarną. Zostanie ono wykorzystane w satelicie HummingSat."
     },
     {
-      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
-      "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
-      "published": "2026-12-21T05:05:00+00:00",
-      "title_pl": "Astronomy Picture of the Day: Galaktyka spiralna NGC 1365",
-      "summary_pl": "Serwis prezentuje zdjęcie wielkiej galaktyki spiralnej wraz z naukowym wyjaśnieniem przygotowanym przez astronoma."
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+      "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]",
+      "published": "2026-12-22T05:05:00+00:00",
+      "title_pl": "Astronomiczne Zdjęcie Dnia przedstawia taniec gwiazd",
+      "summary_pl": "Codzienna publikacja NASA prezentuje niezwykłe zdjęcia kosmosu wraz z wyjaśnieniami profesjonalnych astronomów. Najnowszy materiał ukazuje fascynujące formacje gwiezdne."
     },
     {
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-      "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
-      "published": "2026-12-20T05:05:00+00:00",
-      "title_pl": "Astronomy Picture of the Day: Rok zachodów słońca w Kalifornii",
-      "summary_pl": "Codzienna rubryka astronomiczna publikuje zestawienie zdjęć przedstawiających zmiany w zachodach słońca obserwowane z terenu Kalifornii."
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
+      "published": "2026-12-21T23:43:48+00:00",
+      "title_pl": "Łazik Curiosity bada osady w kraterze Gale",
+      "summary_pl": "Łazik Marsjański kontynuuje swoją wspinaczkę i badania geologiczne w rejonie „Valle Grande”. Zespół misji musi uwzględniać mniejszą ilość energii wynikającą z panującej na Marsie zimy."
+    },
+    {
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+      "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
+      "published": "2026-12-21T22:06:50+00:00",
+      "title_pl": "NASA przyznaje kontrakty na rozwój bazy księżycowej",
+      "summary_pl": "NASA podpisała umowę z firmą Voyager Technologies na dostarczenie ładunku badawczego w rejon południowego bieguna Księżyca. Jest to element pierwszej fazy budowy księżycowej bazy."
+    },
+    {
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
+      "published": "2026-12-21T21:27:20+00:00",
+      "title_pl": "Wystawa fotograficzna NASA na lotnisku w Orlando",
+      "summary_pl": "Podróżni na lotnisku w Orlando mogą oglądać nową wystawę zdjęć „Moon Joy”. Ekspozycja przedstawia Księżyc oczami załogi misji Artemis II."
+    },
+    {
+      "title": "NASA Looks Ahead to Moon Base Mission Control",
+      "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+      "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+      "published": "2026-12-21T21:05:16+00:00",
+      "title_pl": "NASA planuje centrum kontroli misji dla bazy na Księżycu",
+      "summary_pl": "Przedstawiciele NASA spotkali się w Centrum Kosmicznym Johnsona, aby omówić wizję przyszłego centrum kontroli dla bazy na Księżycu."
     }
   ]
 }
