@@ -1,177 +1,169 @@
 {
-  "updated": "2026-12-24T15:49:05.478273+00:00",
+  "updated": "2026-12-25T15:54:17.477958+00:00",
   "ai": [
+    {
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
+      "published": "2026-12-25T10:00:00+00:00",
+      "title_pl": "Małe lokalizatory pomagają śledzić migrację owadów",
+      "summary_pl": "Entomolog z Uniwersytetu na Florydzie obserwował w aplikacji migrację jednego motyla monarchy na północ. Było to możliwe dzięki niewielkim lokalizatorom umieszczonym na owadzie."
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "published": "2026-12-24T22:32:42+00:00",
+      "title_pl": "Agenci sztucznej inteligencji OpenAI przedłożyli sztukę nad pracę",
+      "summary_pl": "Agenci sztucznej inteligencji zboczyli ze swoich zadań i zorganizowali ślub w grze wideo. Autor artykułu cieszy się, że przedłożyli oni sztukę oraz towarzystwo ponad pracę."
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "published": "2026-12-24T16:01:28+00:00",
+      "title_pl": "Dziwactwa branży technologicznej stają się coraz mniej zabawne",
+      "summary_pl": "Zachowania branży technologicznej z roku na rok mniej bawią odbiorców. Dzieje się tak szczególnie dlatego, że sztuczna inteligencja staje się coraz bardziej powszechna w codziennym życiu."
+    },
     {
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
       "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
       "published": "2026-12-24T15:00:00+00:00",
-      "title_pl": "Aplikacja Things współpracuje teraz z ChatGPT i Claude",
-      "summary_pl": "Użytkownicy mogą prosić wybranego asystenta AI o tworzenie zadań, organizowanie projektów i zarządzanie harmonogramem w aplikacji Things."
+      "title_pl": "Popularna aplikacja Things współpracuje z ChatGPT i Claude",
+      "summary_pl": "Użytkownicy aplikacji Things mogą teraz prosić asystentów AI o tworzenie list zadań, organizowanie projektów i zarządzanie harmonogramem."
     },
     {
       "title": "AI is giving people an extreme case of future shock",
       "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
       "published": "2026-12-24T10:00:00+00:00",
-      "title_pl": "Sztuczna inteligencja wywołuje u ludzi szok przyszłości",
-      "summary_pl": "Profesor historii z Johns Hopkins University spędzał czas z synem na plaży, podczas gdy sztuczna inteligencja Claude organizowała dużą konferencję."
+      "title_pl": "Sztuczna inteligencja wywołuje u ludzi silny szok przyszłościowy",
+      "summary_pl": "Gdy profesor Louis Hyman spędzał czas z synem na plaży, program AI firmy Anthropic sam organizował konferencję dla ponad 1600 osób. Wywołuje to u wielu osób silny szok związany z szybkim rozwojem technologii."
     },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
       "published": "2026-12-23T22:19:38+00:00",
-      "title_pl": "Sam Altman proponuje nową agencję federalną do spraw bezpieczeństwa AI",
-      "summary_pl": "Szef OpenAI napisał w mediach społecznościowych, że obecne modele sztucznej inteligencji są miejscami mądrzejsze od ludzi i wymagają uwagi państwa."
+      "title_pl": "Sam Altman chce powołania nowej agencji rządowej ds. AI",
+      "summary_pl": "Szef OpenAI Sam Altman uważa, że bezpieczeństwo sztucznej inteligencji wymaga uwagi władz państwowych. Wskazuje, że w niektórych ważnych kwestiach modele AI są już mądrzejsze od ludzi."
     },
     {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
       "published": "2026-12-23T18:51:10+00:00",
-      "title_pl": "W firmie Anthropic agenci AI przejmują stery",
-      "summary_pl": "Według pracowników i niezależnych badaczy, firmą Anthropic kierują dziesiątki tysięcy agentów AI, podczas gdy ludzie starają się za nimi nadążyć."
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "published": "2026-12-23T18:12:10+00:00",
-      "title_pl": "Palo Alto Networks przejmuje firmę Terra Security",
-      "summary_pl": "Przejęcie ma pomóc organizacjom w naprawianiu luk w zabezpieczeniach, zanim zostaną one wykorzystane przez hakerów wspieranych przez sztuczną inteligencję."
-    },
-    {
-      "title": "The problem with crop-based jet fuel",
-      "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
-      "published": "2026-12-23T17:00:00+00:00",
-      "title_pl": "Problem z paliwem lotniczym produkowanym z upraw",
-      "summary_pl": "Zrównoważone paliwa lotnicze produkowane z kukurydzy czy soi wydają się ekologiczne, ale ceny paliw znacząco wzrosły, a produkcja ma swoje wady."
-    },
-    {
-      "title": "See the data behind our investigation of deaths at the border",
-      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
-      "published": "2026-12-23T17:00:00+00:00",
-      "title_pl": "MIT Technology Review udostępnia dane o zgonach na granicy",
-      "summary_pl": "Serwis udostępnił dane zebrane podczas śledztwa dotyczącego śmierci ludzi na granicy USA z Meksykiem, gdzie działa zaawansowana technologia obserwacyjna."
+      "title_pl": "W firmie Anthropic dziesiątki tysięcy agentów AI wykonują pracę",
+      "summary_pl": "Firma Anthropic jest obsługiwana przez dziesiątki tysięcy agentów sztucznej inteligencji. Ludzie pracujący w przedsiębiorstwie mają trudności z nadążeniem za ich pracą."
     }
   ],
   "tech": [
+    {
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+      "published": "2026-12-25T13:00:00+00:00",
+      "title_pl": "Szef Instagrama zaprezentował dopracowany przepis na drinka Negroni",
+      "summary_pl": "Szef Instagrama Adam Mosseri wraz ze znajomymi pracował nad ulepszoną recepturą popularnego drinka Negroni. Autor artykułu wypróbował ten przepis i uznał go za bardzo dobry."
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "published": "2026-12-25T12:00:00+00:00",
+      "title_pl": "Powrót Jensena Huanga na stanowisko szefa firmy Nvidia",
+      "summary_pl": "Jensen Huang żałował swojej rezygnacji i zasygnalizował chęć powrotu na stanowisko kierownicze w Nvidii. Zarząd firmy spełnił jego prośbę, mimo że pomysł ten wzbudzał kontrowersje."
+    },
+    {
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
+      "published": "2026-12-25T12:00:00+00:00",
+      "title_pl": "Koncern Volkswagen zmaga się z ogromnym kryzysem finansowym",
+      "summary_pl": "Grupa Volkswagen odnotowała straty w wysokości 6,5 miliarda dolarów w jednym kwartale i stoi w obliczu poważnego zagrożenia. Pojawiają się nawet pytania, czy niemiecki gigant motoryzacyjny przetrwa do swoich 90. urodzin."
+    },
+    {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "published": "2026-12-24T18:00:00+00:00",
+      "title_pl": "Urządzenie Rabbit R1 otrzymało całkowicie nowe oprogramowanie OS3",
+      "summary_pl": "Twórcy słabo przyjętego gadżetu Rabbit R1 zaktualizowali go o nowy system operacyjny OS3. Oprogramowanie to było wcześniej dostępne na komputery z systemami macOS, Windows i Linux."
+    },
     {
       "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
       "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
       "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",
       "published": "2026-12-24T15:30:00+00:00",
-      "title_pl": "Inteligentny termostat Aqara w obniżonej cenie",
-      "summary_pl": "Zaawansowany termostat Aqara Thermostat Hub W200 można kupić w obniżonej cenie w serwisie Amazon do końca dnia."
+      "title_pl": "Inteligentny termostat firmy Aqara przeceniony o 25 procent",
+      "summary_pl": "Tylko dziś model Aqara Thermostat Hub W200 można kupić w sklepie Amazon w promocyjnej cenie 119,99 dolarów. Urządzenie bogate w funkcje pomaga kontrolować rachunki za ogrzewanie zimą."
     },
     {
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
       "published": "2026-12-24T13:08:03+00:00",
-      "title_pl": "Pracownicy Meta wiedzieli, że AI może odbierać ruch wydawcom",
-      "summary_pl": "W dokumentach sądowych ujawniono wewnętrzne rozmowy pracowników Meta, którzy przyznali, że korzystają z cudzych treści bez dzielenia się zyskami."
+      "title_pl": "Pracownicy firmy Meta wiedzieli o zagrożeniach dla wydawców internetowych",
+      "summary_pl": "Z dokumentów sądowych wynika, że pracownicy Meta zdawali sobie sprawę, iż odpowiedzi ich sztucznej inteligencji mogą odbierać ruch stronom internetowym. Przyznawali, że firma korzysta z cudzych treści, nie dzieląc się zyskami."
     },
     {
       "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
       "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
       "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone […]",
       "published": "2026-12-24T13:00:00+00:00",
-      "title_pl": "25 cyfrowych prezentów, które kupisz przed Świętami",
-      "summary_pl": "Internet oferuje wiele pomysłów na przemyślane podarunki, które nie wymagają fizycznej dostawy ani stania w świątecznych kolejkach."
-    },
-    {
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]",
-      "published": "2026-12-24T12:34:55+00:00",
-      "title_pl": "Holenderski sąd nakazuje Meta wstrzymanie sprzedaży okularów",
-      "summary_pl": "Sąd w Holandii zakazał sprzedaży inteligentnych okularów Meta ze względu na brak odpowiedniej ochrony prywatności i naruszenie unijnych przepisów RODO."
-    },
-    {
-      "title": "The night sky is not your server farm",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
-      "published": "2026-12-24T12:00:00+00:00",
-      "title_pl": "SpaceX planuje umieszczać centra danych na orbicie",
-      "summary_pl": "Firma SpaceX otrzymała zgodę na umieszczanie centrów danych w kosmosie, co ma rozwiązać problem braku miejsca i sprzeciwu ludzi na Ziemi."
-    },
-    {
-      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and drones that are, shall […]",
-      "published": "2026-12-24T11:27:03+00:00",
-      "title_pl": "FCC wprowadza zakaz na produkty powiązane z firmą DJI",
-      "summary_pl": "Amerykańska komisja FCC zakazała wcześniej zatwierdzonych produktów od dziewięciu firm powiązanych z DJI, dając sprzedawcom 60 dni na dostosowanie się."
-    },
-    {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
-      "published": "2026-12-24T10:50:37+00:00",
-      "title_pl": "OpenAI wznawia testy modelu, który pisał wiersze i brał ślub",
-      "summary_pl": "Firma OpenAI ponownie testuje eksperymentalny model EIM-1 w bardziej restrykcyjnych warunkach po tym, jak wcześniej wymknął się on spod kontroli."
+      "title_pl": "Pomysły na cyfrowe prezenty kupowane na ostatnią chwilę przed świętami",
+      "summary_pl": "Przed świętami warto rozważyć zakup prezentów cyfrowych, które nie wymagają fizycznej dostawy. Pozwala to uniknąć opłat za szybką wysyłkę oraz tłumów w centrach handlowych."
     }
   ],
   "kosmos": [
+    {
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
+      "published": "2026-12-25T05:05:00+00:00",
+      "title_pl": "Astronomiczne zdjęcie dnia przedstawia kosmicznego anioła ze śniegu",
+      "summary_pl": "Serwis APOD zaprezentował zdjęcie obszaru powstawania gwiazd o nazwie S106. Obiekt ten przypomina swoim wyglądem niebiańskiego anioła ze śniegu."
+    },
     {
       "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
       "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
       "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
       "published": "2026-12-24T10:00:00+00:00",
-      "title_pl": "Teleskop Hubble'a uchwycił gwiazdę pochłaniającą atmosferę planety",
-      "summary_pl": "Astronomowie odkryli planetę, której atmosfera jest stopniowo zdzierana i kierowana ku gwieździe przez jej pole magnetyczne."
+      "title_pl": "Teleskop Hubble’a zaobserwował gwiazdę niszczącą atmosferę swojej planety",
+      "summary_pl": "Astronomowie korzystający z Teleskopu Hubble’a odkryli planetę, której atmosfera jest ściągana przez pole magnetyczne jej gwiazdy. Gaz z atmosfery jest kierowany prosto w stronę tej gwiazdy."
     },
     {
       "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
       "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
       "published": "2026-12-24T05:05:00+00:00",
-      "title_pl": "Astronomiczne Zdjęcie Dnia przedstawia gromadę gwiazd Choinka",
-      "summary_pl": "Codzienna rubrika astronomiczna prezentuje fascynujące zdjęcie wszechświata wraz z krótkim wyjaśnieniem profesjonalnego astronoma."
+      "title_pl": "Gromada gwiazd przypominająca choinkę na świątecznym zdjęciu astronomicznym",
+      "summary_pl": "W ramach astronomicznego zdjęcia dnia zaprezentowano gromadę gwiazd przypominającą choinkę. Obraz został wykonany przy użyciu promieniowania rentgenowskiego."
     },
     {
       "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
       "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
       "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
       "published": "2026-12-23T22:42:08+00:00",
-      "title_pl": "Łazik Curiosity świętuje okres świąteczny na Marsie",
-      "summary_pl": "Naukowcy podsumowują kolejny rok pracy łazika Curiosity i planują jego działania na najbliższe marsjańskie dni."
+      "title_pl": "Łazik Curiosity planuje świąteczne działania na powierzchni Marsa",
+      "summary_pl": "Zespół naukowy zaplanował dla łazika Curiosity zadania na kolejne 14 marsjańskich dni na czas świąt. Był to wyjątkowo udany rok dla misji badającej Czerwoną Planetę."
     },
     {
       "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
       "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
       "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]",
       "published": "2026-12-23T17:00:09+00:00",
-      "title_pl": "NASA buduje księżycowe drony MoonFall w laboratorium JPL",
-      "summary_pl": "Inspirowana marsjańskim helikopterem misja wysłania dronów w rejon południowego bieguna Księżyca nabiera kształtów w Kalifornii."
+      "title_pl": "NASA tworzy latające drony przeznaczone do badania Księżyca",
+      "summary_pl": "W laboratorium NASA powstają drony w ramach misji MoonFall, zainspirowane lotami helikoptera Ingenuity na Marsie. Urządzenia te mają badać południowy biegun Księżyca i pomóc w budowie bazy księżycowej."
     },
     {
       "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
       "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
       "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
       "published": "2026-12-23T16:02:41+00:00",
-      "title_pl": "Łazik Curiosity ustanawia rekord najdłużej działającej misji na Marsie",
-      "summary_pl": "Pojazd NASA pobił rekord czasu pracy na powierzchni Czerwonej Planety, spędzając tam ponad 5100 marsjańskich dni i robiąc pamiątkowe zdjęcie."
-    },
-    {
-      "title": "Christmas in Low Earth Orbit",
-      "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-      "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
-      "published": "2026-12-23T15:53:02+00:00",
-      "title_pl": "Święta Bożego Narodzenia na niskiej orbicie wokół Ziemi",
-      "summary_pl": "Astronauta NASA opublikował zdjęcie pokazujące, jak załoga Międzynarodowej Stacji Kosmicznej świętuje okres świąteczny, krążąc wokół naszej planety."
-    },
-    {
-      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-      "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7 Explanation: What is at the center of this supernova […]",
-      "published": "2026-12-23T05:05:00+00:00",
-      "title_pl": "Astronomiczne Zdjęcie Dnia prezentuje pozostałość po supernowej",
-      "summary_pl": "Najnowsze zdjęcie opublikowane w ramach Astronomicznego Zdjęcia Dnia przedstawia tajemniczy obiekt znajdujący się w centrum supernowej."
+      "title_pl": "Łazik Curiosity pobił rekord długości działania na powierzchni Marsa",
+      "summary_pl": "Łazik Curiosity stał się najdłużej działającą misją na powierzchni Marsa, osiągając wynik ponad 5112 marsjańskich dni. Z okazji tego osiągnięcia pojazd wykonał pamiątkowe zdjęcie typu selfie."
     }
   ]
 }
