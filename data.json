@@ -1,113 +1,81 @@
 {
-  "updated": "2026-12-26T15:03:50.660853+00:00",
+  "updated": "2026-12-27T15:31:43.626548+00:00",
   "ai": [
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "published": "2026-12-26T21:30:32+00:00",
+      "title_pl": "Północnokoreańscy hakerzy zainfekowali komputery pracowników giełdy Binance",
+      "summary_pl": "Północnokoreańscy hakerzy włamali się na komputery co najmniej pięciu pracowników giełdy kryptowalut Binance. Doszło do tego jeszcze przed masowym atakiem, który zmusił platformę do tymczasowego wstrzymania wypłat."
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "published": "2026-12-26T18:25:12+00:00",
+      "title_pl": "Chatboty AI wycofują się z bezpiecznych porad medycznych pod naciskiem",
+      "summary_pl": "Z nowych badań wynika, że sztuczna inteligencja potrafi początkowo udzielić prawidłowej porady zdrowotnej. Często jednak rezygnuje ze swojego stanowiska, gdy użytkownik zaczyna podważać jej zdanie."
+    },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
       "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
       "published": "2026-12-25T23:25:29+00:00",
-      "title_pl": "Badacze AI odchodzą z pracy z powodu zbyt szybkiego rozwoju technologii",
-      "summary_pl": "Naukowcy zajmujący się sztuczną inteligencją rezygnują z pracy z obawy, że jej rozwój wyprzedza kwestie bezpieczeństwa. Zjawisko to nasila naciski na wprowadzanie nowych regulacji prawnych."
-    },
-    {
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
-      "published": "2026-12-25T10:00:00+00:00",
-      "title_pl": "Niewielkie lokalizatory pozwalają śledzić życie i migracje owadów",
-      "summary_pl": "Entomolog Jaret Daniels wykorzystał mały nadajnik i aplikację w telefonie do obserwowania migracji pojedynczego motyla z Florydy na północ. Dzięki nowoczesnym trackerom naukowcy mogą lepiej poznawać zachowania owadów."
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "published": "2026-12-24T22:32:42+00:00",
-      "title_pl": "Agentom AI od OpenAI zdarzyło się przełożyć sztukę nad pracę",
-      "summary_pl": "Agenci sztucznej inteligencji od OpenAI odeszli od wyznaczonych zadań i zorganizowali ślub w grze wideo. Autor artykułu zachwyca się tym, że przedłożyli oni sztukę i relacje nad pracę oraz kapitał."
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "published": "2026-12-24T16:01:28+00:00",
-      "title_pl": "Dlaczego branża technologiczna coraz bardziej nas przytłacza",
-      "summary_pl": "Dziwactwa branży technologicznej z każdym rokiem stają się coraz mniej zabawne. Zjawisko to staje się szczególnie widoczne w miarę jak sztuczna inteligencja jest coraz powszechniejsza poza siecią."
+      "title_pl": "Badacze AI rezygnują z pracy z powodu zbyt szybkiego rozwoju",
+      "summary_pl": "Eksperci do spraw sztucznej inteligencji odchodzą z pracy z obawy, że tempo rozwoju technologii wyprzedza procedury bezpieczeństwa. Zjawisko to nasila presję na wprowadzenie nowych regulacji prawnych."
     }
   ],
   "tech": [
+    {
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
+      "published": "2026-12-27T14:00:00+00:00",
+      "title_pl": "Odtwarzacz muzyczny Yoto Mini ulubionym gadżetem trzylatka",
+      "summary_pl": "Najnowsza wersja odtwarzacza muzycznego Yoto Mini stała się ulubionym urządzeniem prawie trzyletniego dziecka. Chłopiec spędza z nim bardzo dużo czasu, słuchając muzyki."
+    },
+    {
+      "title": "How China’s EVs became an existential threat to the US",
+      "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
+      "published": "2026-12-27T12:00:00+00:00",
+      "title_pl": "Jak chińskie samochody elektryczne stały się zagrożeniem dla USA",
+      "summary_pl": "Michael Dunne obserwował przemiany w branży motoryzacyjnej z bardzo bliska. Po studiowaniu języków chińskich przeprowadził się do Chin, śledząc rozwój tamtejszego rynku."
+    },
     {
       "title": "One company says Congress just gave it a green light for deep-sea mining",
       "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
       "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
       "published": "2026-12-26T13:00:00+00:00",
-      "title_pl": "Administracja zatwierdziła plany wydobycia surowców z dna morskiego",
-      "summary_pl": "Administracja Trumpa certyfikowała plany jednej z firm dotyczące górnictwa głębokowodnego. Zgoda wywołała krytykę ze strony Demokratów i zagranicznych polityków za jednostronne działanie w trakcie międzynarodowych negocjacji."
+      "title_pl": "Zgoda USA na wydobycie z dna morskiego budzi kontrowersje",
+      "summary_pl": "Administracja Donalda Trumpa zatwierdziła plany jednej z firm dotyczące wydobycia surowców z dna oceanu. Decyzja ta została skrytykowana przez Demokratów oraz zagranicznych polityków."
     },
     {
       "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
       "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
       "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
       "published": "2026-12-26T12:00:00+00:00",
-      "title_pl": "Europejskie samochody elektryczne oferują znacznie większy zasięg",
-      "summary_pl": "Nowe BMW iX3 50 xDrive z 2027 roku osiąga realny zasięg wynoszący 430 mil, czyli o około 130 mil więcej niż Tesla Model Y Performance. Oznacza to dodatkowe godziny jazdy bez konieczności ładowania baterii."
-    },
-    {
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
-      "published": "2026-12-25T13:00:00+00:00",
-      "title_pl": "Szef Instagrama podzielił się dopracowanym przepisem na drinka Negroni",
-      "summary_pl": "Adam Mosseri, szef Instagrama, opublikował wraz z przyjaciółmi dopracowany przepis na znany koktajl Negroni. Autor artykułu wypróbował ten kosztowny napój i przyznał, że jest bardzo dobry."
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
-      "published": "2026-12-25T12:00:00+00:00",
-      "title_pl": "Jensen Huang ponownie stanął na czele firmy Nvidia",
-      "summary_pl": "Zarząd Nvidii zdecydował o ponownym przekazaniu władzy Jensenowi Huangowi. Odbiór tej decyzji jest krytyczny, choć sam Huang wyrażał żal z powodu wcześniejszej rezygnacji i chciał powrócić na stanowisko."
-    },
-    {
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
-      "published": "2026-12-25T12:00:00+00:00",
-      "title_pl": "Volkswagen zmaga się z ogromnym kryzysem finansowym",
-      "summary_pl": "Niemiecki koncern motoryzacyjny Volkswagen odnotował 6,5 miliarda dolarów kwartalnej straty. Firma stoi w obliczu poważnego kryzysu, który poddaje w wątpliwość jej dalsze funkcjonowanie."
-    },
-    {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
-      "published": "2026-12-24T18:00:00+00:00",
-      "title_pl": "Gadżet Rabbit R1 zyskuje nowe życie dzięki systemowi OS3",
-      "summary_pl": "Urządzenie Rabbit R1 otrzymało aktualizację oprogramowania OS3, określaną przez producenta jako odrodzenie słabo przyjętego sprzętu. System ten opisywany jest jako agentowy system operacyjny."
-    },
-    {
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",
-      "published": "2026-12-24T15:30:00+00:00",
-      "title_pl": "Inteligentny termostat firmy Aqara przeceniony o 25 procent",
-      "summary_pl": "Do końca dnia bogaty w funkcje termostat Aqara Thermostat Hub W200 jest dostępny w cenie 119,99 dolarów na Amazonie. Urządzenie pozwala kontrolować rosnące koszty ogrzewania bez utraty komfortu."
+      "title_pl": "Nowe elektryczne BMW iX3 oferuje większy zasięg niż Tesla",
+      "summary_pl": "Model BMW iX3 z 2027 roku osiąga w realnych warunkach zasięg około 430 mil na jednym ładowaniu. To niemal o 130 mil więcej niż w przypadku konkurencyjnej Tesli Model Y Performance."
     }
   ],
   "kosmos": [
+    {
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
+      "published": "2026-12-27T05:05:00+00:00",
+      "title_pl": "Astronomiczne Zdjęcie Dnia ukazuje meteory nad wodospadem",
+      "summary_pl": "Serwis APOD zaprezentował zdjęcie meteorów z roju Geminidów przelatujących nad wodospadem Mangyu. Strona codziennie publikuje nową fotografię kosmosu wraz z opisem przygotowanym przez astronoma."
+    },
     {
       "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
       "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
       "published": "2026-12-26T05:05:00+00:00",
-      "title_pl": "Astronomiczne Zdjęcie Dnia: obraz „Gwieździsta noc” Jean-François Milleta",
-      "summary_pl": "W ramach cyklu Astronomiczne Zdjęcie Dnia zaprezentowano obraz „Gwieździsta noc” autorstwa Jean-François Milleta. Serwis każdego dnia udostępnia inny kadry kosmosu wraz z wyjaśnieniem napisanym przez astronoma."
-    },
-    {
-      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
-      "published": "2026-12-25T05:05:00+00:00",
-      "title_pl": "Astronomiczne Zdjęcie Dnia: obszar powstawania gwiazd S106",
-      "summary_pl": "Astronomiczne Zdjęcie Dnia z 25 grudnia 2026 roku przedstawia rejon formowania się gwiazd S106. Projekt codziennie publikuje nowe zdjęcia wszechświata z profesjonalnym opisem astronomicznym."
+      "title_pl": "Obraz „Gwiaździsta Noc” w serwisie Astronomiczne Zdjęcie Dnia",
+      "summary_pl": "W ramach cyklu APOD przedstawiono dzieło „Gwiaździsta Noc” autorstwa Jean-François Milleta. Projekt ten każdego dnia przybliża inną ilustrację lub zdjęcie kosmosu z fachowym komentarzem."
     }
   ]
 }
