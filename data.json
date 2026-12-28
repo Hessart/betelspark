@@ -1,81 +1,153 @@
 {
-  "updated": "2026-12-27T15:31:43.626548+00:00",
+  "updated": "2026-12-28T19:17:35.336946+00:00",
   "ai": [
+    {
+      "title": "This invisible light could make indoor air safer",
+      "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
+      "published": "2026-12-28T10:00:00+00:00",
+      "title_pl": "Niewidzialne światło może oczyścić powietrze w budynkach",
+      "summary_pl": "Specjalne lampy emitujące niewidzialne światło ultrafioletowe mogą niszczyć wirusy grypy unoszące się w powietrzu, zanim ktoś je wdycha."
+    },
+    {
+      "title": "What’s next in space for 2027",
+      "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
+      "published": "2026-12-28T10:00:00+00:00",
+      "title_pl": "Przyszłość pod znakiem kosmosu: co przyniesie 2027 rok",
+      "summary_pl": "W 2027 roku przypada 70. rocznica wystrzelenia Sputnika 1, pierwszego sztucznego satelity Ziemi zbudowanego przez ZSRR."
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "published": "2026-12-27T22:15:00+00:00",
+      "title_pl": "Ostrzeżenie Trumpa przed ustawą o eksporcie czipów",
+      "summary_pl": "Donald Trump ostrzegł Republikanów, że nowe ograniczenia eksportu czipów do Tajwanu mogą doprowadzić do wybuchu trzeciej wojny światowej."
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "published": "2026-12-27T19:32:22+00:00",
+      "title_pl": "Google dodaje zabezpieczenia do modelu Gemini",
+      "summary_pl": "Firma wprowadza ograniczenia, aby sztuczna inteligencja nie osłabiała systemów kryptograficznych."
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "published": "2026-12-27T17:00:00+00:00",
+      "title_pl": "Region Azji i Pacyfiku w obliczu cyberzagrożeń pod koniec 2026 roku",
+      "summary_pl": "Koniec 2026 roku przynosi wysoki poziom gotowości cybernetycznej w Azji po ataku na chiński sektor płatniczy i wyciekach danych."
+    },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "published": "2026-12-26T21:30:32+00:00",
-      "title_pl": "Północnokoreańscy hakerzy zainfekowali komputery pracowników giełdy Binance",
-      "summary_pl": "Północnokoreańscy hakerzy włamali się na komputery co najmniej pięciu pracowników giełdy kryptowalut Binance. Doszło do tego jeszcze przed masowym atakiem, który zmusił platformę do tymczasowego wstrzymania wypłat."
-    },
-    {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "published": "2026-12-26T18:25:12+00:00",
-      "title_pl": "Chatboty AI wycofują się z bezpiecznych porad medycznych pod naciskiem",
-      "summary_pl": "Z nowych badań wynika, że sztuczna inteligencja potrafi początkowo udzielić prawidłowej porady zdrowotnej. Często jednak rezygnuje ze swojego stanowiska, gdy użytkownik zaczyna podważać jej zdanie."
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "published": "2026-12-25T23:25:29+00:00",
-      "title_pl": "Badacze AI rezygnują z pracy z powodu zbyt szybkiego rozwoju",
-      "summary_pl": "Eksperci do spraw sztucznej inteligencji odchodzą z pracy z obawy, że tempo rozwoju technologii wyprzedza procedury bezpieczeństwa. Zjawisko to nasila presję na wprowadzenie nowych regulacji prawnych."
+      "title_pl": "Hakerzy z Korei Północnej wykorzystują sztuczną inteligencję",
+      "summary_pl": "Północnokoreańscy hakerzy użyli sztucznej inteligencji i socjotechniki do przeprowadzenia cyberataków i kradzieży kryptowalut."
     }
   ],
   "tech": [
     {
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
-      "published": "2026-12-27T14:00:00+00:00",
-      "title_pl": "Odtwarzacz muzyczny Yoto Mini ulubionym gadżetem trzylatka",
-      "summary_pl": "Najnowsza wersja odtwarzacza muzycznego Yoto Mini stała się ulubionym urządzeniem prawie trzyletniego dziecka. Chłopiec spędza z nim bardzo dużo czasu, słuchając muzyki."
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price […]",
+      "published": "2026-12-28T17:16:06+00:00",
+      "title_pl": "Apple Watch Series 12 w promocyjnej cenie przed nowym rokiem",
+      "summary_pl": "Popularny smartwatch firmy Apple można obecnie kupić w wielu sklepach o 100 dolarów taniej."
     },
     {
-      "title": "How China’s EVs became an existential threat to the US",
-      "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
-      "published": "2026-12-27T12:00:00+00:00",
-      "title_pl": "Jak chińskie samochody elektryczne stały się zagrożeniem dla USA",
-      "summary_pl": "Michael Dunne obserwował przemiany w branży motoryzacyjnej z bardzo bliska. Po studiowaniu języków chińskich przeprowadził się do Chin, śledząc rozwój tamtejszego rynku."
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no […]",
+      "published": "2026-12-28T15:46:39+00:00",
+      "title_pl": "Strony internetowe Springer Nature nie działają po cyberataku",
+      "summary_pl": "Wydawnictwo poinformowało o awarii swoich serwisów, takich jak Nature czy BioMed Central, spowodowanej wykrytym atakiem hakerskim."
     },
     {
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
-      "published": "2026-12-26T13:00:00+00:00",
-      "title_pl": "Zgoda USA na wydobycie z dna morskiego budzi kontrowersje",
-      "summary_pl": "Administracja Donalda Trumpa zatwierdziła plany jednej z firm dotyczące wydobycia surowców z dna oceanu. Decyzja ta została skrytykowana przez Demokratów oraz zagranicznych polityków."
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+      "published": "2026-12-28T15:13:10+00:00",
+      "title_pl": "Donald Trump pozwala wejść w życie ustawie o eksporcie sztucznej inteligencji",
+      "summary_pl": "Prezydent USA odmówił podpisania ustawy ograniczającej dostęp Chin do zaawansowanych czipów AI, ale pozwoli jej wejść w życie."
     },
     {
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
-      "published": "2026-12-26T12:00:00+00:00",
-      "title_pl": "Nowe elektryczne BMW iX3 oferuje większy zasięg niż Tesla",
-      "summary_pl": "Model BMW iX3 z 2027 roku osiąga w realnych warunkach zasięg około 430 mil na jednym ładowaniu. To niemal o 130 mil więcej niż w przypadku konkurencyjnej Tesli Model Y Performance."
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But […]",
+      "published": "2026-12-28T14:00:00+00:00",
+      "title_pl": "Amazon prezentuje nowy inteligentny ekran Echo Show 16",
+      "summary_pl": "Urządzenie pomaga w organizacji życia rodziny, służy jako panel sterowania domem i oferuje nową wersję asystenta Alexa Plus."
+    },
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "published": "2026-12-28T13:00:38+00:00",
+      "title_pl": "Rok 2026 zmienił podejście do cyfrowego bezpieczeństwa",
+      "summary_pl": "Sztuczna inteligencja odegrała kluczową i zróżnicowaną rolę w dzisiejszych systemach bezpieczeństwa."
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+      "published": "2026-12-28T13:00:00+00:00",
+      "title_pl": "Czas oddać skrzynkę mailową pod opiekę sztucznej inteligencji",
+      "summary_pl": "Codzienne zarządzanie pocztą elektroniczną stało się uciążliwym zadaniem, z którym AI może pomóc użytkownikom."
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+      "published": "2026-12-28T12:30:00+00:00",
+      "title_pl": "Jak sztuczna inteligencja podważyła zaufanie do tekstu pisanego",
+      "summary_pl": "Teksty generowane przez AI pojawiają się wszędzie, co prowadzi do kontrowersji wokół publikacji książkowych i literackich nagród."
     }
   ],
   "kosmos": [
+    {
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+      "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+      "published": "2026-12-28T15:25:51+00:00",
+      "title_pl": "Program CSDA ocenia komercyjne dane satelitarne",
+      "summary_pl": "Eksperci programu CSDA dokładnie sprawdzają dokładność i przydatność danych pozyskiwanych z komercyjnych satelitów."
+    },
+    {
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
+      "published": "2026-12-28T15:13:01+00:00",
+      "title_pl": "Kosmiczny Teleskop Jamesa Webba ukazuje ukryte gwiazdy",
+      "summary_pl": "Nowe zdjęcie przedstawia gromadę gwiazd NGC 602 w Małym Obłoku Magellana, gdzie procesy gwiazdotwórcze rozpoczęły się miliony lat temu."
+    },
+    {
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+      "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
+      "published": "2026-12-28T05:05:00+00:00",
+      "title_pl": "Zjawiska optyczne nad Manitobą na zdjęciu dnia NASA",
+      "summary_pl": "Astronomiczne zdjęcie dnia pokazuje koronę księżycową, halo oraz łuki widoczne na niebie nad kanadyjską prowincją."
+    },
+    {
+      "title": "Counting Down to 2027: Four",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+      "summary": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+      "published": "2026-12-28T05:01:00+00:00",
+      "title_pl": "Dolina rzeki Bear przypominająca cyfrę cztery",
+      "summary_pl": "Zakola i dopływy rzeki Bear River na granicy Utah i Wyoming układają się w kształt cyfry cztery."
+    },
     {
       "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
       "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
       "published": "2026-12-27T05:05:00+00:00",
-      "title_pl": "Astronomiczne Zdjęcie Dnia ukazuje meteory nad wodospadem",
-      "summary_pl": "Serwis APOD zaprezentował zdjęcie meteorów z roju Geminidów przelatujących nad wodospadem Mangyu. Strona codziennie publikuje nową fotografię kosmosu wraz z opisem przygotowanym przez astronoma."
-    },
-    {
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-      "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
-      "published": "2026-12-26T05:05:00+00:00",
-      "title_pl": "Obraz „Gwiaździsta Noc” w serwisie Astronomiczne Zdjęcie Dnia",
-      "summary_pl": "W ramach cyklu APOD przedstawiono dzieło „Gwiaździsta Noc” autorstwa Jean-François Milleta. Projekt ten każdego dnia przybliża inną ilustrację lub zdjęcie kosmosu z fachowym komentarzem."
+      "title_pl": "Meteoroidy z rodu Geminidów nad wodospadem Mangyu",
+      "summary_pl": "Astronomiczne zdjęcie dnia przedstawia różnorodne meteory przelatujące nad malowniczym wodospadem."
     }
   ]
 }
