@@ -1,153 +1,177 @@
 {
-  "updated": "2026-12-28T19:17:35.336946+00:00",
+  "updated": "2026-12-29T16:42:54.462885+00:00",
   "ai": [
     {
-      "title": "This invisible light could make indoor air safer",
-      "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
-      "published": "2026-12-28T10:00:00+00:00",
-      "title_pl": "Niewidzialne światło może oczyścić powietrze w budynkach",
-      "summary_pl": "Specjalne lampy emitujące niewidzialne światło ultrafioletowe mogą niszczyć wirusy grypy unoszące się w powietrzu, zanim ktoś je wdycha."
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "published": "2026-12-29T16:05:00+00:00",
+      "title_pl": "Nvidia inwestuje fortunę w ponad 100 startupów AI",
+      "summary_pl": "Producent chipów Nvidia przeznaczył swoje zyski na inwestycje w ponad 100 startupów zajmujących się sztuczną inteligencją i robotyką."
     },
     {
-      "title": "What’s next in space for 2027",
-      "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
-      "published": "2026-12-28T10:00:00+00:00",
-      "title_pl": "Przyszłość pod znakiem kosmosu: co przyniesie 2027 rok",
-      "summary_pl": "W 2027 roku przypada 70. rocznica wystrzelenia Sputnika 1, pierwszego sztucznego satelity Ziemi zbudowanego przez ZSRR."
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "published": "2026-12-29T15:45:00+00:00",
+      "title_pl": "Rok 2027: tańsza sztuczna inteligencja i wyższe koszty budowy",
+      "summary_pl": "Eksperci przewidują, że w 2027 roku korzystanie z AI stanie się tańsze, mimo że tworzenie nowej infrastruktury będzie wymagać znacznie większych nakładów finansowych."
     },
     {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "published": "2026-12-27T22:15:00+00:00",
-      "title_pl": "Ostrzeżenie Trumpa przed ustawą o eksporcie czipów",
-      "summary_pl": "Donald Trump ostrzegł Republikanów, że nowe ograniczenia eksportu czipów do Tajwanu mogą doprowadzić do wybuchu trzeciej wojny światowej."
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…",
+      "published": "2026-12-29T10:00:00+00:00",
+      "title_pl": "Jak szukamy życia poza Ziemią?",
+      "summary_pl": "Artykuł wyjaśnia, jak nauka i technologia pomagają nam w poszukiwaniu śladów życia we wszechświecie, wspominając historyczne misje na Marsa."
     },
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "published": "2026-12-27T19:32:22+00:00",
-      "title_pl": "Google dodaje zabezpieczenia do modelu Gemini",
-      "summary_pl": "Firma wprowadza ograniczenia, aby sztuczna inteligencja nie osłabiała systemów kryptograficznych."
+      "title": "Four predictions for cybersecurity in 2027",
+      "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
+      "published": "2026-12-29T10:00:00+00:00",
+      "title_pl": "Cztery prognozy dotyczące cyberbezpieczeństwa na rok 2027",
+      "summary_pl": "Końcówka 2026 roku przyniosła falę poważnych awarii i ataków hakerskich, co zmusza do przygotowania się na wyzwania w dziedzinie bezpieczeństwa w 2027 roku."
     },
     {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "published": "2026-12-27T17:00:00+00:00",
-      "title_pl": "Region Azji i Pacyfiku w obliczu cyberzagrożeń pod koniec 2026 roku",
-      "summary_pl": "Koniec 2026 roku przynosi wysoki poziom gotowości cybernetycznej w Azji po ataku na chiński sektor płatniczy i wyciekach danych."
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "published": "2026-12-28T22:30:28+00:00",
+      "title_pl": "Więcej pracy przy poprawianiu luk w zabezpieczeniach AI",
+      "summary_pl": "Sztuczna inteligencja zmienia rynek pracy, ograniczając zatrudnienie młodszych programistów, ale jednocześnie tworząc zapotrzebowanie na specjalistów od cyberbezpieczeństwa."
     },
     {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "published": "2026-12-26T21:30:32+00:00",
-      "title_pl": "Hakerzy z Korei Północnej wykorzystują sztuczną inteligencję",
-      "summary_pl": "Północnokoreańscy hakerzy użyli sztucznej inteligencji i socjotechniki do przeprowadzenia cyberataków i kradzieży kryptowalut."
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "published": "2026-12-28T21:27:00+00:00",
+      "title_pl": "Czy prosta gra może kontrolować modele AI?",
+      "summary_pl": "Platforma Perplexity testuje nową metodę dokładnego mierzenia możliwości nowoczesnych modeli sztucznej inteligencji."
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "published": "2026-12-28T20:33:01+00:00",
+      "title_pl": "Pięć lekcji dla twórców startupów AI na 2027 rok",
+      "summary_pl": "Doświadczeni przedsiębiorcy radzą, jak zachować konkurencyjność na rynku zdominowanym przez gigantów takich jak OpenAI czy Anthropic."
     }
   ],
   "tech": [
     {
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price […]",
-      "published": "2026-12-28T17:16:06+00:00",
-      "title_pl": "Apple Watch Series 12 w promocyjnej cenie przed nowym rokiem",
-      "summary_pl": "Popularny smartwatch firmy Apple można obecnie kupić w wielu sklepach o 100 dolarów taniej."
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy. Other colors are also on sale for $10 […]",
+      "published": "2026-12-29T16:30:00+00:00",
+      "title_pl": "Słuchawki Beats Powerbeats Pro 2 w rekordowo niskiej cenie",
+      "summary_pl": "Popularne słuchawki sportowe Beats Powerbeats Pro 2 zostały przecenione o 80 dolarów w ramach wyprzedaży kończącej rok."
     },
     {
-      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-      "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no […]",
-      "published": "2026-12-28T15:46:39+00:00",
-      "title_pl": "Strony internetowe Springer Nature nie działają po cyberataku",
-      "summary_pl": "Wydawnictwo poinformowało o awarii swoich serwisów, takich jak Nature czy BioMed Central, spowodowanej wykrytym atakiem hakerskim."
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light […]",
+      "published": "2026-12-29T16:04:50+00:00",
+      "title_pl": "Wooting zapowiada nową pełnowymiarową klawiaturę na 2027 rok",
+      "summary_pl": "Firma Wooting ogłosiła premierę modelu 100HE, swojej nowej pełnowymiarowej klawiatury, która trafi na rynek w trzecim kwartale 2027 roku."
     },
     {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
-      "published": "2026-12-28T15:13:10+00:00",
-      "title_pl": "Donald Trump pozwala wejść w życie ustawie o eksporcie sztucznej inteligencji",
-      "summary_pl": "Prezydent USA odmówił podpisania ustawy ograniczającej dostęp Chin do zaawansowanych czipów AI, ale pozwoli jej wejść w życie."
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some time. The buttons, joysticks, and triggers are excellent, and there […]",
+      "published": "2026-12-29T14:00:00+00:00",
+      "title_pl": "Aeon Pro: zaawansowany kontroler dla wymagających graczy",
+      "summary_pl": "SteelSeries zaskoczyło fanów nowym kontrolerem Aeon Pro, który wyróżnia się bardzo dobrą jakością wykonania przycisków i joysticków."
     },
     {
-      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-      "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But […]",
-      "published": "2026-12-28T14:00:00+00:00",
-      "title_pl": "Amazon prezentuje nowy inteligentny ekran Echo Show 16",
-      "summary_pl": "Urządzenie pomaga w organizacji życia rodziny, służy jako panel sterowania domem i oferuje nową wersję asystenta Alexa Plus."
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the people you care about. Sounds suspiciously […]",
+      "published": "2026-12-29T14:00:00+00:00",
+      "title_pl": "Nowa aplikacja zmienia sposób, w jaki dzwonimy",
+      "summary_pl": "Catch to nowa aplikacja do dzwonienia, która pomaga użytkownikom lepiej zarządzać czasem spędzanym na rozmowach z bliskimi."
     },
     {
-      "title": "2026 was the year that AI changed security forever",
-      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "published": "2026-12-28T13:00:38+00:00",
-      "title_pl": "Rok 2026 zmienił podejście do cyfrowego bezpieczeństwa",
-      "summary_pl": "Sztuczna inteligencja odegrała kluczową i zróżnicowaną rolę w dzisiejszych systemach bezpieczeństwa."
+      "title": "PlayStation has been training AI on your personal data for months",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
+      "published": "2026-12-29T13:57:14+00:00",
+      "title_pl": "PlayStation trenuje AI na prywatnych danych użytkowników",
+      "summary_pl": "Sony zaczęło wykorzystywać dane zbierane z kont PlayStation do uczenia swoich systemów AI, informując o tym użytkowników dopiero niedawno."
     },
     {
-      "title": "I’m ready to hand my inbox over to AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
-      "published": "2026-12-28T13:00:00+00:00",
-      "title_pl": "Czas oddać skrzynkę mailową pod opiekę sztucznej inteligencji",
-      "summary_pl": "Codzienne zarządzanie pocztą elektroniczną stało się uciążliwym zadaniem, z którym AI może pomóc użytkownikom."
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+      "published": "2026-12-29T13:00:00+00:00",
+      "title_pl": "Pakiet biurowy Claude jako nowe narzędzie w pracy",
+      "summary_pl": "Claude wprowadza funkcje tworzenia dokumentów, co pozwala na wygodniejszą pracę z chatbotem bezpośrednio w przeglądarce."
     },
     {
-      "title": "The year AI broke our faith in the written world",
-      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
-      "published": "2026-12-28T12:30:00+00:00",
-      "title_pl": "Jak sztuczna inteligencja podważyła zaufanie do tekstu pisanego",
-      "summary_pl": "Teksty generowane przez AI pojawiają się wszędzie, co prowadzi do kontrowersji wokół publikacji książkowych i literackich nagród."
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+      "published": "2026-12-29T13:00:00+00:00",
+      "title_pl": "Plany amerykańskiego Kongresu wobec wielkich firm technologicznych",
+      "summary_pl": "W 2027 roku rząd USA zamierza skupić się na zaostrzeniu regulacji dotyczących sztucznej inteligencji i działalności gigantów technologicznych."
     }
   ],
   "kosmos": [
+    {
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
+      "published": "2026-12-29T15:23:02+00:00",
+      "title_pl": "Spektakularne zdjęcie obłoku gwiazd w mgławicy Orion A",
+      "summary_pl": "Najnowsze obrazy z teleskopów Chandra i XMM-Newton ukazują narodziny młodych gwiazd w wielkiej chmurze gazu i pyłu."
+    },
+    {
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]",
+      "published": "2026-12-29T05:05:00+00:00",
+      "title_pl": "Astronomiczne zdjęcie dnia: Pierścienie i księżyce Urana",
+      "summary_pl": "Serwis astronomiczny prezentuje codzienne zdjęcia kosmosu wraz z profesjonalnym opisem przygotowanym przez naukowców."
+    },
+    {
+      "title": "Counting Down to 2027: Three",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+      "published": "2026-12-29T05:00:00+00:00",
+      "title_pl": "Lód i lawa: Wyjątkowy krajobraz islandzkiego lodowca",
+      "summary_pl": "Zdjęcie ukazuje niezwykły kształt krawędzi islandzkiego lodowca Vatnajökull, przypominający cyfrę trzy."
+    },
+    {
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]",
+      "published": "2026-12-28T20:58:44+00:00",
+      "title_pl": "NASA zacieśnia współpracę międzynarodową w badaniu Księżyca",
+      "summary_pl": "Już 20 narodów dołączyło do porozumienia Artemis Accords, wspierając bezpieczną i pokojową eksplorację kosmosu pod egidą NASA."
+    },
     {
       "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
       "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
       "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
       "published": "2026-12-28T15:25:51+00:00",
-      "title_pl": "Program CSDA ocenia komercyjne dane satelitarne",
-      "summary_pl": "Eksperci programu CSDA dokładnie sprawdzają dokładność i przydatność danych pozyskiwanych z komercyjnych satelitów."
+      "title_pl": "Jak NASA ocenia dane z komercyjnych satelitów",
+      "summary_pl": "Specjalny program NASA zajmuje się weryfikacją jakości i użyteczności danych pozyskiwanych z prywatnych satelitów."
     },
     {
       "title": "Webb Telescope Brings Hidden Stars to Light",
       "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
       "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
       "published": "2026-12-28T15:13:01+00:00",
-      "title_pl": "Kosmiczny Teleskop Jamesa Webba ukazuje ukryte gwiazdy",
-      "summary_pl": "Nowe zdjęcie przedstawia gromadę gwiazd NGC 602 w Małym Obłoku Magellana, gdzie procesy gwiazdotwórcze rozpoczęły się miliony lat temu."
+      "title_pl": "Teleskop Webba ukazuje ukryte gwiazdy w Małym Obłoku Magellana",
+      "summary_pl": "Najnowsze zdjęcia z teleskopu Jamesa Webba pozwalają zobaczyć proces tworzenia się gwiazd wewnątrz mgławicy NGC 602."
     },
     {
       "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
       "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
       "published": "2026-12-28T05:05:00+00:00",
-      "title_pl": "Zjawiska optyczne nad Manitobą na zdjęciu dnia NASA",
-      "summary_pl": "Astronomiczne zdjęcie dnia pokazuje koronę księżycową, halo oraz łuki widoczne na niebie nad kanadyjską prowincją."
-    },
-    {
-      "title": "Counting Down to 2027: Four",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-      "summary": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
-      "published": "2026-12-28T05:01:00+00:00",
-      "title_pl": "Dolina rzeki Bear przypominająca cyfrę cztery",
-      "summary_pl": "Zakola i dopływy rzeki Bear River na granicy Utah i Wyoming układają się w kształt cyfry cztery."
-    },
-    {
-      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-      "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
-      "published": "2026-12-27T05:05:00+00:00",
-      "title_pl": "Meteoroidy z rodu Geminidów nad wodospadem Mangyu",
-      "summary_pl": "Astronomiczne zdjęcie dnia przedstawia różnorodne meteory przelatujące nad malowniczym wodospadem."
+      "title_pl": "Astronomiczne zjawisko: Korona księżycowa nad Manitobą",
+      "summary_pl": "Zdjęcie dnia przedstawia rzadkie zjawisko optyczne, czyli halo i koronę wokół Księżyca zaobserwowane w Kanadzie."
     }
   ]
 }
